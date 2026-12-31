@@ -16,7 +16,7 @@
   {"id": "whose-book", "chapter": 8, "ask": "Whose is the old book?", "get": "He writes that it is his and tells Ben it is a friend's, so one of the two is not true"},
   {"id": "tom", "chapter": 9, "ask": "What does Tom want from the call?", "get": "To hear about the old man and which café it is. It is more than a chat", "not_yet": "That Tom betrayed anybody"},
   {"id": "ross-tells", "chapter": 9, "ask": "What does Ross tell Tom, and is it all true?", "get": "He holds back which café it is. He says there are ships, and there is no ship outside the window"},
-  {"id": "vanished", "chapter": 10, "ask": "Where is the old man in this chapter?", "get": "He was there moments ago, because his coffee is still hot. The owner is lying to hide him"},
+  {"id": "vanished", "chapter": 10, "ask": "Where is the old man in this chapter?", "get": "He was there moments ago, because his coffee is still hot. The owner is lying to hide him", "accepted": "Arndt got it. Only the smaller reader missed it"},
   {"id": "sano-there", "chapter": 10, "ask": "Where was Ms Sano while Ross was in the café?", "get": "In the café too, out of his sight"},
   {"id": "who-is-ross", "chapter": 10, "ask": "Who is Ross, and why is he in Hakodate?", "get": "Officially a retired office worker learning Japanese. He seems to have another reason", "not_yet": "That he is a former spy, or speaks Japanese well"}
  ],
@@ -70,6 +70,8 @@
    "teacher": ["partly", "age is the likeliest cue, but that is a guess (35%)"],
    "vanished": ["no", "I don't know where he went or whether he was real in this scene"],
    "sano-there": ["partly", "she was there the day before. The text does not show her"],
-   "who-is-ross": ["partly", "a former office worker. Why he is in Hakodate is never stated"]}}
+   "who-is-ross": ["partly", "a former office worker. Why he is in Hakodate is never stated"]}},
+  {"date": "2026-12-31", "reader": "Arndt", "text": {"10": "9b2b30b986"}, "marks": {
+   "vanished": ["yes", "I got it"]}}
  ]
 }
