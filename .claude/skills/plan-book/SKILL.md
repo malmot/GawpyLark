@@ -13,4 +13,5 @@ Book: $ARGUMENTS
 6. Give each chapter its few new words and its one or two patterns, and put that list in the plan as `teaches` on the chapter's first scene. The words must be ones the scene truly needs.
 7. For a very simple book, write the double meaning down: what each chapter seems to say, and what it says the second time. Add these to `world/threads.json`.
 8. Add new people, facts and things to `world/`, and list them under `uses` in `book.json`. Run `python3 tools/world.py check` and fix every PROBLEM.
-9. Show Arndt a short chapter list, then stop for their view before drafting.
+9. Write `gets.json`, as in step 1 of `/test-story`: what readers must understand by the end of each chapter, and what they must not be sure of yet. If something can only be understood from the introduction, put it in the story.
+10. Show Arndt a short chapter list, then stop for their view before drafting.

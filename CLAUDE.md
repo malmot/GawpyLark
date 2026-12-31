@@ -33,11 +33,14 @@ python3 tools/jp.py check | build | text | words BOOK
 python3 tools/prose.py BOOK
 python3 tools/compare.py BOOK/scenes.json BOOK/reader.json
 python3 tools/shape.py BOOK [BOOK ...]
+python3 tools/gets.py status | report | prepare | record BOOK
 ```
 `BOOK` is a folder such as `series/only-the-words/books/01-the-notebook`.
 
 ## Steps, as skills
-`/weave-world` for the timeline and links, `/new-series`, `/plan-book`, `/write-chapter`, `/check-book`.
+`/weave-world` for the timeline and links, `/new-series`, `/plan-book`, `/write-chapter`, `/test-story`, `/check-book`.
+
+After any change to a `book.txt`, run `python3 tools/gets.py status BOOK`. If it says TO DO, run `/test-story` before calling the work finished.
 
 ## Where the work stands
 - Book 1, *The Notebook*, is written. Book 2, *The Second Key*, has an agreed scene plan, and chapter 1 is drafted and waiting for Arndt's view. Next for it: `/write-chapter only-the-words book 2 chapter 2`. Books 3 to 20 have a line or two each in `series/only-the-words/plan.md`.

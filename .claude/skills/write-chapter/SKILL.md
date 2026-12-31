@@ -17,6 +17,7 @@ After the last scene of the chapter:
 5. Add the patterns, drills and notes.
 6. Run `python3 tools/jp.py check BOOK`. Fix every PROBLEM. If the new-word count is far over 10, cut words rather than explain more. Then run `python3 tools/prose.py BOOK` and do the pass at the end of `method/prose.md`.
 7. Have the `japanese-editor` agent read the chapter. Give it the output of `python3 tools/jp.py text BOOK --through N`. Fix what it finds, at most two attempts for each line.
-8. Update `world/`: new facts, who learned what, threads planted or paid. Run `python3 tools/world.py check`.
-9. Look at the remaining scenes. If this chapter changed what should follow, change the plan first.
-10. Run `python3 tools/jp.py build BOOK` and tell Arndt where `index.html` is, with one line on anything you are unsure of.
+8. Bring this chapter’s questions in `gets.json` up to date, then run `/test-story` for this chapter.
+9. Update `world/`: new facts, who learned what, threads planted or paid. Run `python3 tools/world.py check`.
+10. Look at the remaining scenes. If this chapter changed what should follow, change the plan first.
+11. Run `python3 tools/jp.py build BOOK` and tell Arndt where `index.html` is, with one line on anything you are unsure of.

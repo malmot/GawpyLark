@@ -30,6 +30,7 @@ A fresh reader gets the text only, never the plan (the `blind-reader` agent). `c
 
 ## 4. Revise narrowly
 Fault, exact span, new span. Leave the rest alone. At most two attempts per fault, then change the plan instead.
+`/test-story` checks what readers understood, against a list written before they read. `gets.py status` shows which chapters have changed since they were last tested.
 A reader who misses the point of a reveal counts as a fault. A reader who guesses it early is a fault only if the scene depends on surprise.
 
 Editing passes, one at a time, naming the exact span before any rewrite:
