@@ -5,7 +5,7 @@
   {"id": "own-supper", "chapter": 1, "ask": "How does the chapter end, and what did you take from it?", "get": "She comes home to her own supper, which she has not eaten. She looked after him first, or forgot herself, and she eats alone"},
   {"id": "two-keys", "chapter": 2, "ask": "What happens with the keys, and what is it like for Mrs Mori?", "get": "She lets Ross see that she has a second key to his room. She is nervous, and chooses answers that are true but do not say everything", "not_yet": "That she shows him the key so that using it will not be a lie"},
   {"id": "no-name", "chapter": 2, "ask": "What do you learn about the man upstairs in this chapter?", "get": "He has a name, and Mrs Mori does not say it", "not_yet": "Who he is, or that the name would put him in danger"},
-  {"id": "cross", "chapter": 2, "ask": "What happens when they look at the map?", "get": "She finds a small cross in the sea and asks about it. Ross only says it is the sea. The place means something to her, and she avoids looking at it", "not_yet": "What happened at that place"},
+  {"id": "cross", "chapter": 2, "ask": "What happens when they look at the map?", "get": "She finds a small X in the sea and asks about it. Ross only says it is the sea. The place means something to her, and she avoids looking at it", "not_yet": "What happened at that place"},
   {"id": "tomorrow", "chapter": 2, "ask": "How does the chapter end, and what do you think happens next?", "get": "She looks at her key and thinks that the room will be empty while Ross is at school. She is going to go in"}
  ],
  "runs": [
@@ -16,6 +16,36 @@
   {"date": "2026-12-31", "reader": "smaller AI", "text": {"1": "ed17a171ff"}, "marks": {
    "evening": ["partly", "carries a tray to the man upstairs. Did not mention two suppers. Unsure which house is which"],
    "upstairs": ["partly", "he looks out, then at her. His reaction is unclear to me (50%)"],
-   "own-supper": ["partly", "not eating, gave her food away, or simply lonely. A quiet hint that something is off (40%)"]}}
+   "own-supper": ["partly", "not eating, gave her food away, or simply lonely. A quiet hint that something is off (40%)"]}},
+  {"date": "2027-01-01", "reader": "careful AI", "text": {"2": "6fa7e17e1f"}, "marks": {
+   "two-keys": ["yes", "she keeps a second key to his room and answers truthfully but evasively (92%). Uncomfortable or a bit guilty (85%)"],
+   "no-name": ["yes", "he has a name and she deliberately doesn't say it (95%). Suspects the café old man (65%)"],
+   "cross": ["yes", "a small X in the sea. Ross dodges (90%), and the place matters to her too (65%). A shipwreck is a suspicion (40%)"],
+   "tomorrow": ["yes", "the room will be empty, and she means to let herself in (90%)"]}},
+  {"date": "2027-01-01", "reader": "smaller AI", "text": {"2": "6fa7e17e1f"}, "marks": {
+   "two-keys": ["partly", "one key each, and hers is a room key, but thinks she feels the loss of the room (45%)"],
+   "no-name": ["partly", "never named. Quotes the right line, but doesn't say that she holds the name back (55%)"],
+   "cross": ["partly", "the X marks a place he is hiding, and she knows it (35%)"],
+   "tomorrow": ["no", "the room is empty again and she is left alone. Did not expect her to go in (40%)"]}},
+  {"date": "2027-01-01", "reader": "careful AI", "text": {"2": "ce09045a14"}, "marks": {
+   "two-keys": ["yes", "she has a second key to his room and admits it bit by bit, in answers that are technically true. Uncomfortable, a bit guilty (88%)"],
+   "no-name": ["yes", "she is deliberately holding the name back (90%). Suspects the café old man (65%)"],
+   "cross": ["partly", "Ross dodges the question about the X (85%). Only 45% sure that the place means something to her: it may just be out of her usual view"],
+   "tomorrow": ["yes", "she will let herself in while he is at school (88%)"]}},
+  {"date": "2027-01-01", "reader": "smaller AI", "text": {"2": "ce09045a14"}, "marks": {
+   "two-keys": ["partly", "one key each, and she is uneasy, but not sure what the keys mean (45%). Read the English of Book 2 only"],
+   "no-name": ["yes", "he has a name that she won't say (60%)"],
+   "cross": ["partly", "the X makes Ross uneasy, and she never looks at that part of the sea (30%)"],
+   "tomorrow": ["partly", "expects her to go into the room, as a guess (40%)"]}},
+  {"date": "2027-01-01", "reader": "careful AI", "text": {"2": "25e85dca36"}, "marks": {
+   "two-keys": ["yes", "she keeps a key to his room, answers truthfully but evasively, and is uneasy or a bit guilty (90%)"],
+   "no-name": ["yes", "he has a name and she is deliberately keeping it back (90%). A link to Ross or the café old man is a suspicion (50%)"],
+   "cross": ["yes", "Ross dodges and she notices. The spot means something to her too, because she used to look there and now doesn't (90%). Something bad happened there is a suspicion (55%)"],
+   "tomorrow": ["yes", "she will let herself in and look through his things (88%)"]}},
+  {"date": "2027-01-01", "reader": "smaller AI", "text": {"2": "25e85dca36"}, "marks": {
+   "two-keys": ["partly", "one key each. Reads her as lonely and a little possessive, not nervous about the second key (60%)"],
+   "no-name": ["yes", "she refuses to say his name (70%). The café old man is a guess (15%)"],
+   "cross": ["partly", "the X seems to mark a place with some past meaning that nobody explains (35%)"],
+   "tomorrow": ["partly", "expects her to go into his room, without much basis (45%)"]}}
  ]
 }

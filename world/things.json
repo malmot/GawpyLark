@@ -4,7 +4,7 @@
  "cafe": {"kind": "place", "name": "The café", "note": "Windows, no clock, a window table and a back room"},
  "yuris-watch": {"kind": "object", "name": "Yuri's watch", "history": [{"date": "1995", "holder": "yuri"}, {"date": "1997", "holder": "hale"}, {"date": "2026-04-11", "holder": "yuri"}, {"date": "2026-04-12", "holder": "hale"}], "note": "Ran five minutes slow until the night of 11 April 2026, when Yuri set it right"},
  "october-calendar": {"kind": "object", "name": "The café calendar", "note": "Stays at October in memory of Sano. In Book 1 it is changed to April once the town is on guard"},
- "ross-map": {"kind": "object", "name": "Ross's map of Hakodate", "note": "The mark in the sea, a small cross, is the 1997 pick-up point"},
+ "ross-map": {"kind": "object", "name": "Ross's map of Hakodate", "note": "The mark in the sea, a small X, is the 1997 pick-up point"},
  "ross-textbook": {"kind": "object", "name": "An old Japanese textbook", "note": "Ross tells Mrs Mori it is his and tells Ben it is a friend's. There is no name in it. The contradiction is deliberate"},
  "class-notebook": {"kind": "object", "name": "Ross's homework notebook", "note": "Ms Sano hands it out in class. Ross writes one line at the end of each chapter of Book 1, and she answers in red. What he leaves out matters as much as what he writes"},
  "supper-tray": {"kind": "object", "name": "The supper tray", "note": "Mrs Mori carries it every evening. It comes back empty until 7 April 2026"},

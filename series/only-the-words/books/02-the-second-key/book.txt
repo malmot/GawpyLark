@@ -36,19 +36,19 @@
 
 # 名前 | Names
 今日、 学生+が 来た。 = Today the student came.
-「ロス+です。」+とb 学生+が 言った。 = “I'm Ross,” said the student.
+「ロス+です。」+とb 学生+は 言った。 = “I'm Ross,” said the student.
 いい 名前+だ。 = It is a good name.
 二階+の{of} 人+に{for}+も 名前+は ある+けど、 私+は 言わない。 = The man upstairs has a name too, but I don't say it.
 --
 私+の{my} 手+の{of} 上+に{on} 鍵+が ある。 = There are keys on my palm.
-一つ+は ロス+さん+の 鍵、 もう_一つ+は 私+の{my} 鍵+だ。 = One is Mr Ross's key, and the other is mine.
-外+は 寒い+けど、 手+は 熱い。 = It is cold outside, but my hand is hot.
+一つ+は ロス+さん+の 鍵、 もう_一つ{the_other_one}+は 私+の{my} 鍵+だ。 = One is Mr Ross's key, and the other is mine.
 「これ+は 鍵。」+とb 私+は 言った。 = “This is a key,” I said.
 「私+の{my} 鍵+です+か。」 = Ross: Is it my key?
 「そう。 ロス+さん+の 鍵。」 = Mori: That's right. Your key, Mr Ross.
 ロス+さん+は 私+の{my} 手+を 見た。 = Mr Ross looked at my hand.
 「それ+は 何+です+か。」 = Ross: What is that?
 「これ？ これ+も 鍵。」 = Mori: This? This is a key too.
+私+は 話した+けど、 ロス+さん+を 見なかった。 = I talked, but I didn't look at Mr Ross.
 --
 「誰+の 鍵+です+か。」+とb ロス+さん+は 聞いた。 = “Whose key is it?” asked Mr Ross.
 「私+の{my} 鍵。」+とb 私+は 言った。 間違い+じゃない。 = “My key,” I said. That is not wrong.
@@ -65,7 +65,7 @@
 「これ+は 本+です。」+とb ロス+さん+は 言った。 = “This is a book,” said Mr Ross.
 「何+の{of} 本？」 = Mori: What kind of book?
 「日本語+の{of} 本+です。」 = Ross: A Japanese book.
-新しい 学生+だ+けど、 本+は 古い。 名前+は ない。 = He is a new student, but the book is old. There is no name in it.
+ロス+さん+は 新しい 学生+だ+けど、 本+は 古い。 本+に 名前+は ない。 = Mr Ross is a new student, but the book is old. There is no name in the book.
 「これ+も 本？」+とb 私+は 聞いた。 = “Is this a book too?” I asked.
 「いいえ。 それ+は 地図+です。」 = Ross: No. That's a map.
 「何+の{of} 地図？」 = Mori: A map of what?
@@ -75,25 +75,27 @@
 「はい。 学校+です。」 = Ross: Yes. The school.
 「ここ+は ロス+さん+の 部屋。」 = Mori: Here's your room.
 「はい。 私+の{my} 部屋+です。」 = Ross: Yes. My room.
-地図+の{of} 海+に、 小さい ×+が 一つ ある。 = In the sea on the map there is one small cross.
+地図+の{of} 海+に、 小さい ×+が 一つ ある。 = In the sea on the map there is one small X.
 「ここ+は なに？」+とb 私+は 聞いた。 = “And what's here?” I asked.
 「……ここ+です+か。」 = Ross: …Here?
 「そう。 ここ。」 = Mori: That's right. Here.
 「ここ+は 海+です。」+とb ロス+さん+は 言った。 = “That is the sea,” said Mr Ross.
-海+は 毎日 見る+けど、 ここ+は 見ない。 = I look at the sea every day, but I don't look here.
+それ+も 間違い+じゃない。 = That is not wrong either.
+前+は ここ+の{of} 海+も 見た+けど、 今+は 見ない。 = I used to look at this part of the sea too, but now I don't.
 --
-私+は ロス+さん+の 手+を 見た。 古い 時計+だ。 = I looked at Mr Ross's hand. It is an old watch.
+私+は 時計+を 見た。 古い 時計+だ。 = I looked at the watch. It is an old one.
 「それ+は ロス+さん+の 時計？」+とb 私+は 聞いた。 = “Is that your watch?” I asked.
 「いいえ。」+とb ロス+さん+は 言った。 = “No,” said Mr Ross.
 「誰+の 時計？」 = Mori: Whose watch is it?
 「……友達+の 時計+です。」 = Ross: …It's a friend's watch.
 友達+の 名前+は 聞かなかった。 = I didn't ask the friend's name.
 --
-夜、 私+の{my} 鍵+を 見た。 = In the evening I looked at my key.
+夜、 私+は 部屋+の{of} 鍵+を 見た。 = In the evening I looked at the key to his room.
 明日、 ロス+さん+は 学校+に{to} 行く。 = Tomorrow Mr Ross goes to school.
-部屋+に+は 人+が いない。 = There will be nobody in the room.
+部屋+に+は 誰+も{(not)_anyone} いない。 = There will be nobody in the room.
+もう_一度、 鍵+を 見た。 = I looked at the key once more.
 @ [SENTENCE] けど、 [SENTENCE] | …, but …
-夜+は 寒い+けど、 外+に{to} 行く。 = The evening is cold, but I go out.
+今日+は 寒い+けど、 喫茶店+に{to} 行く。 = It is cold today, but I go to the café.
 鍵+は ある+けど、 部屋+は ない。 = I have a key, but no room.
 学生+だ+けど、 54歳+だ。 = He is a student, but he is 54.
-! けど does the same job as が, “but”. が is a little stiffer and suits writing. けど is what people say across a kitchen table. Put either one straight after a plain sentence, and after a noun keep the だ: 学生だけど. The half after けど is usually the half that matters. Mrs Mori says that the man upstairs has a name, and then what she does about it.
+! けど does the same job as が, “but”. After a plain sentence, が is a little stiffer and suits writing. けど is what people say across a kitchen table. Put either one straight after a plain sentence, and after a noun keep the だ: 学生だけど. The half after けど is usually the half that matters. Mrs Mori says that the man upstairs has a name, and then what she does about it.

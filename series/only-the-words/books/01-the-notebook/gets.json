@@ -72,6 +72,10 @@
    "sano-there": ["partly", "she was there the day before. The text does not show her"],
    "who-is-ross": ["partly", "a former office worker. Why he is in Hakodate is never stated"]}},
   {"date": "2026-12-31", "reader": "Arndt", "text": {"10": "aec68ebd2d"}, "kept": {"10": "9b2b30b986"}, "marks": {
-   "vanished": ["yes", "I got it"]}}
+   "vanished": ["yes", "I got it"]}},
+  {"date": "2027-01-01", "reader": "careful AI", "text": {"2": "1d33d489ed"}, "marks": {
+   "second-key": ["yes", "the second key is hers and opens his room, so the room isn't completely his (90%). He is uneasy about it (75%)"]}},
+  {"date": "2027-01-01", "reader": "smaller AI", "text": {"2": "1d33d489ed"}, "marks": {
+   "second-key": ["partly", "guesses that the landlady holds another key to his room, but only 35% sure. Missed that she says whose room it is"]}}
  ]
 }
