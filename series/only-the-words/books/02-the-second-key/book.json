@@ -1,0 +1,64 @@
+{
+ "title": "The Second Key",
+ "narrator": "mrs-mori",
+ "date": "2026-04",
+ "status": "planned",
+ "help": {
+  "furigana": "all",
+  "sounds": "all",
+  "meanings": "all"
+ },
+ "polite_taught": false,
+ "uses": {
+  "people": [
+   "mrs-mori",
+   "hale",
+   "yuri",
+   "ms-sano",
+   "cafe-owner"
+  ],
+  "things": [
+   "cafe",
+   "hakodate",
+   "october-calendar",
+   "ross-map",
+   "ross-room-key",
+   "ross-textbook",
+   "sanos-house",
+   "supper-tray",
+   "upstairs-key",
+   "yuris-watch"
+  ],
+  "events": [
+   "the-town-hides-yuri",
+   "old-man-sees-the-watch",
+   "watch-on-the-tray",
+   "old-man-locked-in"
+  ],
+  "facts": [
+   "mori-searches-the-room",
+   "mori-took-the-watch",
+   "old-man-is-locked-in",
+   "old-man-is-yuri",
+   "old-man-knows-the-watch",
+   "old-man-lodges-with-sano",
+   "ross-was-awake"
+  ],
+  "threads": [
+   "old-man-and-the-watch",
+   "one-squid-two-tables",
+   "she-says-no-name",
+   "the-coat-by-the-door",
+   "the-full-tray",
+   "the-hot-coffee",
+   "the-open-window",
+   "the-second-key",
+   "the-squid",
+   "the-watch-is-right",
+   "there-is-no-old-man",
+   "two-suppers",
+   "whose-key-again",
+   "whose-rubbish"
+  ]
+ }
+}

@@ -56,7 +56,7 @@ Each book is a complete story with its own turn. Parallel books relive days the 
 | --- | --- | --- | --- | --- |
 | **Ki, N5** |  |  |  |  |
 | 1. The Notebook | Main | 20 | 100 | Ross, the class, the café. The old man vanishes |
-| 2. The Second Key | Parallel | 24 | 180 | The same April, told by Mrs Mori. She searches the room, and carries a supper tray to someone she never names |
+| 2. The Second Key | Parallel | 24 | 180 | The same April, told by Mrs Mori. She searches the room, and carries a supper tray to someone she never names. The watch goes with it one night, and she learns he wants to be found |
 | 3. Squid Summer | Main | 28 | 300 | Ross works nights on a squid boat and hears how a boatman drowned |
 | 4. Ben’s Sundays | Parallel | 32 | 420 | The worst student in class goes home and writes a perfect report. The word “spy” appears for the first time, on the last page |
 | 5. The Fourth | Main | 40 | 600 | Tom arrives in Hakodate. The notebook is told again with what Ross left out |
@@ -86,6 +86,11 @@ Pages total about 2,500. Page and word counts are estimates. The exam publishes 
 **Book 10’s climax is a lesson from Book 1.** Tom visits the class as a guest and Ms Sano asks him the date. He cannot say *yōka* and *yokka* apart, and she has heard that voice fail at it once before. She says もう一度, “once more”, three times. On paper the two dates could not be confused. Only a voice on a telephone could do it.
 
 **The last page of Book 20 uses Chapter 1’s words.** It is April. A new student meets a middle-aged foreigner in the school and says 先生？ This time he answers はい, and gives his real name.
+
+**Decided while planning Book 2** (31 December 2026):
+- Mrs Mori really locks Yuri in, on 13 April. Books 3 to 5 have to live with that door, and somebody has to open it.
+- The reader learns in Book 2, chapter 4, that the old man lives at Ms Sano's.
+- Ross was awake when Mrs Mori took the watch, and let her. It came back five minutes on, so from 12 April he knows Yuri is alive and near. That is why he will not tell Tom which café. Book 2 only hints at it. Book 5 tells it.
 
 ## The order of the grammar
 

@@ -1,0 +1,736 @@
+{
+ "premise": "Every evening Mrs Mori carries supper to a man she never names. When he sees her lodger's watch he stops eating, so she takes the watch to him on the tray.",
+ "turn": "She thought she was keeping him from being found. He wants to be found.",
+ "turning_points": {
+  "opportunity": "scene 2, the second key",
+  "change_of_plans": "scene 7, the full tray",
+  "point_of_no_return": "scene 9, she takes the watch",
+  "major_setback": "scene 12, the coat and shoes",
+  "climax": "scene 14, the café"
+ },
+ "dates": "Book 1 gives only Wednesday 8 April and the Sunday. The other days are worked out from those. Book 1 chapter by chapter: 1 and 2 on 1 April, 3 on the 2nd, 4 on the 3rd, 5 on the 6th, 6 on the 7th, 7 on the 8th, 8 on the 10th, 9 on the 12th, 10 describes the 13th",
+ "scenes": [
+  {
+   "chapter": 1,
+   "date": "2026-03-31",
+   "pace": "scene",
+   "part": "ki",
+   "job": "warmth, and one odd thing: she cooks for two and lives alone",
+   "sees_it": "mrs-mori",
+   "cast": [
+    "mrs-mori",
+    "yuri"
+   ],
+   "things": [
+    "supper-tray",
+    "sanos-house"
+   ],
+   "wants": {
+    "mrs-mori": "the tray to come back empty",
+    "yuri": "nothing he will show"
+   },
+   "tries": "She asks him small questions. He never answers, and she has stopped minding",
+   "change": "She tells him a foreigner takes her room tomorrow. It is the first news in years that makes him look up",
+   "facts": [
+    "old-man-is-yuri"
+   ],
+   "plants": [
+    "two-suppers"
+   ],
+   "payoffs": [],
+   "never_say": "Who he is, or how long she has done this",
+   "target": [
+    2,
+    1,
+    3
+   ],
+   "target_because": "The tray comes back empty, as always; he looks up at the word foreigner",
+   "teaches": {
+    "words": [
+     "夜",
+     "ご飯",
+     "作る",
+     "お盆",
+     "持つ",
+     "家",
+     "二階",
+     "食べる",
+     "全部"
+    ],
+    "patterns": [
+     "[DO] → plain past: 食べる → 食べた, 作る → 作った"
+    ]
+   }
+  },
+  {
+   "chapter": 2,
+   "date": "2026-04-01",
+   "pace": "scene",
+   "part": "ki",
+   "job": "the key scene of Book 1 from her side: she is the nervous one",
+   "sees_it": "mrs-mori",
+   "cast": [
+    "mrs-mori",
+    "hale"
+   ],
+   "things": [
+    "ross-room-key"
+   ],
+   "wants": {
+    "mrs-mori": "to let him know she can come in",
+    "hale": "to seem harmless"
+   },
+   "tries": "She shows him the second key so that using it will not be a lie",
+   "change": "He knows there is a second key, and has not objected",
+   "facts": [],
+   "plants": [
+    "she-says-no-name"
+   ],
+   "payoffs": [],
+   "never_say": "That she plans to use it",
+   "target": [
+    2,
+    2,
+    4
+   ],
+   "target_because": "She has been honest in her own way; he asked whose room it was one time too many",
+   "teaches": {
+    "words": [
+     "けど",
+     "来る",
+     "名前",
+     "聞く",
+     "手",
+     "言う",
+     "一つ"
+    ],
+    "patterns": [
+     "[SENTENCE] けど、 [SENTENCE]"
+    ]
+   }
+  },
+  {
+   "chapter": 2,
+   "date": "2026-04-02",
+   "pace": "scene",
+   "part": "ki",
+   "job": "the map and the watch: a chat that turns cold for her",
+   "sees_it": "mrs-mori",
+   "cast": [
+    "mrs-mori",
+    "hale"
+   ],
+   "things": [
+    "ross-map",
+    "yuris-watch",
+    "ross-textbook"
+   ],
+   "wants": {
+    "mrs-mori": "to know what the mark in the sea is",
+    "hale": "to say nothing that matters"
+   },
+   "tries": "She asks what is here. He says the sea. She already knew it was the sea",
+   "change": "She has seen the mark, and decides to go in",
+   "facts": [],
+   "plants": [],
+   "payoffs": [],
+   "never_say": "What happened at that place",
+   "target": [
+    0,
+    4,
+    6
+   ],
+   "target_because": "She recognises the place marked; he says the watch is a friend's after a pause"
+  },
+  {
+   "chapter": 3,
+   "date": "2026-04-03",
+   "pace": "scene",
+   "part": "ki",
+   "job": "first use of the key: someone may have been here before her",
+   "sees_it": "mrs-mori",
+   "cast": [
+    "mrs-mori"
+   ],
+   "things": [
+    "ross-room-key"
+   ],
+   "wants": {
+    "mrs-mori": "one quick look, then never again"
+   },
+   "tries": "She goes in while he is at school. The window is open and the room is cold, and she did not open it. She shuts it and leaves without looking",
+   "change": "She has used the key, and shut a window she cannot mention to him",
+   "facts": [
+    "mori-searches-the-room"
+   ],
+   "plants": [
+    "the-open-window"
+   ],
+   "payoffs": [],
+   "never_say": "Any guess about who. Ben is not named",
+   "target": [
+    -1,
+    5,
+    6
+   ],
+   "target_because": "The open window; her hand on it",
+   "teaches": {
+    "words": [
+     "朝",
+     "入る",
+     "開く",
+     "閉める",
+     "風",
+     "知る"
+    ],
+    "patterns": [
+     "[THING] が [DO]ている: 開いている, 知っている"
+    ]
+   }
+  },
+  {
+   "chapter": 4,
+   "date": "2026-04-06",
+   "pace": "scene",
+   "part": "shō",
+   "job": "the search, and nearly being caught",
+   "sees_it": "mrs-mori",
+   "cast": [
+    "mrs-mori",
+    "hale"
+   ],
+   "things": [
+    "ross-map",
+    "ross-textbook",
+    "ross-room-key"
+   ],
+   "wants": {
+    "mrs-mori": "to read the map before he is back",
+    "hale": "to come home"
+   },
+   "tries": "She spreads the map. The door sounds downstairs. She hides book and map in the wrong order and leaves the only thing in her hands, a squid",
+   "change": "He finds a squid on his desk, and knows the room is not private",
+   "facts": [
+    "mori-searches-the-room"
+   ],
+   "plants": [],
+   "payoffs": [
+    "the-squid"
+   ],
+   "never_say": "That the squid was an accident",
+   "target": [
+    0,
+    6,
+    6
+   ],
+   "target_because": "His step on the stair; the squid gets her out",
+   "teaches": {
+    "words": [
+     "印",
+     "音",
+     "帰る",
+     "置く",
+     "早い",
+     "同じ"
+    ],
+    "patterns": [
+     "[DO]ている for what is going on now: 見ている"
+    ]
+   }
+  },
+  {
+   "chapter": 4,
+   "date": "2026-04-06",
+   "pace": "scene",
+   "part": "shō",
+   "job": "relief, and a door opened by someone the reader knows",
+   "sees_it": "mrs-mori",
+   "cast": [
+    "mrs-mori",
+    "ms-sano",
+    "yuri"
+   ],
+   "things": [
+    "supper-tray",
+    "sanos-house"
+   ],
+   "wants": {
+    "mrs-mori": "to say she found nothing",
+    "ms-sano": "to hear what she found",
+    "yuri": "supper"
+   },
+   "tries": "Ms Sano asks what was in the room. Mrs Mori asks whether she likes squid",
+   "change": "The reader learns Ms Sano is the other landlady. Mrs Mori has kept the mark from her",
+   "facts": [
+    "old-man-lodges-with-sano"
+   ],
+   "plants": [
+    "one-squid-two-tables"
+   ],
+   "payoffs": [
+    "the-second-key"
+   ],
+   "never_say": "Why Ms Sano keeps a lodger",
+   "target": [
+    1,
+    3,
+    5
+   ],
+   "target_because": "Squid for three; Ms Sano at the door in slippers"
+  },
+  {
+   "chapter": 5,
+   "date": "2026-04-07",
+   "pace": "scene",
+   "part": "shō",
+   "job": "the first full tray",
+   "sees_it": "mrs-mori",
+   "cast": [
+    "mrs-mori",
+    "yuri"
+   ],
+   "things": [
+    "supper-tray",
+    "sanos-house"
+   ],
+   "wants": {
+    "mrs-mori": "him to eat",
+    "yuri": "to be left with what he saw"
+   },
+   "tries": "She heats the soup again. She sits with him. He looks at his own bare wrist",
+   "change": "The tray goes home full for the first time",
+   "facts": [
+    "old-man-knows-the-watch"
+   ],
+   "plants": [
+    "the-full-tray"
+   ],
+   "payoffs": [],
+   "never_say": "That he has met Ross. She does not know it yet",
+   "target": [
+    -1,
+    5,
+    7
+   ],
+   "target_because": "Cold soup; his eyes on his wrist",
+   "teaches": {
+    "words": [
+     "味噌汁",
+     "冷たい",
+     "座る",
+     "まだ",
+     "どうして",
+     "顔"
+    ],
+    "patterns": [
+     "まだ [DO]ていない: まだ 食べていない"
+    ]
+   }
+  },
+  {
+   "chapter": 6,
+   "date": "2026-04-10",
+   "pace": "scene",
+   "part": "shō",
+   "job": "a comic scene from Book 1 replayed as fear",
+   "sees_it": "mrs-mori",
+   "cast": [
+    "mrs-mori",
+    "hale"
+   ],
+   "things": [
+    "supper-tray"
+   ],
+   "wants": {
+    "mrs-mori": "to read his rubbish before he sees hers",
+    "hale": "his paper back"
+   },
+   "tries": "She talks about good paper so that he looks at the paper. Her own bag holds three suppers. No doctor can be called for a man who is not there",
+   "change": "He carries her bag out for her. She sees the watch as he lifts it, and remembers the bare wrist",
+   "facts": [
+    "mori-searches-the-room"
+   ],
+   "plants": [
+    "whose-rubbish"
+   ],
+   "payoffs": [
+    "whose-rubbish"
+   ],
+   "never_say": "What the paper shows. That is for Book 5",
+   "target": [
+    -2,
+    5,
+    6
+   ],
+   "target_because": "Three suppers thrown away; the watch at the level of her eyes",
+   "teaches": {
+    "words": [
+     "のに",
+     "捨てる",
+     "三日",
+     "病気",
+     "医者",
+     "呼ぶ",
+     "心配"
+    ],
+    "patterns": [
+     "[SENTENCE] のに、 [SENTENCE]: 作ったのに、食べない"
+    ]
+   }
+  },
+  {
+   "chapter": 7,
+   "date": "2026-04-11",
+   "pace": "scene",
+   "part": "shō",
+   "job": "a theft in the dark by a woman who does not steal",
+   "sees_it": "mrs-mori",
+   "cast": [
+    "mrs-mori",
+    "hale"
+   ],
+   "things": [
+    "yuris-watch",
+    "ross-room-key"
+   ],
+   "wants": {
+    "mrs-mori": "the watch for one hour",
+    "hale": "her to take it, and to see where it goes"
+   },
+   "tries": "She tells herself it is borrowing. The step creaks, his breathing stops, then starts again",
+   "change": "She has the watch in her pocket. She can no longer call herself only curious",
+   "facts": [
+    "mori-took-the-watch",
+    "ross-was-awake"
+   ],
+   "plants": [],
+   "payoffs": [],
+   "never_say": "That Ross was awake. He was, and let her take it, but she never knows. Show only the breathing that stops and starts again",
+   "target": [
+    -2,
+    8,
+    7
+   ],
+   "target_because": "His breathing stops",
+   "teaches": {
+    "words": [
+     "寝る",
+     "取る",
+     "暗い",
+     "返す",
+     "泣く",
+     "遅れる",
+     "五分",
+     "合わせる"
+    ],
+    "patterns": [
+     "[DO]たい: 見たい, 返したい"
+    ]
+   }
+  },
+  {
+   "chapter": 7,
+   "date": "2026-04-11",
+   "pace": "scene",
+   "part": "ten",
+   "job": "the tray with a watch on it",
+   "sees_it": "mrs-mori",
+   "cast": [
+    "mrs-mori",
+    "yuri"
+   ],
+   "things": [
+    "yuris-watch",
+    "supper-tray",
+    "sanos-house"
+   ],
+   "wants": {
+    "mrs-mori": "him to look, then eat",
+    "yuri": "to keep hold of it"
+   },
+   "tries": "She asks for it back. He holds it to his ear. She waits until the window turns grey",
+   "change": "He sets it five minutes on, puts it on the tray himself, and eats. She knows now that he knows the man",
+   "facts": [
+    "old-man-knows-the-watch",
+    "mori-took-the-watch"
+   ],
+   "plants": [
+    "the-watch-is-right"
+   ],
+   "payoffs": [
+    "old-man-and-the-watch",
+    "the-full-tray"
+   ],
+   "never_say": "Whose watch it was",
+   "target": [
+    1,
+    6,
+    8
+   ],
+   "target_because": "He weeps without a sound; he eats"
+  },
+  {
+   "chapter": 8,
+   "date": "2026-04-12",
+   "pace": "scene",
+   "part": "ten",
+   "job": "getting away with it",
+   "sees_it": "mrs-mori",
+   "cast": [
+    "mrs-mori",
+    "hale"
+   ],
+   "things": [
+    "yuris-watch",
+    "ross-room-key"
+   ],
+   "wants": {
+    "mrs-mori": "to put it back",
+    "hale": "to give no sign that he has seen the watch is right"
+   },
+   "tries": "She puts it on the desk at dawn. All day she waits for him to say something",
+   "change": "He says nothing. Through the wall that evening she hears his voice stop for a long time",
+   "facts": [
+    "mori-took-the-watch",
+    "ross-was-awake"
+   ],
+   "plants": [],
+   "payoffs": [],
+   "never_say": "What the call was about, or who it was with",
+   "target": [
+    2,
+    4,
+    5
+   ],
+   "target_because": "The watch is back; the silence through the wall",
+   "teaches": {
+    "words": [
+     "とき",
+     "待つ",
+     "声",
+     "笑う",
+     "一人で",
+     "歩く"
+    ],
+    "patterns": [
+     "[DO] とき、 [SENTENCE]: 帰ったとき"
+    ]
+   }
+  },
+  {
+   "chapter": 8,
+   "date": "2026-04-12",
+   "pace": "scene",
+   "part": "ten",
+   "job": "the turn: he is not hiding, he is waiting",
+   "sees_it": "mrs-mori",
+   "cast": [
+    "mrs-mori",
+    "yuri"
+   ],
+   "things": [
+    "supper-tray",
+    "sanos-house"
+   ],
+   "wants": {
+    "mrs-mori": "thanks, though she would not say so",
+    "yuri": "to go to the man with the watch"
+   },
+   "tries": "She thinks he is cold and fetches a blanket. He folds it and keeps his coat on",
+   "change": "He is sitting by the door in coat and shoes, smiling. She understands that he wants to be found, and that she did this",
+   "facts": [
+    "old-man-knows-the-watch"
+   ],
+   "plants": [
+    "the-coat-by-the-door"
+   ],
+   "payoffs": [],
+   "never_say": "That he wants to be found, in so many words",
+   "target": [
+    -2,
+    6,
+    8
+   ],
+   "target_because": "The shoes; the smile she has never seen"
+  },
+  {
+   "chapter": 9,
+   "date": "2026-04-13",
+   "pace": "scene",
+   "part": "ten",
+   "job": "Ms Sano gives the order",
+   "sees_it": "mrs-mori",
+   "cast": [
+    "mrs-mori",
+    "ms-sano",
+    "cafe-owner"
+   ],
+   "things": [
+    "cafe",
+    "october-calendar"
+   ],
+   "wants": {
+    "mrs-mori": "to own up, and not to",
+    "ms-sano": "the old man kept in from today",
+    "cafe-owner": "to leave the calendar alone"
+   },
+   "tries": "Ms Sano asks why he wants to go out now. Mrs Mori says: why? The owner turns the calendar to April with both hands",
+   "change": "The calendar is changed. Mrs Mori has let the moment to confess go by",
+   "facts": [
+    "mori-took-the-watch"
+   ],
+   "plants": [],
+   "payoffs": [],
+   "never_say": "How Ms Sano knows Ross is a danger, or what October is for",
+   "target": [
+    -1,
+    6,
+    6
+   ],
+   "target_because": "October comes down; the question she hands back",
+   "teaches": {
+    "words": [
+     "つもり",
+     "走る",
+     "立つ",
+     "裏",
+     "連れる",
+     "坂"
+    ],
+    "patterns": [
+     "[DO] つもり: 話すつもりだった"
+    ]
+   }
+  },
+  {
+   "chapter": 9,
+   "date": "2026-04-13",
+   "pace": "scene",
+   "part": "ketsu",
+   "job": "climax: she takes him away from what he wants",
+   "sees_it": "mrs-mori",
+   "cast": [
+    "mrs-mori",
+    "yuri",
+    "ms-sano",
+    "cafe-owner"
+   ],
+   "things": [
+    "cafe",
+    "october-calendar"
+   ],
+   "wants": {
+    "mrs-mori": "him out of that chair",
+    "yuri": "to stay until Ross comes",
+    "ms-sano": "silence from the back room",
+    "cafe-owner": "no part in it"
+   },
+   "tries": "She asks him to stand. He puts both hands on the table. She takes his arm. He is stronger, and lets her",
+   "change": "She leads him out by the back as the front door opens. His coffee is still hot",
+   "facts": [
+    "old-man-knows-the-watch"
+   ],
+   "plants": [
+    "the-hot-coffee"
+   ],
+   "payoffs": [
+    "there-is-no-old-man",
+    "the-coat-by-the-door",
+    "the-hot-coffee"
+   ],
+   "never_say": "That he let her win",
+   "target": [
+    -4,
+    9,
+    7
+   ],
+   "target_because": "He looks at the front door, not at her; Ross's voice says hello"
+  },
+  {
+   "chapter": 10,
+   "date": "2026-04-13",
+   "pace": "scene",
+   "part": "ketsu",
+   "job": "the second key",
+   "sees_it": "mrs-mori",
+   "cast": [
+    "mrs-mori",
+    "yuri",
+    "ms-sano"
+   ],
+   "things": [
+    "upstairs-key",
+    "supper-tray",
+    "sanos-house"
+   ],
+   "wants": {
+    "mrs-mori": "someone else to do it",
+    "ms-sano": "it done by the person he trusts",
+    "yuri": "nothing he will show"
+   },
+   "tries": "Ms Sano holds out a key and says she has the other. Mrs Mori asks what it is the key to, though she knows",
+   "change": "She locks him in. The tray goes in first, and the key turns after it",
+   "facts": [
+    "old-man-is-locked-in"
+   ],
+   "plants": [],
+   "payoffs": [],
+   "never_say": "The word prison, or that this is wrong",
+   "target": [
+    -5,
+    7,
+    5
+   ],
+   "target_because": "The sound of the lock; no sound from inside",
+   "teaches": {
+    "words": [
+     "とb",
+     "かける",
+     "静か",
+     "毎晩",
+     "なる"
+    ],
+    "patterns": [
+     "[HAPPENS] と、 [ALWAYS]: 夜になると"
+    ]
+   }
+  },
+  {
+   "chapter": 10,
+   "date": "2026-04-14",
+   "pace": "scene",
+   "part": "ketsu",
+   "job": "Book 1's first question comes back to her",
+   "sees_it": "mrs-mori",
+   "cast": [
+    "mrs-mori",
+    "hale"
+   ],
+   "things": [
+    "upstairs-key",
+    "ross-room-key"
+   ],
+   "wants": {
+    "mrs-mori": "not to lie",
+    "hale": "to know which door the new key opens, without showing that he has guessed whom it is for"
+   },
+   "tries": "He asks whose key it is. She could say mine, and that would nearly be true",
+   "change": "She answers 誰の鍵？ and he does not ask again. He knows there is a door",
+   "facts": [
+    "old-man-is-locked-in",
+    "ross-was-awake"
+   ],
+   "plants": [
+    "whose-key-again"
+   ],
+   "payoffs": [],
+   "never_say": "Anything at all about the old man",
+   "target": [
+    -4,
+    5,
+    7
+   ],
+   "target_because": "Two keys side by side; his silence"
+  }
+ ]
+}

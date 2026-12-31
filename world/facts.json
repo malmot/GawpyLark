@@ -3,7 +3,14 @@
  "ross-speaks-fluent-japanese": {"text": "Ross has spoken fluent Japanese for thirty years and is faking his mistakes", "known_by": {"hale": "1997", "tom": "1997"}, "reader_learns": "only-the-words/05"},
  "old-man-is-yuri": {"text": "The silent old man at the café is Yuri", "known_by": {"yuri": "1997", "mrs-mori": "1997-10", "cafe-owner": "1997-10", "ms-sano": "1997-10"}, "reader_learns": null},
  "ben-watches-ross": {"text": "Ben is a fake beginner who reports on Ross to Tom", "known_by": {"ben": "2026", "tom": "2026"}, "reader_learns": "only-the-words/04"},
- "mori-searches-the-room": {"text": "Mrs Mori searches Ross's room", "known_by": {"mrs-mori": "2026-04"}, "reader_learns": "only-the-words/02"},
+ "mori-searches-the-room": {"text": "Mrs Mori searches Ross's room", "known_by": {"mrs-mori": "2026-04"}, "reader_learns": "only-the-words/02/3"},
  "tom-changed-the-date": {"text": "Tom made the second 1997 call and moved the pick-up to the 4th", "known_by": {"tom": "1997-10"}, "reader_learns": "only-the-words/10"},
- "sano-worked-for-tokyo": {"text": "Sano worked for Tokyo, and Tokyo let the boat go", "known_by": {"sano": "1997"}, "reader_learns": "only-the-words/15"}
+ "sano-worked-for-tokyo": {"text": "Sano worked for Tokyo, and Tokyo let the boat go", "known_by": {"sano": "1997"}, "reader_learns": "only-the-words/15"},
+ "old-man-lodges-with-sano": {"text": "The old man lives upstairs in Ms Sano's house", "known_by": {"yuri": "1997-10", "ms-sano": "1997-10", "mrs-mori": "1997-10", "cafe-owner": "1997-10"}, "reader_learns": "only-the-words/02/4"},
+ "old-man-knows-the-watch": {"text": "The old man knows Ross's watch and wants to meet the man who wears it", "known_by": {"yuri": "2026-04-07", "mrs-mori": "2026-04-11"}, "reader_learns": "only-the-words/02/7"},
+ "watch-was-yuris": {"text": "The watch belonged to the old man, who gave it to Ross in 1997", "known_by": {"yuri": "1997", "hale": "1997"}, "reader_learns": "only-the-words/05"},
+ "mori-took-the-watch": {"text": "Mrs Mori took the watch for one night. She has not told Ms Sano", "known_by": {"mrs-mori": "2026-04-11", "yuri": "2026-04-11"}, "reader_learns": "only-the-words/02/7"},
+ "old-man-is-locked-in": {"text": "The old man's door is now locked from outside", "known_by": {"mrs-mori": "2026-04-13", "ms-sano": "2026-04-13", "yuri": "2026-04-13"}, "reader_learns": "only-the-words/02/10"},
+ "ross-was-awake": {"text": "Ross was awake when Mrs Mori took the watch, and let her. When it came back running right, he knew Yuri was alive and near", "known_by": {"hale": "2026-04-11"}, "reader_learns": "only-the-words/05"},
+ "ben-was-in-the-room": {"text": "Ben was in Ross's room on 3 April, before Mrs Mori ever searched it", "known_by": {"ben": "2026-04-03"}, "reader_learns": "only-the-words/04"}
 }
