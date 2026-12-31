@@ -1,7 +1,7 @@
 # 私は ロスだ | I am Ross
 ここ+は 函館+だ。 = This is Hakodate.
 ここ+は 学校+だ。 = This is the school.
-私+は 学生+だ。 = I am a student.
+私+は 学生+だ。 54歳+だ。 = I am a student. I am 54.
 --
 「先生？」+とb リン+さん+は 言う。 = “Teacher?” says Lin.
 「いいえ。 学生。」+とb 私+は 言う。 = “No. A student,” I say.
@@ -9,22 +9,21 @@
 「はい。 学生。」 = Ross: Yes. A student.
 リン+さん+は 学生+だ。 = Lin is a student.
 --
-「先生？」+とb ベン+さん+は 言う。 = “Teacher?” says Ben.
+「先生+です+か。」+とb ベン+さん+は 言う。 = “Are you the teacher?” says Ben.
 「いいえ。 学生。」+とb 私+は 言う。 = “No. A student,” I say.
 「学生！」+とb ベン+さん+は 言う。 = “A student!” says Ben.
 --
 「先生！」+とb アナ+さん+は 言う。 = “Teacher!” says Ana.
-「いいえ。」 = Ross: No.
+「いいえ……。 学生。」 = Ross: No… A student.
 --
 「私+は 佐野+です{am}。」+とb 佐野+さん+は 言う。 = “I am Sano,” says Ms Sano.
-先生+は 佐野+さん+だ。 = The teacher is Ms Sano.
+「先生+は…… 佐野+さん？」+とb アナ+さん+は 言う。 = “The teacher is… Ms Sano?” says Ana.
+「はい。 先生+は 私+です。」+とb 佐野+さん+は 言う。 = “Yes. I am the teacher,” says Ms Sano.
 「リン+さん+です+か。」+とb 佐野+さん+は 言う。 = “Lin?” says Ms Sano.
 「はい。 リン+です。」 = Lin: Yes. I'm Lin.
 「ベン+さん+です+か。」 = Sano: Ben?
 「はい！」+とb ベン+さん+は 言う。 = “Yes!” says Ben.
-「アナ+さん+です+か。」 = Sano: Ana?
-「はい。 アナ+です。」 = Ana: Yes. I'm Ana.
-「ロス+さん+です+か。」 = Sano: Mr Ross?
+「ロス+さん+です+か。」+とb 佐野+さん+は 言う。 = “Mr Ross?” says Ms Sano.
 「はい。 私+は ロス+です{am}。」 = Ross: Yes. I am Ross.
 「ロス+さん+は…… 学生+です+か。」+とb 佐野+さん+は 言う。 = “Mr Ross, you are… a student?” says Ms Sano.
 「はい。 私+は 学生+です{am}。」+とb 私+は 言う。 = “Yes. I am a student,” I say.
@@ -61,8 +60,6 @@
 「誰+の 部屋+です+か。」 = Ross: Whose room?
 「ロス+さん+の 部屋。」 = Mori: Your room, Mr Ross.
 --
-これ+は 私+の{my} 鍵+だ。 = This is my key.
-それ+も 私+の{my} 部屋+の{of} 鍵+だ。 = That is a key to my room too.
 ここ+は 私+の{my} 部屋+だ。 = This is my room.
 誰+の 部屋？ = Whose room is it?
 < 森+さん+は 大家+さん+だ。 = Mrs Mori is the landlady.
@@ -100,9 +97,6 @@
 「いいえ。」+とb 私+は 言う。 = “No,” I say.
 「誰+の 時計？」 = Mori: Whose watch is it?
 「……友達+の 時計+です。」 = Ross: …It's a friend's watch.
---
-これ+は 私+の{my} 地図+だ。 = This is my map.
-時計+は 友達+の 時計+だ。 = The watch is a friend's watch.
 < これ+は 私+の{my} 本+だ。 = This is my book.
 > これ+は 誰+の ノート+です+か。 = Whose notebook is this? (There is no name on it.)
 @ [A] も [B] だ | A is B too
@@ -165,11 +159,7 @@
 「机+の{of} 下+は？」+とb 森+さん+は 聞く。 = “And under the desk?” asks Mrs Mori.
 「……はい。 机+の{of} 下+です。」 = Ross: …Yes. It's under the desk.
 「地図+も ある？」 = Mori: Is the map there too?
-「はい。 地図+も 机+の{of} 下+です。」 = Ross: Yes. The map is under the desk too.
---
-私+は ノート+に{in} 書く。 = I write in my notebook.
-机+の{of} 下+に 本+が ある。 = Under the desk there is a book.
-本+の{of} 上+に 地図+が ある。 = On the book there is a map.
+「はい。 地図+は 本+の{of} 上+です。」 = Ross: Yes. The map is on top of the book.
 < 机+の{of} 上+に イカ+が ある。 = On the desk there is a squid.
 > イカ+が 『ある』。 はい。 『ある』 です。 = A squid “aru”. Yes. “Aru” it is.
 @ [THING] の 上 ・ 下 ・ 外 | on, under, outside a thing
@@ -253,8 +243,8 @@
 「……はい。 間違い+です。」+とb マスター+は 言う。 = “…Yes. It's a mistake,” says the owner.
 おじいさん+は カレンダー+を 見ない。 = The old man doesn't look at the calendar.
 --
-毎日 喫茶店+に{to} 行って、 コーヒー+を 飲む。 = Every day I go to the café and drink coffee.
-今+は 四月+だ+がb、 カレンダー+は 毎日 十月+だ。 = It is April now, but every day the calendar says October.
+毎日 喫茶店+に{to} 行って、 カレンダー+を 見る。 = Every day I go to the café and look at the calendar.
+毎日 十月+だ。 = Every day it is October.
 < ようか。 ようか。 ようか。 = The eighth. The eighth. The eighth.
 > 間違い+も 大切+です。 = Mistakes are important too.
 @ 今日は [MONTH] [DAY] だ | Today is …
@@ -292,7 +282,6 @@
 「はい。」 = Ross: Yes.
 「いい 友達+だ+ね。」 = Ben: That's a good friend.
 --
-この 紙+は 新しい+がb、 私+の{my} 本+は 古い。 = This paper is new, but my book is old.
 ベン+さん+は 新しい 学生+だ。 = Ben is a new student.
 私+は……。 = And I…
 < 私+は 古い 学生+だ。 = I am an old student.
@@ -335,7 +324,7 @@
 「また 日曜日+に{on}。」 = Tom: Till Sunday, then.
 「また 日曜日+に{on}。」 = Ross: Till Sunday.
 --
-ロンドン+も 函館+も 寒い。 = London and Hakodate are both cold.
+窓+の{of} 外+に 船+は いない。 = Outside the window there is no ship.
 < トム+は いい 友達+だ。 = Tom is a good friend.
 > いい 友達+です+か。 = Is he a good friend?
 @ [PERSON] と [TOOL] で 話す | talk with someone, by some means
