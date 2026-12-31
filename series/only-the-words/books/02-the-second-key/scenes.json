@@ -30,7 +30,7 @@
     "yuri": "nothing he will show"
    },
    "tries": "She asks him small questions. He never answers, and she has stopped minding",
-   "change": "She tells him a foreigner takes her room tomorrow. It is the first news in years that makes him look up",
+   "change": "She tells him somebody from London takes her room tomorrow. It is the first news in years that makes him look up",
    "facts": [
     "old-man-is-yuri"
    ],
@@ -44,7 +44,7 @@
     1,
     3
    ],
-   "target_because": "The tray comes back empty, as always; he looks up at the word foreigner",
+   "target_because": "The tray comes back empty, as always; he looks up at the word London",
    "teaches": {
     "words": [
      "夜",
@@ -55,7 +55,10 @@
      "家",
      "二階",
      "食べる",
-     "全部"
+     "全部",
+     "明日",
+     "来る",
+     "坂"
     ],
     "patterns": [
      "[DO] → plain past: 食べる → 食べた, 作る → 作った"
@@ -97,7 +100,6 @@
    "teaches": {
     "words": [
      "けど",
-     "来る",
      "名前",
      "手",
      "一つ"
@@ -592,8 +594,7 @@
      "走る",
      "立つ",
      "裏",
-     "連れる",
-     "坂"
+     "連れる"
     ],
     "patterns": [
      "[DO] つもり: 話すつもりだった"

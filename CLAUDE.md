@@ -39,7 +39,7 @@ python3 tools/compare.py BOOK/scenes.json BOOK/reader.json
 `/weave-world` for the timeline and links, `/new-series`, `/plan-book`, `/write-chapter`, `/check-book`.
 
 ## Where the work stands
-- Book 1, *The Notebook*, is written. Book 2, *The Second Key*, has an agreed scene plan and no text yet. Next for it: `/write-chapter only-the-words book 2 chapter 1`. Books 3 to 20 have a line or two each in `series/only-the-words/plan.md`.
+- Book 1, *The Notebook*, is written. Book 2, *The Second Key*, has an agreed scene plan, and chapter 1 is drafted and waiting for Arndt's view. Next for it: `/write-chapter only-the-words book 2 chapter 2`. Books 3 to 20 have a line or two each in `series/only-the-words/plan.md`.
 - *Small Tables* (`series/small-tables/`) is a side series of standalone short stories that Ross happens to see. The first, *The Ghost's Soup*, is drafted and waiting for Arndt's view.
 - Next, in order: the master timeline, then a second series linked to the first, to prove the idea before planning dozens. Arndt may prefer to write Book 2 first. Ask.
 - Payoffs marked in `world/threads.json` and `reader_learns` in `world/facts.json` were read off the plan. Treat them as proposals until their book is planned.

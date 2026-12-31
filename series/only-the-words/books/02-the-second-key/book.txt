@@ -1,0 +1,35 @@
+# 夜ご飯 | Supper
+夜、 ご飯+を 作る。 = In the evening I make supper.
+毎日 イカ+だ。 ここ+は 函館+だ+から。 = Every day it's squid. This is Hakodate, after all.
+私+は 森+だ。 この 家+の{of} 大家+だ。 = I am Mori. I am the landlady of this house.
+部屋+は ある+がb、 今+は 人+が いない。 = I have a room, but there is nobody in it now.
+--
+テーブル+の{of} 上+に{on} 私+の{my} ご飯+が ある。 = On the table is my supper.
+お盆+の{of} 上+に{on}+も ご飯+が ある。 = There is a supper on the tray, too.
+お盆+を 持って、 坂+の{of} 上+の{of} 家+に{to} 行く。 = I take the tray and go to the house at the top of the hill.
+夜+は 寒い+がb、 ご飯+は 熱い。 = The evening is cold, but the supper is hot.
+二階+に 人+が いる。 = Upstairs there is somebody.
+--
+今日+も お盆+を 持って 行った。 = Today, too, I took the tray.
+「ご飯+だ+よ。」+とb 私+は 言った。 = “Supper,” I said.
+二階+の{of} 人+は イカ+を 食べた。 = The man upstairs ate his squid.
+「今日+は 海+を 見た？」+とb 私+は 聞いた。 = “Did you look at the sea today?” I asked.
+「船+は いた？」 = Mori: Were there any ships?
+私+は 毎日 聞く+がb、 二階+の{of} 人+は 話さない。 = I ask every day, but the man upstairs doesn't speak.
+私+が 話す+から、 いい。 = I do the talking, so it's all right.
+--
+「明日、 私+の{my} 家+に{to} 新しい 人+が 来る+よ。」+とb 私+は 言った。 = “Somebody new is coming to my house tomorrow,” I said.
+「学生+だ+よ。 日本語+学校+の{of} 学生。」 = Mori: A student. At the Japanese school.
+二階+の{of} 人+は 窓+の{of} 外+を 見た。 = The man upstairs looked out of the window.
+「ロンドン+の{of} 人+だ+よ。」+とb 私+は 言った。 = “It's somebody from London,” I said.
+二階+の{of} 人+は 私+を 見た。 = The man upstairs looked at me.
+「そう、 ロンドン+の{of} 人。 明日 来る+よ。」+とb 私+は もう_一度 言った。 = “That's right, from London. Coming tomorrow,” I said once more.
+--
+今日+も、 二階+の{of} 人+は 全部 食べた。 = Today, too, the man upstairs ate it all.
+私+の{my} 家+の{of} テーブル+の{of} 上+に{on} ご飯+が あった。 = On the table in my house there was a supper.
+私+の{my} ご飯+だ。 = It is mine.
+@ [DO] → plain past: 食べる → 食べた ・ 作る → 作った | eat, ate; make, made
+ご飯+を 作った。 = I made supper.
+全部 食べた。 = He ate it all.
+学生+が 来た。 = A student came.
+! You know 見た and 行った already. Now look at verbs that end in る. Some simply trade る for た: 食べる, 食べた. Others squeeze in a tiny stop: 作る, 作った. If the sound before る is a, u or o, expect the stop. If it is i or e, the verb usually just trades, but not always, so learn each verb with its past. 来る goes its own way: くる becomes きた. Verbs with other endings can wait. Look at what Mrs Mori does with the two. What happens every night is 作る and 行く. What happened on this one night is 食べた and 見た. The first form also does for tomorrow: 明日 来る.
