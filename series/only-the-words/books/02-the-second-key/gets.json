@@ -1,0 +1,17 @@
+{
+ "items": [
+  {"id": "evening", "chapter": 1, "ask": "Who is telling the story in this chapter, and what happens every evening?", "get": "Mrs Mori, Ross's landlady. She lives alone but makes two suppers, and takes one to a man upstairs in another house"},
+  {"id": "upstairs", "chapter": 1, "ask": "What do you know about the man upstairs, and how does he take the news about the new student?", "get": "He never speaks. He looks out of the window until she says London, and then he looks at her, so London means something to him", "not_yet": "That he is a foreigner in hiding, that he knows Ross, or that the house is Ms Sano's. Guessing that he is the old man from the café is fine"},
+  {"id": "own-supper", "chapter": 1, "ask": "How does the chapter end, and what did you take from it?", "get": "She comes home to her own supper, which she has not eaten. She looked after him first, or forgot herself, and she eats alone"}
+ ],
+ "runs": [
+  {"date": "2026-12-31", "reader": "careful AI", "text": {"1": "ed17a171ff"}, "marks": {
+   "evening": ["yes", "leaves her own on her table, and carries a second one to a man upstairs at the top of the hill (97%)"],
+   "upstairs": ["yes", "London seems to mean something to him (95%). The café old man (80%), perhaps the watch friend (45%)"],
+   "own-supper": ["yes", "she feeds him before herself and then eats alone. A little lonely and kind (70%)"]}},
+  {"date": "2026-12-31", "reader": "smaller AI", "text": {"1": "ed17a171ff"}, "marks": {
+   "evening": ["partly", "carries a tray to the man upstairs. Did not mention two suppers. Unsure which house is which"],
+   "upstairs": ["partly", "he looks out, then at her. His reaction is unclear to me (50%)"],
+   "own-supper": ["partly", "not eating, gave her food away, or simply lonely. A quiet hint that something is off (40%)"]}}
+ ]
+}

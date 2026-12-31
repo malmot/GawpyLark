@@ -21,7 +21,7 @@
   {"id": "who-is-ross", "chapter": 10, "ask": "Who is Ross, and why is he in Hakodate?", "get": "Officially a retired office worker learning Japanese. He seems to have another reason", "not_yet": "That he is a former spy, or speaks Japanese well"}
  ],
  "runs": [
-  {"date": "2026-12-31", "reader": "careful AI", "text": {"1": "8245b3df1a", "2": "9d7f518298", "3": "709b17aeff", "4": "ba037b4b01", "5": "160cf629ba", "6": "d9c8b1c6da", "7": "3fb94818ab", "8": "01ed404f01", "9": "0a084d7321", "10": "cdb36e4c0c"}, "marks": {
+  {"date": "2026-12-31", "reader": "careful AI", "text": {"1": "8245b3df1a", "2": "9d7f518298", "3": "b348003314", "4": "095de0d193", "5": "160cf629ba", "6": "6e5f915414", "7": "caef27449f", "8": "01ed404f01", "9": "0a084d7321", "10": "cdb36e4c0c"}, "kept": {"3": "709b17aeff", "4": "ba037b4b01", "6": "d9c8b1c6da", "7": "3fb94818ab"}, "marks": {
    "teacher": ["yes", "much older than a typical student (93% sure)"],
    "second-key": ["yes", "his landlady can come in whenever she likes"],
    "map": ["yes", "perhaps something he didn't want to talk about (50%)"],
@@ -41,7 +41,7 @@
    "vanished": ["yes", "he had only just left and the owner is lying (80%)"],
    "sano-there": ["yes", "out of his sight, perhaps in a back room (65%)"],
    "who-is-ross": ["yes", "the friend is the real reason (60%)"]}},
-  {"date": "2026-12-31", "reader": "smaller AI", "text": {"1": "8245b3df1a", "2": "9d7f518298", "3": "709b17aeff", "4": "ba037b4b01", "5": "160cf629ba", "6": "d9c8b1c6da", "7": "3fb94818ab", "8": "01ed404f01", "9": "0a084d7321", "10": "cdb36e4c0c"}, "marks": {
+  {"date": "2026-12-31", "reader": "smaller AI", "text": {"1": "8245b3df1a", "2": "9d7f518298", "3": "b348003314", "4": "095de0d193", "5": "160cf629ba", "6": "6e5f915414", "7": "caef27449f", "8": "01ed404f01", "9": "0a084d7321", "10": "cdb36e4c0c"}, "kept": {"3": "709b17aeff", "4": "ba037b4b01", "6": "d9c8b1c6da", "7": "3fb94818ab"}, "marks": {
    "teacher": ["partly", "the text never says why. My guess is his age (35%)"],
    "second-key": ["partly", "may hold a key to his room, but the wording is muddled (25%)"],
    "map": ["partly", "a joke, a confusion, or somewhere he doesn't want to name (20%)"],
@@ -61,17 +61,17 @@
    "vanished": ["no", "a person who has left, or something the café keeps showing Ross"],
    "sano-there": ["partly", "she was there too. Did not see that it was at the same time"],
    "who-is-ross": ["partly", "I don't know. Nothing says why he is in Hakodate"]}},
-  {"date": "2026-12-31", "reader": "careful AI", "text": {"1": "c06e758ae0", "10": "9b2b30b986"}, "marks": {
+  {"date": "2026-12-31", "reader": "careful AI", "text": {"1": "553a6a6e09", "10": "aec68ebd2d"}, "kept": {"1": "c06e758ae0", "10": "9b2b30b986"}, "marks": {
    "teacher": ["yes", "he is 54, much older than they would expect a student to be (93%)"],
    "vanished": ["yes", "he was just there, and the owner is covering for him (80%)"],
    "sano-there": ["yes", "in the café while he was, perhaps out of sight (65%)"],
    "who-is-ross": ["yes", "not only for the language. The friend is the real reason (60%)"]}},
-  {"date": "2026-12-31", "reader": "smaller AI", "text": {"1": "c06e758ae0", "10": "9b2b30b986"}, "marks": {
+  {"date": "2026-12-31", "reader": "smaller AI", "text": {"1": "553a6a6e09", "10": "aec68ebd2d"}, "kept": {"1": "c06e758ae0", "10": "9b2b30b986"}, "marks": {
    "teacher": ["partly", "age is the likeliest cue, but that is a guess (35%)"],
    "vanished": ["no", "I don't know where he went or whether he was real in this scene"],
    "sano-there": ["partly", "she was there the day before. The text does not show her"],
    "who-is-ross": ["partly", "a former office worker. Why he is in Hakodate is never stated"]}},
-  {"date": "2026-12-31", "reader": "Arndt", "text": {"10": "9b2b30b986"}, "marks": {
+  {"date": "2026-12-31", "reader": "Arndt", "text": {"10": "aec68ebd2d"}, "kept": {"10": "9b2b30b986"}, "marks": {
    "vanished": ["yes", "I got it"]}}
  ]
 }

@@ -33,7 +33,7 @@ python3 tools/jp.py check | build | text | words BOOK
 python3 tools/prose.py BOOK
 python3 tools/compare.py BOOK/scenes.json BOOK/reader.json
 python3 tools/shape.py BOOK [BOOK ...]
-python3 tools/gets.py status | report | prepare | record BOOK
+python3 tools/gets.py status | report | prepare | record | keep BOOK
 ```
 `BOOK` is a folder such as `series/only-the-words/books/01-the-notebook`.
 
@@ -65,14 +65,14 @@ A new book goes: plan, Arndt agrees, chapter 1, Arndt reads, chapter 2, and so o
 Even for one line: edit `book.txt`, then
 1. `jp.py check BOOK` and `world.py check`: 0 problems.
 2. `prose.py BOOK`: no new run you did not mean.
-3. `gets.py status BOOK`: if it says TO DO, run `/test-story` on that chapter.
+3. `gets.py status BOOK`: if it says TO DO, run `/test-story` on that chapter. If only the Japanese changed and the English is the same, run `gets.py keep BOOK` before committing instead.
 4. `jp.py build BOOK`, or the page Arndt reads will be out of date.
 
 ### Telling Arndt
 Say what changed, what is still weak and what nobody has checked. End with one question that only they can answer. Commit and push when they ask, and leave out `.DS_Store` files.
 
 ## Where the work stands
-- Book 1, *The Notebook*, is written. Book 2, *The Second Key*, has an agreed scene plan, and chapter 1 is drafted and waiting for Arndt's view. Next for it: `/test-story only-the-words book 2 chapter 1`, which has no questions yet, then `/write-chapter only-the-words book 2 chapter 2`. Books 3 to 20 have a line or two each in `series/only-the-words/plan.md`.
+- Book 1, *The Notebook*, is written. Book 2, *The Second Key*, has an agreed scene plan, and chapter 1 is drafted, tested on AI readers, and waiting for Arndt's view. Next for it: `/write-chapter only-the-words book 2 chapter 2`. Books 3 to 20 have a line or two each in `series/only-the-words/plan.md`.
 - *Small Tables* (`series/small-tables/`) is a side series of standalone short stories that Ross happens to see. The first, *The Ghost's Soup*, is drafted and waiting for Arndt's view.
 - Next, in order: the master timeline, then a second series linked to the first, to prove the idea before planning dozens. Arndt may prefer to write Book 2 first. Ask.
 - Payoffs marked in `world/threads.json` and `reader_learns` in `world/facts.json` were read off the plan. Treat them as proposals until their book is planned.
