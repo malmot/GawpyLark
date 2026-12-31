@@ -32,6 +32,7 @@ python3 tools/world.py brief BOOK SCENE
 python3 tools/jp.py check | build | text | words BOOK
 python3 tools/prose.py BOOK
 python3 tools/compare.py BOOK/scenes.json BOOK/reader.json
+python3 tools/shape.py BOOK [BOOK ...]
 ```
 `BOOK` is a folder such as `series/only-the-words/books/01-the-notebook`.
 
