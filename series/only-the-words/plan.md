@@ -98,9 +98,9 @@ Plain form comes first and carries all narration. Polite forms appear only in di
 
 | Books | Taught |
 | --- | --- |
-| 1 | だ, の, ある and いる, plain verbs and ない, が (but), て, から (so), じゃない, たら (if, when), plain past |
+| 1 | だ, の, 「…」と 言う and 聞く, ある and いる, plain verbs and ない, が (but), て, から (so), じゃない, たら (if, when), plain past |
 | 2 to 3 | ている, plans and wants (たい, つもり), と and ば conditionals, けど, のに, とき |
-| 4 to 5 | Clauses that describe a noun, と思う, と言った, こと and の, ように. Enough to tell the notebook again |
+| 4 to 5 | Clauses that describe a noun, と思う, reported speech with と言った, こと and の, ように. Enough to tell the notebook again |
 | 6 to 7 | Giving and receiving, ようだ and らしい, passive, たら and なら compared |
 | 8 | Polite and shop Japanese, because Lin’s job depends on it |
 | 9 to 10 | Causative, ておく, てしまう, はず, わけ |
@@ -113,7 +113,7 @@ The style of speech tells the reader who is close to whom. Tom and Ross always s
 
 - **Kanji from page one.** Every kanji has furigana in Books 1 to 10. After that, only words new to the series have it.
 - **Few new words.** Book 1 averages 10 a chapter. Its first and seventh chapters are higher, mostly names, numbers and dates.
-- **Words come back.** In [one small study](https://www.wgtn.ac.nz/__data/assets/pdf_file/0008/1626146/Waring-Takaki-2003.pdf), readers needed at least eight meetings to have an even chance of recognising a word three months later, and perhaps 20 or 30 to learn it. In Book 1, 46 of the 100 words appear eight times or more. Book 2 relives the same days, which brings back the rest.
+- **Words come back.** In [one small study](https://www.wgtn.ac.nz/__data/assets/pdf_file/0008/1626146/Waring-Takaki-2003.pdf), readers needed at least eight meetings to have an even chance of recognising a word three months later, and perhaps 20 or 30 to learn it. In Book 1, 52 of the 103 words appear eight times or more. Book 2 relives the same days, which brings back the rest.
 - **Help fades.** The sounds in Latin letters stop after Book 3. From Book 6 only new words have a meaning underneath.
 
 ## Not yet tested

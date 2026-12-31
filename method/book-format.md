@@ -21,7 +21,7 @@
 | `@` | A grammar pattern. The lines after it are its drills |
 | `!` | The note under the pattern |
 
-In a line, a **space** separates phrases, `+` joins a particle or ending to its word, and ` = ` comes before the English. Start the English of a spoken line with the speaker and a colon. `{am}` gives a word a different meaning in this one place, with `_` for a space. Close every 「 on its own line.
+In a line, a **space** separates phrases, `+` joins a particle or ending to its word, and ` = ` comes before the English. Start the English of a bare spoken line with the speaker and a colon. When the Japanese names the speaker, the English does too, with no colon: `「はい。」+とb リン+さん+は 言う。 = “Yes,” says Lin.` `{am}` gives a word a different meaning in this one place, with `_` for a space. Close every 「 on its own line.
 
 ## lexicon.tsv
 One word per line, with **tabs** between: word, furigana, sound, meaning, dictionary form. Leave out the last when the word is its own dictionary form.

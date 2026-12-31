@@ -99,9 +99,7 @@
      "けど",
      "来る",
      "名前",
-     "聞く",
      "手",
-     "言う",
      "一つ"
     ],
     "patterns": [
@@ -684,7 +682,7 @@
    "target_because": "The sound of the lock; no sound from inside",
    "teaches": {
     "words": [
-     "とb",
+     "とc",
      "かける",
      "静か",
      "毎晩",

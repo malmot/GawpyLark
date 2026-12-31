@@ -155,6 +155,17 @@ def check(book):
                         if w and depth <= 0 and polite(w): problem(f'chapter {i}: polite form in narration:', w)
                         depth = max(0, depth - sum((a + z).count(q) for q in '」』') + sum(z.count(q) for q in '「『'))
                 if r and depth: problem(f'chapter {i}: a quotation is not closed on its line:', r[1]); depth = 0
+        run, first = 0, True
+        for r in c['story']:
+            if r is None: first = True; continue
+            if '「' not in r[0][0][0][0]: continue
+            flat = [t for g in r[0] for t in g]
+            end = max((n for n, t in enumerate(flat) if '」' in t[0] + t[3]), default=len(flat))
+            if any(t[1] for t in flat[end + 1:]): run, first = 0, False; continue
+            run += 1
+            if first: problem(f'chapter {i}: a scene opens its talk without saying who speaks, in Japanese:', r[1])
+            elif run == 5: problem(f'chapter {i}: five spoken lines in a row with no speaker named:', r[1])
+            first = False
         new, chars = [], 0
         for part, rs in (('story', lines(c)), ('drill', drills(c))):
             for r in rs:

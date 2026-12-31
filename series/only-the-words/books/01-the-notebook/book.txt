@@ -4,51 +4,56 @@
 私+は ロス+だ。 = I am Ross.
 私+は 学生+だ。 = I am a student.
 --
-「先生？」 = Lin: Teacher?
-「いいえ。 学生。」 = Ross: No. A student.
+「先生？」+とb リン+さん+は 言う。 = “Teacher?” says Lin.
+「いいえ。 学生。」+とb 私+は 言う。 = “No. A student,” I say.
 「学生？」 = Lin: A student?
 「はい。 学生。」 = Ross: Yes. A student.
 リン+さん+は 学生+だ。 = Lin is a student.
 --
-「先生？」 = Ben: Teacher?
-「いいえ。 学生。」 = Ross: No. A student.
+「先生？」+とb ベン+さん+は 言う。 = “Teacher?” says Ben.
+「いいえ。 学生。」+とb 私+は 言う。 = “No. A student,” I say.
 ベン+さん+は 学生+だ。 = Ben is a student.
 --
-「先生！」 = Ana: Teacher!
+「先生！」+とb アナ+さん+は 言う。 = “Teacher!” says Ana.
 「いいえ。」 = Ross: No.
 アナ+さん+は 学生+だ。 = Ana is a student.
 --
-「私+は 佐野+です{am}。」 = Sano: I am Sano.
+「私+は 佐野+です{am}。」+とb 佐野+さん+は 言う。 = “I am Sano,” says Ms Sano.
 佐野+さん+は 先生+だ。 = Ms Sano is the teacher.
-「リン+さん+です+か。」 = Sano: Lin?
+「リン+さん+です+か。」+とb 佐野+さん+は 言う。 = “Lin?” says Ms Sano.
 「はい。 リン+です。」 = Lin: Yes. I'm Lin.
 「ベン+さん+です+か。」 = Sano: Ben?
-「はい！」 = Ben: Yes!
+「はい！」+とb ベン+さん+は 言う。 = “Yes!” says Ben.
 「アナ+さん+です+か。」 = Sano: Ana?
 「はい。 アナ+です。」 = Ana: Yes. I'm Ana.
 「ロス+さん+です+か。」 = Sano: Mr Ross?
 「はい。 私+は ロス+です{am}。」 = Ross: Yes. I am Ross.
-「ロス+さん+は…… 学生+です+か。」 = Sano: Mr Ross, you are… a student?
-「はい。 私+は 学生+です{am}。」 = Ross: Yes. I am a student.
+「ロス+さん+は…… 学生+です+か。」+とb 佐野+さん+は 言う。 = “Mr Ross, you are… a student?” says Ms Sano.
+「はい。 私+は 学生+です{am}。」+とb 私+は 言う。 = “Yes. I am a student,” I say.
 > はい。 ロス+さん+は 学生+です。 = Yes. Mr Ross is a student.
 @ [A] は [B] だ | A is B
 私+は 学生+だ。 = I am a student.
 佐野+さん+は 先生+だ。 = Ms Sano is a teacher.
 ここ+は 学校+だ。 = This is the school.
 ! は marks what you are talking about. だ says what it is, and it is the same for I, you or she. To ask, just raise your voice: 学生？ In class you will hear です where the notebook has だ. For now, read it as the same word on its best behaviour. This book teaches the plain forms first, and the polite ones wait their turn.
+@ 「…」と [A]は 言う | “…,” says A
+「学生？」+とb リン+さん+は 言う。 = “A student?” says Lin.
+「先生！」+とb アナ+さん+は 言う。 = “Teacher!” says Ana.
+「はい。」+とb 私+は 言う。 = “Yes,” I say.
+! The words come first, then と, which works like a closing quotation mark you can hear. Then who, then 言う. When two people take turns, Japanese soon stops saying who. Count the turns, and look for a name.
 # これは 誰の 鍵ですか | Whose key is this?
 森+さん+は 大家+さん+だ。 = Mrs Mori is the landlady.
 ここ+は 森+さん+の 部屋+だ。 = This is Mrs Mori's room.
 ここ+は 私+の{my} 部屋+だ。 = This is my room.
 --
-「これ+は 鍵。」 = Mori: This is a key.
-「私+の{my} 鍵+です+か。」 = Ross: Is it my key?
+「これ+は 鍵。」+とb 森+さん+は 言う。 = “This is a key,” says Mrs Mori.
+「私+の{my} 鍵+です+か。」+とb 私+は 聞く。 = “Is it my key?” I ask.
 「そう。 ロス+さん+の 鍵。」 = Mori: That's right. Your key, Mr Ross.
 「それ+は 何+です+か。」 = Ross: What is that?
 「これ？ これ+も 鍵。」 = Mori: This? This is a key too.
 --
-「誰+の 鍵+です+か。」 = Ross: Whose key is it?
-「私+の{my} 鍵。」 = Mori: My key.
+「誰+の 鍵+です+か。」+とb 私+は 聞く。 = “Whose key is it?” I ask.
+「私+の{my} 鍵。」+とb 森+さん+は 言う。 = “My key,” says Mrs Mori.
 「何+の{of} 鍵+です+か。」 = Ross: What is it the key to?
 「部屋+の{of} 鍵。」 = Mori: It's a room key.
 「誰+の 部屋+です+か。」 = Ross: Whose room?
@@ -64,30 +69,34 @@
 誰+の 部屋？ = Whose room is it?
 何+の{of} 鍵？ = What is the key to?
 ! の hooks one noun to the next, owner first. It chains as long as you like: ロスさんの 部屋の 鍵 is “the key of the room of Ross”. これ is a thing near me, それ a thing near you.
+@ 「…」と [A]は 聞く | “…?” asks A
+「これ+は 誰+の 鍵？」+とb 森+さん+は 聞く。 = “Whose key is this?” asks Mrs Mori.
+「誰+の 鍵？」+とb 私+は 聞く。 = “Whose key is it?” I ask.
+! 聞く is to ask. Here is another way to tell two people apart: Ross says です to his landlady, and she never says it back.
 # 友達の 時計 | A friend's watch
 ここ+は 私+の{my} 部屋+だ。 = This is my room.
 これ+は 私+の{my} 鍵+だ。 = This is my key.
 --
-「それ+は なに？」 = Mori: What's that?
-「これ+は 本+です。」 = Ross: This is a book.
+「それ+は なに？」+とb 森+さん+は 聞く。 = “What's that?” asks Mrs Mori.
+「これ+は 本+です。」+とb 私+は 言う。 = “This is a book,” I say.
 「何+の{of} 本？」 = Mori: What kind of book?
 「日本語+の{of} 本+です。」 = Ross: A Japanese book.
-「これ+も 本？」 = Mori: Is this a book too?
+「これ+も 本？」+とb 森+さん+は 聞く。 = “Is this a book too?” asks Mrs Mori.
 「いいえ。 それ+は 地図+です。」 = Ross: No. That's a map.
 「何+の{of} 地図？」 = Mori: A map of what?
 「函館+の{of} 地図+です。」 = Ross: A map of Hakodate.
 --
-「函館！ ここ+は 学校+だ+ね。」 = Mori: Hakodate! Here's the school, isn't it.
-「はい。 学校+です。」 = Ross: Yes. The school.
+「函館！ ここ+は 学校+だ+ね。」+とb 森+さん+は 言う。 = “Hakodate! Here's the school, isn't it,” says Mrs Mori.
+「はい。 学校+です。」+とb 私+は 言う。 = “Yes. The school,” I say.
 「ここ+は ロス+さん+の 部屋。」 = Mori: Here's your room.
 「はい。 私+の{my} 部屋+です。」 = Ross: Yes. My room.
-「ここ+は なに？」 = Mori: And what's here?
+「ここ+は なに？」+とb 森+さん+は 聞く。 = “And what's here?” asks Mrs Mori.
 「……ここ+です+か。」 = Ross: …Here?
 「そう。 ここ。」 = Mori: That's right. Here.
-「ここ+は 海+です。」 = Ross: That is the sea.
+「ここ+は 海+です。」+とb 私+は 言う。 = “That is the sea,” I say.
 --
-「それ+は ロス+さん+の 時計？」 = Mori: Is that your watch?
-「いいえ。」 = Ross: No.
+「それ+は ロス+さん+の 時計？」+とb 森+さん+は 聞く。 = “Is that your watch?” asks Mrs Mori.
+「いいえ。」+とb 私+は 言う。 = “No,” I say.
 「誰+の 時計？」 = Mori: Whose watch is it?
 「……友達+の 時計+です。」 = Ross: …It's a friend's watch.
 --
@@ -110,14 +119,14 @@
 先生+が いる。 = The teacher is there.
 リン+さん+が いる。 アナ+さん+も いる。 = Lin is there. Ana is there too.
 ベン+さん+が いない。 = Ben isn't there.
-「ベン+さん+は どこ+です+か。」 = Sano: Where is Ben?
-「ここ！」 = Ben: Here!
+「ベン+さん+は どこ+です+か。」+とb 佐野+さん+は 聞く。 = “Where is Ben?” asks Ms Sano.
+「ここ！」+とb ベン+さん+は 言う。 = “Here!” says Ben.
 「どこ+です+か。」 = Sano: Where?
 「ここ！ 外！」 = Ben: Here! Outside!
 ベン+さん+は 窓+の{of} 外+に いる。 = Ben is outside the window.
 --
-「それ+は ロス+さん+の 時計？」 = Ana: Is that your watch?
-「いいえ。 友達+の 時計。」 = Ross: No. A friend's watch.
+「それ+は ロス+さん+の 時計？」+とb アナ+さん+は 聞く。 = “Is that your watch?” asks Ana.
+「いいえ。 友達+の 時計。」+とb 私+は 言う。 = “No. A friend's watch,” I say.
 「友達+は 函館+に いる？」 = Ana: Is your friend in Hakodate?
 「いない。」 = Ross: No, he isn't.
 「どこ+に いる？」 = Ana: Where is he?
@@ -144,17 +153,17 @@
 イカ？ = A squid?
 そう。 イカ+だ。 = That's right. A squid.
 --
-「森+さん、 机+の{of} 上+に イカ+が……。」 = Ross: Mrs Mori, on the desk, there's a squid…
-「そう。 ロス+さん+の イカ。」 = Mori: That's right. Your squid.
+「森+さん、 机+の{of} 上+に イカ+が……。」+とb 私+は 言う。 = “Mrs Mori, on the desk, there's a squid…” I say.
+「そう。 ロス+さん+の イカ。」+とb 森+さん+は 言う。 = “That's right. Your squid,” says Mrs Mori.
 「私+の{my} イカ+です+か。」 = Ross: My squid?
 「そう。 ここ+は 函館+だ+よ。」 = Mori: That's right. This is Hakodate, you know.
 --
-「森+さん、 私+の{my} 本+は どこ+です+か。」 = Ross: Mrs Mori, where is my book?
-「机+の{of} 上。」 = Mori: On the desk.
+「森+さん、 私+の{my} 本+は どこ+です+か。」+とb 私+は 聞く。 = “Mrs Mori, where is my book?” I ask.
+「机+の{of} 上。」+とb 森+さん+は 言う。 = “On the desk,” says Mrs Mori.
 「いいえ。 机+の{of} 上+は イカ+です。」 = Ross: No. What's on the desk is a squid.
 「イカ+の{of} 下？」 = Mori: Under the squid?
 「イカ+の{of} 下+は 机+です。」 = Ross: What's under the squid is the desk.
-「机+の{of} 下+は？」 = Mori: And under the desk?
+「机+の{of} 下+は？」+とb 森+さん+は 聞く。 = “And under the desk?” asks Mrs Mori.
 「……はい。 机+の{of} 下+です。」 = Ross: …Yes. It's under the desk.
 「地図+も ある？」 = Mori: Is the map there too?
 「はい。 地図+も 机+の{of} 下+です。」 = Ross: Yes. The map is under the desk too.
@@ -171,21 +180,21 @@
 # おじいさんは 話さない | The old man doesn't speak
 私+は 喫茶店+に{to} 行く。 = I go to a café.
 喫茶店+に マスター+が いる。 = In the café there is the owner.
-「こんにちは。 マスター+です{am}。」 = Owner: Hello. I'm the owner.
-「こんにちは。 ロス+です{am}。」 = Ross: Hello. I'm Ross.
+「こんにちは。 マスター+です{am}。」+とb マスター+は 言う。 = “Hello. I'm the owner,” says the owner.
+「こんにちは。 ロス+です{am}。」+とb 私+は 言う。 = “Hello. I'm Ross,” I say.
 私+は コーヒー+を 飲む。 = I drink coffee.
 --
 窓+の{of} テーブル+に{at} おじいさん+が いる。 = At the window table there is an old man.
 おじいさん+も コーヒー+を 飲む。 = The old man is drinking coffee too.
-「こんにちは。」 = Ross: Hello.
+「こんにちは。」+とb 私+は 言う。 = “Hello,” I say.
 おじいさん+は 話さない。 = The old man doesn't speak.
-「……こんにちは。」 = Ross: …Hello.
+「……こんにちは。」+とb 私+は 言う。 = “…Hello,” I say.
 おじいさん+は コーヒー+を 飲む。 = The old man drinks his coffee.
 --
-「ロス+さん。 おじいさん+は 話しません。」 = Owner: Mr Ross. The old man doesn't speak.
-「日本語+を 話します+か。」 = Ross: Does he speak Japanese?
+「ロス+さん。 おじいさん+は 話しません。」+とb マスター+は 言う。 = “Mr Ross. The old man doesn't speak,” says the owner.
+「日本語+を 話します+か。」+とb 私+は 聞く。 = “Does he speak Japanese?” I ask.
 「……おじいさん+は 話しません。」 = Owner: …The old man doesn't speak.
-「私+も 話しません。」 = Ross: Neither do I.
+「私+も 話しません。」+とb 私+は 言う。 = “Neither do I,” I say.
 --
 おじいさん+は 海+を 見る。 = The old man looks at the sea.
 私+も 海+を 見る。 = I look at the sea too.
@@ -210,38 +219,38 @@
 ! Finish the first sentence completely, add が, and go on. This is a different が from the one in 窓が ある. The two things you are comparing each take は.
 # 八日 | The eighth
 私+は 学校+に いる{am}。 = I am at school.
-「今日+は 何日+です+か。」 = Sano: What is the date today?
-「8！」 = Ben: Eight!
-「いいえ。 リン+さん。」 = Sano: No. Lin.
+「今日+は 何日+です+か。」+とb 佐野+さん+は 聞く。 = “What is the date today?” asks Ms Sano.
+「8！」+とb ベン+さん+は 言う。 = “Eight!” says Ben.
+「いいえ。 リン+さん。」+とb 佐野+さん+は 言う。 = “No. Lin,” says Ms Sano.
 「四月 八日+です。」 = Lin: It's the eighth of April.
 「はい。 八日+です。 アナ+さん。」 = Sano: Yes. The eighth. Ana.
 「八日+です。」 = Ana: It's the eighth.
 「はい。 ロス+さん。」 = Sano: Yes. Mr Ross.
-「……四日+です。」 = Ross: …It's the fourth.
+「……四日+です。」+とb 私+は 言う。 = “…It's the fourth,” I say.
 --
-「いいえ。 『よっか』+は 4+です。 『ようか』+は 8+です。」 = Sano: No. Yokka is four. Yōka is eight.
+「いいえ。 『よっか』+は 4+です。 『ようか』+は 8+です。」+とb 佐野+さん+は 言う。 = “No. Yokka is four. Yōka is eight,” says Ms Sano.
+「もう_一度。」+とb 佐野+さん+は 言う。 = “Once more,” says Ms Sano.
+「ようか。」+とb 私+は 言う。 = “The eighth,” I say.
 「もう_一度。」 = Sano: Once more.
 「ようか。」 = Ross: The eighth.
-「もう_一度。」 = Sano: Once more.
-「ようか。」 = Ross: The eighth.
-「……もう_一度。」 = Sano: …Once more.
+「……もう_一度。」+とb 佐野+さん+は 言う。 = “…Once more,” says Ms Sano.
 「ようか。」 = Ross: The eighth.
 --
 先生+は 話さない。 = The teacher doesn't speak.
 先生+は 窓+の{of} 外+を 見る。 = The teacher looks out of the window.
-「先生……？」 = Ana: Teacher…?
-「はい。 ようか+です。 今日+は 四月 八日+です。」 = Sano: Yes. The eighth. Today is the eighth of April.
+「先生……？」+とb アナ+さん+は 言う。 = “Teacher…?” says Ana.
+「はい。 ようか+です。 今日+は 四月 八日+です。」+とb 佐野+さん+は 言う。 = “Yes. The eighth. Today is the eighth of April,” says Ms Sano.
 --
 私+は 喫茶店+に{to} 行く。 コーヒー+を 飲む。 = I go to the café. I drink coffee.
 窓+の{of} テーブル+に{at} おじいさん+が いる。 = The old man is at the window table.
 喫茶店+に カレンダー+が ある。 = There is a calendar in the café.
-「マスター。 今日+は 四月 八日+です+ね。」 = Ross: It's the eighth of April today, isn't it?
-「はい。 四月 八日+です。」 = Owner: Yes. The eighth of April.
+「マスター。 今日+は 四月 八日+です+ね。」+とb 私+は 言う。 = “It's the eighth of April today, isn't it?” I say.
+「はい。 四月 八日+です。」+とb マスター+は 言う。 = “Yes. The eighth of April,” says the owner.
 「カレンダー+は 十月+です。」 = Ross: The calendar says October.
 マスター+は カレンダー+を 見る。 = The owner looks at the calendar.
 「はい。 十月+です。」 = Owner: Yes. October.
-「間違い+です+か。」 = Ross: Is it a mistake?
-「……はい。 間違い+です。」 = Owner: …Yes. It's a mistake.
+「間違い+です+か。」+とb 私+は 聞く。 = “Is it a mistake?” I ask.
+「……はい。 間違い+です。」+とb マスター+は 言う。 = “…Yes. It's a mistake,” says the owner.
 おじいさん+は カレンダー+を 見ない。 = The old man doesn't look at the calendar.
 --
 私+は 毎日 喫茶店+に{to} 行って、 コーヒー+を 飲む。 = Every day I go to the café and drink coffee.
@@ -258,28 +267,28 @@
 ! The first verb changes its ending to て and leaves the sentence hanging, so another action can follow. 行く becomes 行って. The last verb closes the sentence for all of them.
 # 古い 学生 | An old student
 今日+は ごみ+の{of} 日+だ+から、 森+さん+は 外+に いる。 = Today is rubbish day, so Mrs Mori is outside.
-「ロス+さん。 これ+は ロス+さん+の ごみ？」 = Mori: Mr Ross. Is this your rubbish?
-「はい。 私+の{my} ごみ+です。」 = Ross: Yes. It's my rubbish.
+「ロス+さん。 これ+は ロス+さん+の ごみ？」+とb 森+さん+は 聞く。 = “Mr Ross. Is this your rubbish?” asks Mrs Mori.
+「はい。 私+の{my} ごみ+です。」+とb 私+は 言う。 = “Yes. It's my rubbish,” I say.
 森+さん+は ごみ+を 見る。 = Mrs Mori looks at the rubbish.
 --
-「これ+は 紙+だ+ね。」 = Mori: This is paper, isn't it?
-「はい。 紙+です。」 = Ross: Yes. Paper.
+「これ+は 紙+だ+ね。」+とb 森+さん+は 言う。 = “This is paper, isn't it?” says Mrs Mori.
+「はい。 紙+です。」+とb 私+は 言う。 = “Yes. Paper,” I say.
 「新しい 紙+だ+ね。 いい 紙+だ+ね。」 = Mori: It's new paper, isn't it? Good paper.
 「……はい。」 = Ross: …Yes.
-「ごみ？」 = Mori: Rubbish?
+「ごみ？」+とb 森+さん+は 聞く。 = “Rubbish?” asks Mrs Mori.
 「いいえ。 間違い+です。」 = Ross: No. It's a mistake.
 「そう。 いい 紙+だ+から、 ごみ+じゃない+ね。」 = Mori: Is it. It's good paper, so it isn't rubbish.
 森+さん+は 紙+を 見る。 もう_一度 見る。 = Mrs Mori looks at the paper. She looks once more.
-「はい、 ロス+さん。 いい 紙+だ+よ。」 = Mori: Here you are, Mr Ross. It's good paper, you know.
+「はい、 ロス+さん。 いい 紙+だ+よ。」+とb 森+さん+は 言う。 = “Here you are, Mr Ross. It's good paper, you know,” says Mrs Mori.
 --
 私+は 学校+に いる{am}。 = I am at school.
 机+の{of} 上+に この 紙+が ある。 私+の{my} 本+も ある。 = On the desk there is this paper. There is my book, too.
 ベン+さん+は 私+の{my} 本+を 見る。 = Ben looks at my book.
-「この 本+は 古い+ね。」 = Ben: This book's old, isn't it?
-「そう。 古い。」 = Ross: That's right. It's old.
+「この 本+は 古い+ね。」+とb ベン+さん+は 言う。 = “This book's old, isn't it?” says Ben.
+「そう。 古い。」+とb 私+は 言う。 = “That's right. It's old,” I say.
 「ロス+さん+の 本？」 = Ben: Is it yours?
 「……いいえ。 友達+の 本。」 = Ross: …No. A friend's book.
-「時計+も 友達+の 時計+だ+ね。」 = Ben: The watch is a friend's too, isn't it?
+「時計+も 友達+の 時計+だ+ね。」+とb ベン+さん+は 言う。 = “The watch is a friend's too, isn't it?” says Ben.
 「はい。」 = Ross: Yes.
 「いい 友達+だ+ね。」 = Ben: That's a good friend.
 --
@@ -302,26 +311,26 @@
 トム+は 古い 友達+だ。 = Tom is an old friend.
 トム+は ロンドン+に いる+がb、 私+は 函館+に いる{am}。 = Tom is in London, but I am in Hakodate.
 --
-「元気？」 = Tom: Are you well?
-「元気+だ+よ。 トム+は？」 = Ross: I'm well. And you?
+「元気？」+とb トム+は 聞く。 = “Are you well?” asks Tom.
+「元気+だ+よ。 トム+は？」+とb 私+は 言う。 = “I'm well. And you?” I say.
 「元気。 ロンドン+は 寒い。」 = Tom: I'm well. London is cold.
 「函館+も 寒い。」 = Ross: Hakodate is cold too.
-「学校+は いい？」 = Tom: Is the school good?
+「学校+は いい？」+とb トム+は 聞く。 = “Is the school good?” asks Tom.
 「いい+よ。 小さい 学校+だ。 いい 先生+が いる。」 = Ross: It's good. It's a small school. There is a good teacher.
 「窓+の{of} 外+に 船+が ある？」 = Tom: Are there ships outside your window?
 「船+が いる。」 = Ross: There are ships.
 --
-「友達+は いる？」 = Tom: Do you have any friends?
-「毎日 喫茶店+に{to} 行く。 マスター+と 話す。」 = Ross: I go to a café every day. I talk with the owner.
+「友達+は いる？」+とb トム+は 聞く。 = “Do you have any friends?” asks Tom.
+「毎日 喫茶店+に{to} 行く。 マスター+と 話す。」+とb 私+は 言う。 = “I go to a café every day. I talk with the owner,” I say.
 「そう。 いい+ね。」 = Tom: I see. That's nice.
 「おじいさん+も いる。 おじいさん+は 話さない。」 = Ross: There's an old man, too. He doesn't speak.
 トム+は 話さない。 = Tom doesn't speak.
-「……トム？」 = Ross: …Tom?
-「どこ+の{of} 喫茶店？」 = Tom: Which café is this?
+「……トム？」+とb 私+は 聞く。 = “…Tom?” I ask.
+「どこ+の{of} 喫茶店？」+とb トム+は 聞く。 = “Which café is this?” asks Tom.
 --
 私+は 時計+を 見る。 = I look at the watch.
-「小さい 喫茶店+だ。」 = Ross: It's a small café.
-「……そう。 おじいさん+が 話したら、 電話+して。」 = Tom: …I see. If the old man speaks, phone me.
+「小さい 喫茶店+だ。」+とb 私+は 言う。 = “It's a small café,” I say.
+「……そう。 おじいさん+が 話したら、 電話+して。」+とb トム+は 言う。 = “…I see. If the old man speaks, phone me,” says Tom.
 「……日曜日+に{on} 話す。」 = Ross: …I'll tell you on Sunday.
 「また 日曜日+に{on}。」 = Tom: Till Sunday, then.
 「また 日曜日+に{on}。」 = Ross: Till Sunday.
@@ -334,7 +343,7 @@
 トム+と 話す。 = I talk with Tom.
 電話+で 話す。 = I talk by phone.
 日本語+で{in} 話す。 = I talk in Japanese.
-! と is the person you do it with. で is the thing you do it with. Two も in a row mean “both”: ロンドンも 函館も.
+! This と is not the one that closes a quotation. It is the person you do it with. で is the thing you do it with. Two も in a row mean “both”: ロンドンも 函館も.
 @ [HAPPENS]たら、 [THEN] | if …, then …
 おじいさん+が 話したら、 電話+して。 = If the old man speaks, phone me.
 友達+が いたら、 喫茶店+に{to} 行く。 = If my friend is there, I'll go to the café.
@@ -342,41 +351,41 @@
 ! The first half has to happen before the second half can. It covers both “if” and “when”, and Japanese leaves you to work out which one the speaker expects. して is the hanging form of する (do). Left at the end like this, it is a request between friends.
 # 前は 何でしたか | What were you before?
 昨日、 私+は 学校+に{to} 行った。 = Yesterday I went to school.
-「リン+さん+は 今、 学生+です。 前+は 何+でした{were_you}+か。」 = Sano: Lin, now you are a student. What were you before?
-「会社員+でした。」 = Lin: I was an office worker.
+「リン+さん+は 今、 学生+です。 前+は 何+でした{were_you}+か。」+とb 佐野+さん+は 聞いた。 = “Lin, now you are a student. What were you before?” asked Ms Sano.
+「会社員+でした。」+とb リン+さん+は 言った。 = “I was an office worker,” said Lin.
 「ベン+さん+は？」 = Sano: And Ben?
 「学生！」 = Ben: A student!
-「今+も 学生+です+ね。」 = Sano: You're still a student now.
-「アナ+さん+は？」 = Sano: And Ana?
+「今+も 学生+です+ね。」+とb 佐野+さん+は 言った。 = “You're still a student now,” said Ms Sano.
+「アナ+さん+は？」+とb 佐野+さん+は 聞いた。 = “And Ana?” asked Ms Sano.
 「先生+でした。」 = Ana: I was a teacher.
 「いい 先生+でした+か。」 = Sano: Were you a good teacher?
 「……いいえ。」 = Ana: …No.
 --
-「ロス+さん+は 前、 何+でした{were_you}+か。」 = Sano: Mr Ross, what were you before?
-「会社員+でした。」 = Ross: I was an office worker.
+「ロス+さん+は 前、 何+でした{were_you}+か。」+とb 佐野+さん+は 聞いた。 = “Mr Ross, what were you before?” asked Ms Sano.
+「会社員+でした。」+とb 私+は 言った。 = “I was an office worker,” I said.
 「何+の{of} 会社+でした+か。」 = Sano: What kind of company was it?
 「地図+の{of} 会社+でした。 ロンドン+の{of} 会社+です。」 = Ross: It was a map company. A London company.
 ベン+さん+は 私+を 見た。 = Ben looked at me.
-「いい 会社+でした+か。」 = Sano: Was it a good company?
-「……古い 会社+でした。」 = Ross: …It was an old company.
+「いい 会社+でした+か。」+とb 佐野+さん+は 聞いた。 = “Was it a good company?” asked Ms Sano.
+「……古い 会社+でした。」+とb 私+は 言った。 = “…It was an old company,” I said.
 --
 喫茶店+に{to} 行ったら、 カレンダー+は 四月+だった。 = When I went to the café, the calendar said April.
 窓+の{of} テーブル+に{at} おじいさん+は いなかった。 = The old man was not at the window table.
-「マスター。 カレンダー+は 四月+です+ね。」 = Ross: The calendar says April.
-「はい。 前+は 間違い+でした。」 = Owner: Yes. It was a mistake before.
+「マスター。 カレンダー+は 四月+です+ね。」+とb 私+は 言った。 = “The calendar says April,” I said.
+「はい。 前+は 間違い+でした。」+とb マスター+は 言った。 = “Yes. It was a mistake before,” said the owner.
 「おじいさん+は どこ+です+か。」 = Ross: Where is the old man?
 「おじいさん……？」 = Owner: Old man…?
 「窓+の{of} テーブル+の{of} おじいさん+です。」 = Ross: The old man at the window table.
-「ロス+さん。 ここ+に おじいさん+は いません。」 = Owner: Mr Ross. There is no old man here.
+「ロス+さん。 ここ+に おじいさん+は いません。」+とb マスター+は 言った。 = “Mr Ross. There is no old man here,” said the owner.
 「前+は いました。」 = Ross: He was here before.
 「いいえ。 いませんでした。」 = Owner: No. He wasn't.
 --
 マスター+は 話さなかった。 私+も 話さなかった。 = The owner didn't speak. I didn't speak either.
 私+は 窓+の{of} テーブル+を 見た。 = I looked at the window table.
 おじいさん+は いなかった+がb、 テーブル+の{of} 上+に コーヒー+が あった。 = The old man was not there, but on the table there was a coffee.
-「マスター。」 = Ross: Excuse me.
+「マスター。」+とb 私+は 言った。 = “Excuse me,” I said.
 「はい。」 = Owner: Yes.
-「この コーヒー+は 熱い+です。」 = Ross: This coffee is hot.
+「この コーヒー+は 熱い+です。」+とb 私+は 言った。 = “This coffee is hot,” I said.
 > 昨日、 私+も 喫茶店+に いました。 = Yesterday, I was in the café too.
 @ だ → だった ・ 見る → 見た ・ いない → いなかった | was, did, didn't
 カレンダー+は 十月+だった。 = The calendar said October.

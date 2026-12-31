@@ -15,14 +15,15 @@
 - **One pattern, or two, per chapter.** Each has a template, a plain-English line, two to four drill lines and a short note. The note says why, and points at something in the story when it can.
 - **Help fades in a climbing series.** Sounds in Latin letters stop after Book 3. From Book 6 only new words have a meaning underneath. After Book 10 only words new to the series have furigana. Set this in each `book.json`.
 - **Speech style shows closeness.** Who uses plain form to whom is a story fact. A switch to です can end a friendship.
+- **The Japanese must say who is speaking.** A reader with the English hidden has to be able to follow every conversation. Use 「…」と [A]は 言う or 聞く. Tag the first spoken line of a scene, any line where the turns stop alternating, and most lines when three or more people talk. Between two people, leave some lines bare, as Japanese novels do, but never more than four in a row. `jp.py check` tests the first line and the four.
 - **Natural before simple.** If a beginner sentence is something no Japanese person would say, change the scene until it is natural.
 
 ## Order of grammar in a climbing series
 | Books | Taught |
 | --- | --- |
-| 1 | だ, の, ある and いる, plain verbs and ない, が (but), て, から (so), じゃない, たら, plain past |
+| 1 | だ, の, 「…」と 言う and 聞く, ある and いる, plain verbs and ない, が (but), て, から (so), じゃない, たら, plain past |
 | 2 to 3 | ている, たい, つもり, と and ば conditionals, けど, のに, とき |
-| 4 to 5 | Clauses that describe a noun, と思う, と言った, こと and の, ように |
+| 4 to 5 | Clauses that describe a noun, と思う, reported speech with と言った, こと and の, ように |
 | 6 to 7 | Giving and receiving, ようだ and らしい, passive, たら and なら compared |
 | 8 | Polite and shop Japanese |
 | 9 to 10 | Causative, ておく, てしまう, はず, わけ |

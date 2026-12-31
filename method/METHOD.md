@@ -43,3 +43,5 @@ Side by side, order shuffled, one question at a time. AI preference is a hint. *
 
 ## What we have learned
 (Date, what Arndt said, what changed.)
+
+- **31 December 2026.** With the English hidden in Book 1, there was no way to know who was speaking: the names were only in the English. Speech tags (と 言う, と 聞く) now start in Book 1, chapter 1, and `jp.py check` looks for talk with no named speaker.

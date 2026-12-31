@@ -14,6 +14,8 @@
 ベン	ベン	Ben	Ben
 アナ	アナ	Ana	Ana
 佐野	佐野[さの]	Sano	Sano
+とb	と	to	(quote)
+言う	言[い]う	iu	say
 です	です	desu	is	だ
 か	か	ka	(question)
 森	森[もり]	Mori	Mori
@@ -27,6 +29,7 @@
 何	何[なん]	nan	what
 も	も	mo	also
 誰	誰[だれ]	dare	who
+聞く	聞[き]く	kiku	ask
 なに	何[なに]	nani	what	何
 本	本[ほん]	hon	book
 日本語	日本語[にほんご]	nihongo	Japanese
@@ -124,3 +127,5 @@
 いたら	いたら	itara	if there is	いる
 行ったら	行[い]ったら	ittara	when went	行く
 して	して	shite	do
+言った	言[い]った	itta	said	言う
+聞いた	聞[き]いた	kiita	asked	聞く
