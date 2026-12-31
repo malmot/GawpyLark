@@ -1,5 +1,5 @@
 {
- "i-am-ross": {"plant": "only-the-words/01/1", "first_reading": "The older man is mistaken for the teacher", "second_reading": "His first sentence is a lie. The teacher hears the voice and writes \"Yes. Mr Ross is a student\"", "payoff": "only-the-words/05", "status": "planted"},
+ "i-am-ross": {"plant": "only-the-words/01/1", "first_reading": "The older man is mistaken for the teacher", "second_reading": "The first line he writes is a lie. The teacher knows the voice, and answers only the half that is true: \"Yes. Mr Ross is a student\"", "payoff": "only-the-words/05", "status": "planted"},
  "the-second-key": {"plant": "only-the-words/01/2", "first_reading": "A landlady keeps a spare", "second_reading": "She is telling him she can come in. Ms Sano is a landlady too: Yuri is her lodger", "payoff": "only-the-words/02/4", "status": "planted"},
  "a-friends-watch": {"plant": "only-the-words/01/3", "first_reading": "Mrs Mori is curious about a map", "second_reading": "The mark in the sea is the pick-up point. The watch is Yuri's", "payoff": "only-the-words/05", "status": "planted"},
  "ben-at-the-window": {"plant": "only-the-words/01/4", "first_reading": "Ben is late and playing the fool", "second_reading": "He has come from Ross's room. Ms Sano corrects the ship as a boatman's daughter would", "payoff": "only-the-words/04", "status": "planted"},

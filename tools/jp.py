@@ -50,26 +50,27 @@ def parse(p):
         try:
             if l[0] == '#':
                 a, b = l[1:].split('|'); mode = 's'
-                ch.append(dict(t=a.strip(), e=b.strip(), story=[], red=None, pats=[])); continue
+                ch.append(dict(t=a.strip(), e=b.strip(), story=[], own=None, red=None, pats=[])); continue
             c = ch[-1]
             if l == '--': c['story'].append(None); continue
             if l[0] == '@':
                 a, b = l[1:].rsplit('|', 1); mode = 'd'
                 c['pats'].append(dict(f=a.strip(), e=b.strip(), drill=[], note='')); continue
             if l[0] == '!': c['pats'][-1]['note'] = l[1:].strip(); continue
-            red = l[0] == '>'
-            jp, en = l.lstrip('> ').rsplit(' = ', 1)
+            red, own = l[0] == '>', l[0] == '<'
+            jp, en = l.lstrip('<> ').rsplit(' = ', 1)
         except (ValueError, IndexError):
             raise Bad(f'{where}: not in the book format. See method/book-format.md')
         row = (toks(jp, where), en.strip())
         if red: c['red'] = row
+        elif own: c['own'] = row
         elif mode == 'd': c['pats'][-1]['drill'].append(row)
         else: c['story'].append(row)
     if not ch: raise Bad(f'{p} has no chapters yet')
     return ch
 
 def words(row): return [t[1] for g in row[0] for t in g if t[1]]
-def lines(c): return [r for r in c['story'] if r] + ([c['red']] if c['red'] else [])
+def lines(c): return [r for r in c['story'] if r] + [c[k] for k in ('own', 'red') if c[k]]
 def drills(c): return [r for p in c['pats'] for r in p['drill']]
 
 def books_of(series):
@@ -215,8 +216,11 @@ def build(book):
     out = ''
     for i, c in enumerate(B, 1):
         k = len(seen); body = ''.join('<hr>' if r is None else row(r) for r in c['story'])
-        red = row(c['red']) if c['red'] else ''; n = len(seen) - k
-        if red: red = f'<aside class=red><p>{e(meta.get("red_label", "In red ink"))}</p>{red}</aside>'
+        red = ''
+        if c['own']: red += f'<div class=own><p>{e(meta.get("own_label", "In the notebook"))}</p>{row(c["own"])}</div>'
+        if c['red']: red += f'<p>{e(meta.get("red_label", "In red ink"))}</p>{row(c["red"])}'
+        n = len(seen) - k
+        if red: red = f'<aside class=red>{red}</aside>'
         ps = ''.join(f'<section class=pat><h3>Pattern</h3><p class=f lang=ja>{A(p["f"])}</p><p>{e(p["e"])}</p>' + ''.join(map(row, p['drill'])) + f'<p class=note>{A(p["note"])}</p></section>' for p in c['pats'])
         out += f'<article id=c{i}><header><h2 lang=ja>{A(c["t"])}</h2><p>Chapter {i}. {e(c["e"])}. <span>{n} new words</span></p></header>{body}\n{red}{ps}</article>'
     cover = book / 'cover.svg'
@@ -233,10 +237,10 @@ def text(book, args):
     n = int(args[args.index('--through') + 1]) if '--through' in args else 10**6
     for i, c in enumerate(parse(book / 'book.txt')[:n], 1):
         print(f"\n# Chapter {i}: {c['t']} ({c['e']})")
-        for r in c['story'] + ([c['red']] if c['red'] else []):
+        for r in c['story'] + [c[k] for k in ('own', 'red') if c[k]]:
             if r is None: print('\n---'); continue
             jp = ''.join(a + re.sub('[a-z]+$', '', w).replace('_', '') + z for g in r[0] for a, w, _, z in g)
-            print(('(in red) ' if r is c['red'] else '') + jp + ('' if '--japanese' in args else '  = ' + r[1]))
+            print(('(written) ' if r is c['own'] else '(in red) ' if r is c['red'] else '') + jp + ('' if '--japanese' in args else '  = ' + r[1]))
 
 def known_words(book):
     L, known, cnt, pats, *_ = state(book)

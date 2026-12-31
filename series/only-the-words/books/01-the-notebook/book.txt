@@ -1,7 +1,6 @@
 # 私は ロスだ | I am Ross
 ここ+は 函館+だ。 = This is Hakodate.
 ここ+は 学校+だ。 = This is the school.
-私+は ロス+だ。 = I am Ross.
 私+は 学生+だ。 = I am a student.
 --
 「先生？」+とb リン+さん+は 言う。 = “Teacher?” says Lin.
@@ -30,12 +29,16 @@
 「はい。 私+は ロス+です{am}。」 = Ross: Yes. I am Ross.
 「ロス+さん+は…… 学生+です+か。」+とb 佐野+さん+は 言う。 = “Mr Ross, you are… a student?” says Ms Sano.
 「はい。 私+は 学生+です{am}。」+とb 私+は 言う。 = “Yes. I am a student,” I say.
+--
+「ノート+です。」+とb 佐野+さん+は 言う。 = “Here are your notebooks,” says Ms Sano.
+私+は 書く。 = I write.
+< 私+は ロス+だ。 私+は 学生+だ。 = I am Ross. I am a student.
 > はい。 ロス+さん+は 学生+です。 = Yes. Mr Ross is a student.
 @ [A] は [B] だ | A is B
 私+は 学生+だ。 = I am a student.
 佐野+さん+は 先生+だ。 = Ms Sano is a teacher.
 ここ+は 学校+だ。 = This is the school.
-! は marks what you are talking about. だ says what it is, and it is the same for I, you or she. To ask, just raise your voice: 学生？ In class you will hear です where the notebook has だ. For now, read it as the same word on its best behaviour. This book teaches the plain forms first, and the polite ones wait their turn.
+! は marks what you are talking about. だ says what it is, and it is the same for I, you or she. To ask, just raise your voice: 学生？ In class you will hear です where the story has だ. For now, read it as the same word on its best behaviour. This book teaches the plain forms first, and the polite ones wait their turn.
 @ 「…」と [A]は 言う | “…,” says A
 「学生？」+とb リン+さん+は 言う。 = “A student?” says Lin.
 「先生！」+とb アナ+さん+は 言う。 = “Teacher!” says Ana.
@@ -63,6 +66,8 @@
 それ+は 森+さん+の 鍵+だ。 = That is Mrs Mori's key.
 ここ+は 私+の{my} 部屋+だ。 = This is my room.
 森+さん+の 部屋+だ。 = It is Mrs Mori's room.
+私+は 書く。 = I write.
+< 森+さん+は 大家+さん+だ。 = Mrs Mori is the landlady.
 > 私+も 大家+です{am}。 = I am a landlady too.
 @ [A] の [B] | A's B, or B of A
 ロス+さん+の 鍵+だ。 = It's Ross's key.
@@ -100,9 +105,10 @@
 「誰+の 時計？」 = Mori: Whose watch is it?
 「……友達+の 時計+です。」 = Ross: …It's a friend's watch.
 --
-これ+は 私+の{my} 本+だ。 = This is my book.
 これ+は 私+の{my} 地図+だ。 = This is my map.
 これ+は 友達+の 時計+だ。 = This is a friend's watch.
+私+は 書く。 = I write.
+< これ+は 私+の{my} 本+だ。 = This is my book.
 > これ+は 誰+の ノート+です+か。 = Whose notebook is this? (There is no name on it.)
 @ [A] も [B] だ | A is B too
 これ+も 本+だ。 = This is a book too.
@@ -133,7 +139,8 @@
 --
 学校+に 窓+が ある。 = There is a window in the school.
 窓+の{of} 外+に 海+が ある。 = Outside the window there is the sea.
-海+に 船+が ある。 = There is a ship on the sea.
+私+は ノート+に{in} 書く。 = I write in my notebook.
+< 窓+の{of} 外+に 船+が ある。 = Outside the window there is a ship.
 > 船+が 『いる』。 船+に 人+が いる。 = A ship “iru”. There are people on a ship.
 @ [PLACE] に [THING] が ある ・ [PLACE] に [PERSON] が いる | There is … in …
 部屋+に 窓+が ある。 = There is a window in the room.
@@ -170,7 +177,8 @@
 --
 机+の{of} 下+に 本+が ある。 = Under the desk there is a book.
 本+の{of} 上+に 地図+が ある。 = On the book there is a map.
-机+の{of} 上+に イカ+が ある。 = On the desk there is a squid.
+私+は ノート+に{in} 書く。 = I write in my notebook.
+< 机+の{of} 上+に イカ+が ある。 = On the desk there is a squid.
 > イカ+が 『ある』。 はい。 『ある』 です。 = A squid “aru”. Yes. “Aru” it is.
 @ [THING] の 上 ・ 下 ・ 外 | on, under, outside a thing
 机+の{of} 上+に 本+が ある。 = There is a book on the desk.
@@ -207,6 +215,9 @@
 --
 おじいさん+は いない。 = The old man is gone.
 テーブル+の{of} 上+に コーヒー+が ある。 = On the table there is a coffee.
+--
+私+は ノート+に{in} 書く。 = I write in my notebook.
+< 私+は 喫茶店+に{to} 行く。 = I go to a café.
 > どこ+の{of} 喫茶店+です+か。 = Which café is this?
 @ [THING] を [DO] ・ [DO]ない | do something, don't do it
 コーヒー+を 飲む。 = I drink coffee.
@@ -255,7 +266,9 @@
 --
 私+は 毎日 喫茶店+に{to} 行って、 コーヒー+を 飲む。 = Every day I go to the café and drink coffee.
 今+は 四月+だ+がb、 カレンダー+は 毎日 十月+だ。 = It is April now, but every day the calendar says October.
-> ようか。 ようか。 ようか。 間違い+も 大切+です。 = The eighth. The eighth. The eighth. Mistakes are important too.
+私+は ノート+に{in} 書く。 = I write in my notebook.
+< ようか。 ようか。 ようか。 = The eighth. The eighth. The eighth.
+> 間違い+も 大切+です。 = Mistakes are important too.
 @ 今日は [MONTH] [DAY] だ | Today is …
 今日+は 四月 八日+だ。 = Today is the eighth of April.
 今日+は 十月 四日+だ。 = Today is the fourth of October.
@@ -294,7 +307,8 @@
 --
 この 紙+は 新しい+がb、 私+の{my} 本+は 古い。 = This paper is new, but my book is old.
 ベン+さん+は 新しい 学生+だ。 = Ben is a new student.
-私+は 古い 学生+だ。 = I am an old student.
+私+は ノート+に{in} 書く。 = I write in my notebook.
+< 私+は 古い 学生+だ。 = I am an old student.
 > 『古い 学生』 です+か。 = An “old student”?
 @ [QUALITY] [THING] ・ [THING] は [QUALITY] | a new book, the book is new
 新しい 紙+だ。 = It is new paper.
@@ -337,7 +351,8 @@
 --
 トム+は ロンドン+に いる。 = Tom is in London.
 ロンドン+も 函館+も 寒い。 = London and Hakodate are both cold.
-トム+は いい 友達+だ。 = Tom is a good friend.
+私+は ノート+に{in} 書く。 = I write in my notebook.
+< トム+は いい 友達+だ。 = Tom is a good friend.
 > いい 友達+です+か。 = Is he a good friend?
 @ [PERSON] と [TOOL] で 話す | talk with someone, by some means
 トム+と 話す。 = I talk with Tom.
@@ -386,6 +401,9 @@
 「マスター。」+とb 私+は 言った。 = “Excuse me,” I said.
 「はい。」 = Owner: Yes.
 「この コーヒー+は 熱い+です。」+とb 私+は 言った。 = “This coffee is hot,” I said.
+--
+今日、 私+は ノート+に{in} 書く。 = Today I write in my notebook.
+< 昨日、 私+は 喫茶店+に{to} 行った。 = Yesterday I went to the café.
 > 昨日、 私+も 喫茶店+に いました。 = Yesterday, I was in the café too.
 @ だ → だった ・ 見る → 見た ・ いない → いなかった | was, did, didn't
 カレンダー+は 十月+だった。 = The calendar said October.

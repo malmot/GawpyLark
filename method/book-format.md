@@ -17,7 +17,8 @@
 | --- | --- |
 | `#` | Chapter title, Japanese then English |
 | `--` | A break between scenes |
-| `>` | The chapter's last line, set apart. In Book 1 it is the teacher's red ink. Optional, one per chapter. Its label is `red_label` in `book.json` |
+| `<` | A line somebody in the story writes, set apart just before `>`. In Book 1 it is Ross's line in his notebook. Optional, one per chapter. Its label is `own_label` in `book.json` |
+| `>` | The chapter's last line, set apart. In Book 1 it is the teacher's answer in red ink. Optional, one per chapter. Its label is `red_label` in `book.json` |
 | `@` | A grammar pattern. The lines after it are its drills |
 | `!` | The note under the pattern |
 

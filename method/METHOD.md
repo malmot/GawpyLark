@@ -45,3 +45,4 @@ Side by side, order shuffled, one question at a time. AI preference is a hint. *
 (Date, what Arndt said, what changed.)
 
 - **31 December 2026.** With the English hidden in Book 1, there was no way to know who was speaking: the names were only in the English. Speech tags (と 言う, と 聞く) now start in Book 1, chapter 1, and `jp.py check` looks for talk with no named speaker.
+- **31 December 2026.** Book 1 was meant to be Ross's homework notebook from start to finish. Arndt missed that several times, and asked why anyone would write so much in one. Now Ross tells the story directly, and the notebook is an object in it: one written line a chapter, and one answer. The lesson: if a book depends on a frame, the story has to show it, not the introduction. A frame also has to explain how much gets written down.

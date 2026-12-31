@@ -4,7 +4,9 @@ Exported from the project on 30 December 2026.
 
 **Read Book 1, *The Notebook*, before this. The plan gives away everything.**
 
-This is a series of 20 books, from a 20-page story at N5 to a 320-page novel at N2. The simple Japanese of Book 1 is itself a cover story: Neil Ross writes like a beginner because he is pretending to be one. He has spoken fluent Japanese for thirty years. The language opens up as the lies come apart.
+This is a series of 20 books, from a 20-page story at N5 to a 320-page novel at N2. Neil Ross speaks and writes like a beginner because he is pretending to be one. He has spoken fluent Japanese for thirty years. The narration is simple because the reader is learning, and it opens up as the lies come apart.
+
+**Ross may lie in speech and in the notebook. He never lies to the reader.** His narration leaves things out, and the reader can go back and see where. In Book 1 he tells the story himself. At the end of each chapter he writes one line in his school notebook, and Ms Sano answers in red.
 
 ## What really happened
 
@@ -35,7 +37,7 @@ The reform is real. The law [passed in May 2026](https://www.nippon.com/en/in-de
 
 | Chapter | First reading | Second reading |
 | --- | --- | --- |
-| 1. I am Ross | The older man is mistaken for the teacher | His first sentence is a lie. The teacher hears the voice and writes “Yes. Mr Ross is a student” |
+| 1. I am Ross | The older man is mistaken for the teacher | The first line he writes is a lie. The teacher knows the voice, and answers only the half that is true: “Yes. Mr Ross is a student” |
 | 2. Whose key? | A landlady keeps a spare | She is telling him she can come in. Ms Sano’s joke that she is a landlady too is true: Yuri is her lodger |
 | 3. A friend’s watch | Mrs Mori is curious about a map | The mark in the sea is the pick-up point. The watch is Yuri’s |
 | 4. Outside the window | Ben is late and playing the fool | He has come from Ross’s room. Ms Sano corrects the ship as a boatman’s daughter would |
@@ -59,7 +61,7 @@ Each book is a complete story with its own turn. Parallel books relive days the 
 | 2. The Second Key | Parallel | 24 | 180 | The same April, told by Mrs Mori. She searches the room, and carries a supper tray to someone she never names. The watch goes with it one night, and she learns he wants to be found |
 | 3. Squid Summer | Main | 28 | 300 | Ross works nights on a squid boat and hears how a boatman drowned |
 | 4. Ben’s Sundays | Parallel | 32 | 420 | The worst student in class goes home and writes a perfect report. The word “spy” appears for the first time, on the last page |
-| 5. The Fourth | Main | 40 | 600 | Tom arrives in Hakodate. The notebook is told again with what Ross left out |
+| 5. The Fourth | Main | 40 | 600 | Tom arrives in Hakodate. April is told again with what Ross kept from the reader |
 | **Shō, N4** |  |  |  |  |
 | 6. Two Calls | Backstory | 50 | 800 | October 1997, told by Ms Sano at 23, beside the telephone |
 | 7. Yuri’s Watch | Backstory | 60 | 1,000 | 1995 to 1997. How an engineer and a young officer became friends |
@@ -100,7 +102,7 @@ Plain form comes first and carries all narration. Polite forms appear only in di
 | --- | --- |
 | 1 | だ, の, 「…」と 言う and 聞く, ある and いる, plain verbs and ない, が (but), て, から (so), じゃない, たら (if, when), plain past |
 | 2 to 3 | ている, plans and wants (たい, つもり), と and ば conditionals, けど, のに, とき |
-| 4 to 5 | Clauses that describe a noun, と思う, reported speech with と言った, こと and の, ように. Enough to tell the notebook again |
+| 4 to 5 | Clauses that describe a noun, と思う, reported speech with と言った, こと and の, ように. Enough to tell April again |
 | 6 to 7 | Giving and receiving, ようだ and らしい, passive, たら and なら compared |
 | 8 | Polite and shop Japanese, because Lin’s job depends on it |
 | 9 to 10 | Causative, ておく, てしまう, はず, わけ |
@@ -113,7 +115,7 @@ The style of speech tells the reader who is close to whom. Tom and Ross always s
 
 - **Kanji from page one.** Every kanji has furigana in Books 1 to 10. After that, only words new to the series have it.
 - **Few new words.** Book 1 averages 10 a chapter. Its first and seventh chapters are higher, mostly names, numbers and dates.
-- **Words come back.** In [one small study](https://www.wgtn.ac.nz/__data/assets/pdf_file/0008/1626146/Waring-Takaki-2003.pdf), readers needed at least eight meetings to have an even chance of recognising a word three months later, and perhaps 20 or 30 to learn it. In Book 1, 52 of the 103 words appear eight times or more. Book 2 relives the same days, which brings back the rest.
+- **Words come back.** In [one small study](https://www.wgtn.ac.nz/__data/assets/pdf_file/0008/1626146/Waring-Takaki-2003.pdf), readers needed at least eight meetings to have an even chance of recognising a word three months later, and perhaps 20 or 30 to learn it. In Book 1, 56 of the 104 words appear eight times or more. Book 2 relives the same days, which brings back the rest.
 - **Help fades.** The sounds in Latin letters stop after Book 3. From Book 6 only new words have a meaning underneath.
 
 ## Not yet tested
