@@ -3,21 +3,21 @@
 ここ+は 学校+だ。 = This is the school.
 私+は 学生+だ。 54歳+だ。 = I am a student. I am 54.
 --
-「先生？」+とb リン+さん+は 言う。 = “Teacher?” says Lin.
+「先生？」+とb リン+さん+が 言う。 = “Teacher?” says Lin.
 「いいえ。 学生。」+とb 私+は 言う。 = “No. A student,” I say.
 「学生？」 = Lin: A student?
 「はい。 54歳+の{of} 学生。」 = Ross: Yes. A 54-year-old student.
 リン+さん+は 学生+だ。 = Lin is a student.
 --
-「先生+です+か。」+とb ベン+さん+は 言う。 = “Are you the teacher?” says Ben.
+「先生+です+か。」+とb ベン+さん+が 言う。 = “Are you the teacher?” says Ben.
 「いいえ。 学生。」+とb 私+は 言う。 = “No. A student,” I say.
 「学生！」+とb ベン+さん+は 言う。 = “A student!” says Ben.
 --
-「先生！」+とb アナ+さん+は 言う。 = “Teacher!” says Ana.
+「先生！」+とb アナ+さん+が 言う。 = “Teacher!” says Ana.
 「いいえ……。 学生。」 = Ross: No… A student.
 --
-「私+は 佐野+です{am}。」+とb 佐野+さん+は 言う。 = “I am Sano,” says Ms Sano.
-「先生+は…… 佐野+さん？」+とb アナ+さん+は 言う。 = “The teacher is… Ms Sano?” says Ana.
+「私+は 佐野+です{am}。」+とb 佐野+さん+が 言う。 = “I am Sano,” says Ms Sano.
+「先生+は…… 佐野+さん？」+とb アナ+さん+が 言う。 = “The teacher is… Ms Sano?” says Ana.
 「はい。 先生+は 私+です。」+とb 佐野+さん+は 言う。 = “Yes. I am the teacher,” says Ms Sano.
 「リン+さん+です+か。」+とb 佐野+さん+は 言う。 = “Lin?” says Ms Sano.
 「はい。 リン+です。」 = Lin: Yes. I'm Lin.
@@ -37,11 +37,11 @@
 佐野+さん+は 先生+だ。 = Ms Sano is a teacher.
 ここ+は 学校+だ。 = This is the school.
 ! は marks what you are talking about. だ says what it is, and it is the same for I, you or she. To ask, just raise your voice: 学生？ In class you will hear です where the story has だ. For now, read it as the same word on its best behaviour. This book teaches the plain forms first, and the polite ones wait their turn.
-@ 「…」と [A]は 言う | “…,” says A
-「学生？」+とb リン+さん+は 言う。 = “A student?” says Lin.
-「先生！」+とb アナ+さん+は 言う。 = “Teacher!” says Ana.
+@ 「…」と [A]が 言う ・ 「…」と [A]は 言う | “…,” says A
+「先生？」+とb リン+さん+が 言う。 = “Teacher?” says Lin.
+「学生！」+とb ベン+さん+は 言う。 = “A student!” says Ben.
 「はい。」+とb 私+は 言う。 = “Yes,” I say.
-! The words come first, then と, which works like a closing quotation mark you can hear. Then who, then 言う. When two people take turns, Japanese soon stops saying who. Count the turns, and look for a name.
+! The words come first, then と, which works like a closing quotation mark you can hear. Then who, then 言う. (Japanese can put the speaker first, too. This book rarely does.) Here が brings in a new voice: somebody we haven't met, or somebody who breaks in. Once you know who is there, は is usual. So Ben's first line is ベンさんが 言う, and his next is ベンさんは 言う. When two people take turns, Japanese soon stops saying who. Count the turns, and look for a name.
 # これは 誰の 鍵ですか | Whose key is this?
 森+さん+は 大家+さん+だ。 = Mrs Mori is the landlady.
 ここ+は 森+さん+の 部屋+だ。 = This is Mrs Mori's room.
@@ -75,7 +75,7 @@
 ! 聞く is to ask. Here is another way to tell two people apart: Ross says です to his landlady, and she never says it back.
 # 友達の 時計 | A friend's watch
 ここ+は 私+の{my} 部屋+だ。 = This is my room.
-「それ+は なに？」+とb 森+さん+は 聞く。 = “What's that?” asks Mrs Mori.
+「それ+は なに？」+とb 森+さん+が 聞く。 = “What's that?” asks Mrs Mori.
 「これ+は 本+です。」+とb 私+は 言う。 = “This is a book,” I say.
 「何+の{of} 本？」 = Mori: What kind of book?
 「日本語+の{of} 本+です。」 = Ross: A Japanese book.
@@ -114,12 +114,12 @@
 リン+さん+が いる。 アナ+さん+も。 = Lin is there. Ana too.
 ベン+さん+が いない。 = Ben isn't there.
 「ベン+さん+は どこ+です+か。」+とb 佐野+さん+は 聞く。 = “Where is Ben?” asks Ms Sano.
-「ここ！」+とb ベン+さん+は 言う。 = “Here!” says Ben.
+「ここ！」+とb ベン+さん+が 言う。 = “Here!” says Ben.
 「どこ+です+か。」 = Sano: Where?
 「ここ！ 外！」 = Ben: Here! Outside!
 ベン+さん+は 窓+の{of} 外+に いる。 = Ben is outside the window.
 --
-「それ+は ロス+さん+の 時計？」+とb アナ+さん+は 聞く。 = “Is that your watch?” asks Ana.
+「それ+は ロス+さん+の 時計？」+とb アナ+さん+が 聞く。 = “Is that your watch?” asks Ana.
 「いいえ。 友達+の 時計。」+とb 私+は 言う。 = “No. A friend's watch,” I say.
 「友達+は 函館+に いる？」 = Ana: Is your friend in Hakodate?
 「いない。」 = Ross: No, he isn't.
@@ -181,7 +181,7 @@
 「……こんにちは。」+とb 私+は 言う。 = “…Hello,” I say.
 コーヒー+を 飲む。 = He drinks his coffee.
 --
-「ロス+さん。 おじいさん+は 話しません。」+とb マスター+は 言う。 = “Mr Ross. The old man doesn't speak,” says the owner.
+「ロス+さん。 おじいさん+は 話しません。」+とb マスター+が 言う。 = “Mr Ross. The old man doesn't speak,” says the owner.
 「日本語+を 話します+か。」+とb 私+は 聞く。 = “Does he speak Japanese?” I ask.
 「……おじいさん+は 話しません。」 = Owner: …The old man doesn't speak.
 「私+も 話しません。」+とb 私+は 言う。 = “Neither do I,” I say.
@@ -209,8 +209,8 @@
 私+は 話す+がb、 おじいさん+は 話さない。 = I speak, but the old man doesn't.
 ! Finish the first sentence completely, add が, and go on. This is a different が from the one in 窓が ある. The two things you are comparing each take は.
 # 八日 | The eighth
-「今日+は 何日+です+か。」+とb 佐野+さん+は 聞く。 = “What is the date today?” asks Ms Sano.
-「8！」+とb ベン+さん+は 言う。 = “Eight!” says Ben.
+「今日+は 何日+です+か。」+とb 佐野+さん+が 聞く。 = “What is the date today?” asks Ms Sano.
+「8！」+とb ベン+さん+が 言う。 = “Eight!” says Ben.
 「いいえ。 リン+さん。」+とb 佐野+さん+は 言う。 = “No. Lin,” says Ms Sano.
 「四月 八日+です。」 = Lin: It's the eighth of April.
 「はい。 八日+です。 アナ+さん。」 = Sano: Yes. The eighth. Ana.
@@ -228,7 +228,7 @@
 --
 先生+は 話さない。 窓+の{of} 外+を 見る。 = The teacher doesn't speak. She looks out of the window.
 私+は ノート+に{in} 書く。 = I write in my notebook.
-「先生……？」+とb アナ+さん+は 言う。 = “Teacher…?” says Ana.
+「先生……？」+とb アナ+さん+が 言う。 = “Teacher…?” says Ana.
 「はい。 ようか+です。 今日+は 四月 八日+です。」+とb 佐野+さん+は 言う。 = “Yes. The eighth. Today is the eighth of April,” says Ms Sano.
 --
 喫茶店+に{to} 行く。 = I go to the café.
@@ -339,7 +339,7 @@
 ! The first half has to happen before the second half can. It covers both “if” and “when”, and Japanese leaves you to work out which one the speaker expects. して is the hanging form of する (do). Left at the end like this, it is a request between friends.
 # 前は 何でしたか | What were you before?
 昨日、 学校+に{to} 行った。 = Yesterday I went to school.
-「リン+さん+は 今、 学生+です。 前+は 何+でした{were_you}+か。」+とb 佐野+さん+は 聞いた。 = “Lin, now you are a student. What were you before?” asked Ms Sano.
+「リン+さん+は 今、 学生+です。 前+は 何+でした{were_you}+か。」+とb 佐野+さん+が 聞いた。 = “Lin, now you are a student. What were you before?” asked Ms Sano.
 「会社員+でした。」+とb リン+さん+は 言った。 = “I was an office worker,” said Lin.
 「ベン+さん+は？」 = Sano: And Ben?
 「学生！」 = Ben: A student!
