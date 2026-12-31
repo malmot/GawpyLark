@@ -6,7 +6,7 @@
 「先生？」+とb リン+さん+は 言う。 = “Teacher?” says Lin.
 「いいえ。 学生。」+とb 私+は 言う。 = “No. A student,” I say.
 「学生？」 = Lin: A student?
-「はい。 学生。」 = Ross: Yes. A student.
+「はい。 54歳+の{of} 学生。」 = Ross: Yes. A 54-year-old student.
 リン+さん+は 学生+だ。 = Lin is a student.
 --
 「先生+です+か。」+とb ベン+さん+は 言う。 = “Are you the teacher?” says Ben.
@@ -373,7 +373,7 @@
 おじいさん+は いなかった+がb、 テーブル+の{of} 上+に コーヒー+が あった。 = The old man was not there, but on the table there was a coffee.
 「マスター。」+とb 私+は 言った。 = “Excuse me,” I said.
 「はい。」 = Owner: Yes.
-「この コーヒー+は 熱い+です。」+とb 私+は 言った。 = “This coffee is hot,” I said.
+「この コーヒー+は 熱い+です。 誰+の コーヒー+です+か。」+とb 私+は 聞いた。 = “This coffee is hot. Whose coffee is it?” I asked.
 < 昨日、 私+は 喫茶店+に{to} 行った。 = Yesterday I went to the café.
 > 昨日、 私+も 喫茶店+に いました。 = Yesterday, I was in the café too.
 @ だ → だった ・ 見る → 見た ・ いない → いなかった | was, did, didn't
