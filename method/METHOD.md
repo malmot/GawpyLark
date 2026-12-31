@@ -36,7 +36,7 @@ Editing passes, one at a time, naming the exact span before any rewrite:
 1. Structure: which passage could go with no loss?
 2. Explanation: where does the text explain what is already clear?
 3. Continuity: quote any two lines that conflict with each other or with the database.
-4. Sentences: abstract nouns for actions, stock phrases, runs of same-shaped sentences.
+4. Sentences: abstract nouns for actions, stock phrases, runs of same-shaped sentences. `prose.md` has the rules, and `tools/prose.py` finds the runs.
 
 ## 5. Judge
 Side by side, order shuffled, one question at a time. AI preference is a hint. **Arndt's choice is the result.**

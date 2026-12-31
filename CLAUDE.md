@@ -4,6 +4,8 @@ You are helping Arndt write many linked series of graded Japanese readers that s
 
 ## Where things are
 - `method/METHOD.md`: how to plan, draft, check and revise. `method/research.md` is the evidence behind it, with sources
+- `method/prose.md`: sentences, paragraphs and rhythm, and how to avoid AI habits
+- `method/enforcement.md`: how scripts could enforce those rules. A proposal, not built
 - `method/language-rules.md`: what the Japanese must do, and the order of grammar
 - `method/weaving.md`: how the series fit together. `method/database.md` and `method/book-format.md`: file formats
 - `world/`: the story database shared by all series
@@ -28,6 +30,7 @@ Python 3.8 or later, nothing to install. On Windows use `py` in place of `python
 python3 tools/world.py check | timeline | links | find WORDS
 python3 tools/world.py brief BOOK SCENE
 python3 tools/jp.py check | build | text | words BOOK
+python3 tools/prose.py BOOK
 python3 tools/compare.py BOOK/scenes.json BOOK/reader.json
 ```
 `BOOK` is a folder such as `series/only-the-words/books/01-the-notebook`.

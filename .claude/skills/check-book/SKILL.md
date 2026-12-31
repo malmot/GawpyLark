@@ -5,7 +5,7 @@ argument-hint: "[series and book number]"
 ---
 Book: $ARGUMENTS
 
-1. Run `python3 tools/jp.py check BOOK` and `python3 tools/world.py check`. Fix every PROBLEM first.
+1. Run `python3 tools/jp.py check BOOK` and `python3 tools/world.py check`. Fix every PROBLEM first. Run `python3 tools/prose.py BOOK` too, and decide for each line it lists whether the repetition is meant.
 2. Run `python3 tools/jp.py text BOOK`. Give that output, and nothing else, to the `blind-reader` agent. Say how many scenes there are and where each begins, in neutral words. Never mention the plan, the genre, or what you hope it will notice.
 3. Save its scores as `BOOK/reader.json` and run `python3 tools/compare.py BOOK/scenes.json BOOK/reader.json`.
 4. Compare its beliefs with the plan. Did it miss a reveal? Did it guess one early that depends on surprise? In a book with a double meaning, it should find the first meaning complete and notice nothing missing that spoils it.

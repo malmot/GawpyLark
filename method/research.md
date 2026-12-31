@@ -2,6 +2,8 @@
 
 Exported from the project on 30 December 2026.
 
+*Added 31 December 2026: `prose.md` holds the later research on sentences, paragraphs, rhythm and Japanese prose, with its sources.*
+
 ## Summary
 
 The research points at decisions made before the sentences: what happens, what the reader is told and when, and what each passage is for. In one study of 61,608 stories, a classifier using only narrative choices, with no style features, separated human from AI fiction with [93% macro-F1](https://arxiv.org/html/2604.03136v6). Rewriting the surface style barely changed that.
