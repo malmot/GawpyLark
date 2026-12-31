@@ -73,6 +73,17 @@ def words(row): return [t[1] for g in row[0] for t in g if t[1]]
 def lines(c): return [r for r in c['story'] if r] + [c[k] for k in ('own', 'red') if c[k]]
 def drills(c): return [r for p in c['pats'] for r in p['drill']]
 
+def speaker(r):
+    """The name in front of the English of a bare spoken line, or None. The page shows it in Japanese too."""
+    m = re.match(r'([^:“”]+): ', r[1]) if '「' in r[0][0][0][0] else None
+    return m and m[1]
+
+def names(book, L):
+    """{English label: word in the lexicon}. "speakers" in series.json adds any that are not simply a word's meaning."""
+    N = {d['gl']: w for w, d in L.items() if d['gl'][:1].isupper()}
+    N.update(jload(book.parent.parent / 'series.json').get('speakers', {}))
+    return {k: w for k, w in N.items() if w in L}
+
 def books_of(series):
     return sorted((p for p in (series / 'books').glob('[0-9]*') if p.is_dir()), key=lambda p: int(re.match(r'\d+', p.name)[0]))
 
@@ -139,7 +150,7 @@ def check(book):
         if re.search('[' + KANJI + ']', re.sub('[' + KANJI + r'0-9]+\[[ぁ-んァ-ヶー]+\]', '', d['ruby'])): problem('kanji without furigana:', w, d['ruby'])
         if d['base'] not in L: problem('dictionary form is not in the lexicon:', w, '->', d['base'])
     def polite(w): return w.endswith(POLITE) and w not in fine
-    A = auto(L, meta.get('note_readings', {}))
+    A, N = auto(L, meta.get('note_readings', {})), names(book, L)
     for i, c in enumerate(B, 1):
         for x in [c['t']] + [y for p in c['pats'] for y in (p['f'], p['note'])]:
             for k in bare(A(x)): problem(f'chapter {i}: kanji without furigana in a title, pattern or note:', k)
@@ -156,17 +167,15 @@ def check(book):
                         if w and depth <= 0 and polite(w): problem(f'chapter {i}: polite form in narration:', w)
                         depth = max(0, depth - sum((a + z).count(q) for q in '」』') + sum(z.count(q) for q in '「『'))
                 if r and depth: problem(f'chapter {i}: a quotation is not closed on its line:', r[1]); depth = 0
-        run, first = 0, True
-        for r in c['story']:
-            if r is None: first = True; continue
+        shown = known | {L[w]['base'] for x in B[:i] for r in lines(x) for w in words(r) if w in L}
+        for r in lines(c) + drills(c):
             if '「' not in r[0][0][0][0]: continue
-            flat = [t for g in r[0] for t in g]
+            who, flat = speaker(r), [t for g in r[0] for t in g]
             end = max((n for n, t in enumerate(flat) if '」' in t[0] + t[3]), default=len(flat))
-            if any(t[1] for t in flat[end + 1:]): run, first = 0, False; continue
-            run += 1
-            if first: problem(f'chapter {i}: a scene opens its talk without saying who speaks, in Japanese:', r[1])
-            elif run == 5: problem(f'chapter {i}: five spoken lines in a row with no speaker named:', r[1])
-            first = False
+            if who is None:
+                if not any(t[1] for t in flat[end + 1:]): problem(f'chapter {i}: nobody is named for a spoken line. Start its English with the name and a colon:', r[1])
+            elif who not in N: problem(f'chapter {i}: no Japanese name for the label "{who}". Add it to "speakers" in series.json')
+            elif L[N[who]]['base'] not in shown: problem(f'chapter {i}: a label names somebody the story has not named yet:', who)
         new, chars = [], 0
         for part, rs in (('story', lines(c)), ('drill', drills(c))):
             for r in rs:
@@ -197,8 +206,14 @@ def build(book):
     seen, A, hlp = set(known), auto(L, meta.get('note_readings', {})), meta.get('help', {})
     sound, mean, furi = hlp.get('sounds', 'all'), hlp.get('meanings', 'all'), hlp.get('furigana', 'all')
     show = lambda how, b: how == 'all' or (how == 'new' and b not in known)
+    N = names(book, L)
     def row(r):
-        g = ''
+        g, who = '', speaker(r)
+        if who:
+            if who not in N: raise Bad(f'no Japanese name for the label "{who}". Add it to "speakers" in series.json')
+            d = L[N[who]]; b = d['base']
+            j = RB(d['ruby']) if show(furi, b) else e(plain(d['ruby']))
+            g = f'<span class="t who"><b>{j}</b>' + (f'<i>{e(d["rom"])}</i>' if show(sound, b) else '') + (f'<u>{e(d["gl"])}</u>' if show(mean, b) else '') + '</span>'
         for grp in r[0]:
             g += '<span class=g>'
             for p, w, gl, q in grp:
@@ -210,7 +225,7 @@ def build(book):
                 g += f'<span class="t{new}"><b>{e(p)}<em>{j}</em>{e(q)}</b>{i}{u}</span>'
             g += '</span>'
         en = r[1]
-        if '「' in ''.join(t[0] for t in r[0][0]) and ': ' in en: a, b = en.split(': ', 1); en = f'<small>{e(a)}</small> {e(b)}'
+        if who: a, b = en.split(': ', 1); en = f'<small>{e(a)}</small> {e(b)}'
         else: en = e(en)
         return f'<div class="r "><p class=j lang=ja>{g}</p><p class=e>{en}</p></div>'
     out = ''
@@ -234,12 +249,15 @@ def build(book):
     print('wrote', book / 'index.html')
 
 def text(book, args):
+    L = state(book)[0]; N = names(book, L)
     n = int(args[args.index('--through') + 1]) if '--through' in args else 10**6
     for i, c in enumerate(parse(book / 'book.txt')[:n], 1):
         print(f"\n# Chapter {i}: {c['t']} ({c['e']})")
         for r in c['story'] + [c[k] for k in ('own', 'red') if c[k]]:
             if r is None: print('\n---'); continue
             jp = ''.join(a + re.sub('[a-z]+$', '', w).replace('_', '') + z for g in r[0] for a, w, _, z in g)
+            who = speaker(r)
+            if who: jp = plain(L[N[who]]['ruby']) + jp if who in N else jp
             print(('(written) ' if r is c['own'] else '(in red) ' if r is c['red'] else '') + jp + ('' if '--japanese' in args else '  = ' + r[1]))
 
 def known_words(book):

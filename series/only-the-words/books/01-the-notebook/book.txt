@@ -43,9 +43,8 @@
 「はい。」+とb 私+は 言う。 = “Yes,” I say.
 ! The words come first, then と, which works like a closing quotation mark you can hear. Then who, then 言う. (Japanese can put the speaker first, too. This book rarely does.) Here が brings in a new voice: somebody we haven't met, or somebody who breaks in. Once you know who is there, は is usual. So Ben's first line is ベンさんが 言う, and his next is ベンさんは 言う. When two people take turns, Japanese soon stops saying who. Count the turns, and look for a name.
 # これは 誰の 鍵ですか | Whose key is this?
+ここ+は 私+の{my} 部屋+だ。 = This is my room.
 森+さん+は 大家+さん+だ。 = Mrs Mori is the landlady.
-ここ+は 森+さん+の 部屋+だ。 = This is Mrs Mori's room.
-私+の{my} 部屋+は ここ+だ。 = My room is here.
 --
 「これ+は 鍵。」+とb 森+さん+は 言う。 = “This is a key,” says Mrs Mori.
 「私+の{my} 鍵+です+か。」+とb 私+は 聞く。 = “Is it my key?” I ask.

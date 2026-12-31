@@ -33,3 +33,67 @@
 全部 食べた。 = He ate it all.
 学生+が 来た。 = A student came.
 ! You know 見た and 行った already. Now look at verbs that end in る. Some simply trade る for た: 食べる, 食べた. Others squeeze in a tiny stop: 作る, 作った. If the sound before る is a, u or o, expect the stop. If it is i or e, the verb usually just trades, but not always, so learn each verb with its past. 来る goes its own way: くる becomes きた. Verbs with other endings can wait. Look at what Mrs Mori does with the two. What happens every night is 作る and 行く. What happened on this one night is 食べた and 見た. The first form also does for tomorrow: 明日 来る.
+
+# 名前 | Names
+今日、 学生+が 来た。 = Today the student came.
+「ロス+です。」+とb 学生+が 言った。 = “I'm Ross,” said the student.
+いい 名前+だ。 = It is a good name.
+二階+の{of} 人+に{for}+も 名前+は ある+けど、 私+は 言わない。 = The man upstairs has a name too, but I don't say it.
+--
+私+の{my} 手+の{of} 上+に{on} 鍵+が ある。 = There are keys on my palm.
+一つ+は ロス+さん+の 鍵、 もう_一つ+は 私+の{my} 鍵+だ。 = One is Mr Ross's key, and the other is mine.
+外+は 寒い+けど、 手+は 熱い。 = It is cold outside, but my hand is hot.
+「これ+は 鍵。」+とb 私+は 言った。 = “This is a key,” I said.
+「私+の{my} 鍵+です+か。」 = Ross: Is it my key?
+「そう。 ロス+さん+の 鍵。」 = Mori: That's right. Your key, Mr Ross.
+ロス+さん+は 私+の{my} 手+を 見た。 = Mr Ross looked at my hand.
+「それ+は 何+です+か。」 = Ross: What is that?
+「これ？ これ+も 鍵。」 = Mori: This? This is a key too.
+--
+「誰+の 鍵+です+か。」+とb ロス+さん+は 聞いた。 = “Whose key is it?” asked Mr Ross.
+「私+の{my} 鍵。」+とb 私+は 言った。 間違い+じゃない。 = “My key,” I said. That is not wrong.
+「何+の{of} 鍵+です+か。」 = Ross: What is it the key to?
+「部屋+の{of} 鍵。」 = Mori: It's a room key.
+それ+も 間違い+じゃない。 = That is not wrong either.
+「誰+の 部屋+です+か。」 = Ross: Whose room?
+私+は 窓+を 見た。 = I looked at the window.
+「ロス+さん+の 部屋。」+とb 私+は 言った。 = “Your room, Mr Ross,” I said.
+ロス+さん+は もう_一度 鍵+を 見た+けど、 なに+も{(not)_anything} 言わなかった。 = Mr Ross looked at the key once more, but he said nothing.
+--
+昨日+は ロス+さん+が 聞いた。 今日+は 私+が 聞く。 = Yesterday Mr Ross asked the questions. Today I ask them.
+「それ+は なに？」+とb 私+は 聞いた。 = “What's that?” I asked.
+「これ+は 本+です。」+とb ロス+さん+は 言った。 = “This is a book,” said Mr Ross.
+「何+の{of} 本？」 = Mori: What kind of book?
+「日本語+の{of} 本+です。」 = Ross: A Japanese book.
+新しい 学生+だ+けど、 本+は 古い。 名前+は ない。 = He is a new student, but the book is old. There is no name in it.
+「これ+も 本？」+とb 私+は 聞いた。 = “Is this a book too?” I asked.
+「いいえ。 それ+は 地図+です。」 = Ross: No. That's a map.
+「何+の{of} 地図？」 = Mori: A map of what?
+「函館+の{of} 地図+です。」 = Ross: A map of Hakodate.
+--
+「函館！ ここ+は 学校+だ+ね。」+とb 私+は 言った。 = “Hakodate! Here's the school, isn't it,” I said.
+「はい。 学校+です。」 = Ross: Yes. The school.
+「ここ+は ロス+さん+の 部屋。」 = Mori: Here's your room.
+「はい。 私+の{my} 部屋+です。」 = Ross: Yes. My room.
+地図+の{of} 海+に、 小さい ×+が 一つ ある。 = In the sea on the map there is one small cross.
+「ここ+は なに？」+とb 私+は 聞いた。 = “And what's here?” I asked.
+「……ここ+です+か。」 = Ross: …Here?
+「そう。 ここ。」 = Mori: That's right. Here.
+「ここ+は 海+です。」+とb ロス+さん+は 言った。 = “That is the sea,” said Mr Ross.
+海+は 毎日 見る+けど、 ここ+は 見ない。 = I look at the sea every day, but I don't look here.
+--
+私+は ロス+さん+の 手+を 見た。 古い 時計+だ。 = I looked at Mr Ross's hand. It is an old watch.
+「それ+は ロス+さん+の 時計？」+とb 私+は 聞いた。 = “Is that your watch?” I asked.
+「いいえ。」+とb ロス+さん+は 言った。 = “No,” said Mr Ross.
+「誰+の 時計？」 = Mori: Whose watch is it?
+「……友達+の 時計+です。」 = Ross: …It's a friend's watch.
+友達+の 名前+は 聞かなかった。 = I didn't ask the friend's name.
+--
+夜、 私+の{my} 鍵+を 見た。 = In the evening I looked at my key.
+明日、 ロス+さん+は 学校+に{to} 行く。 = Tomorrow Mr Ross goes to school.
+部屋+に+は 人+が いない。 = There will be nobody in the room.
+@ [SENTENCE] けど、 [SENTENCE] | …, but …
+夜+は 寒い+けど、 外+に{to} 行く。 = The evening is cold, but I go out.
+鍵+は ある+けど、 部屋+は ない。 = I have a key, but no room.
+学生+だ+けど、 54歳+だ。 = He is a student, but he is 54.
+! けど does the same job as が, “but”. が is a little stiffer and suits writing. けど is what people say across a kitchen table. Put either one straight after a plain sentence, and after a noun keep the だ: 学生だけど. The half after けど is usually the half that matters. Mrs Mori says that the man upstairs has a name, and then what she does about it.
