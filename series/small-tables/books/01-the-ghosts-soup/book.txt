@@ -1,0 +1,88 @@
+# 夜の 食堂 | The diner at night
+私+は 小さい 食堂+に{to} 行く。 = I go to a tiny diner.
+食堂+は 小さい。 テーブル+も 小さい。 = The diner is small. The tables are small too.
+ケン+さん+は スープ+を 作る。 イカ+の{of} スープ+だ。 = Ken makes soup. It is squid soup.
+ユイ+さん+も いる。 ユイ+さん+は ケン+さん+の 彼女+だ。 = Yui is there too. Yui is Ken's girlfriend.
+私+は スープ+を 飲む。 熱い+がb、 おいしい。 = I drink the soup. It is hot, but it is good.
+--
+「ロス+さん。 昨日+の 夜、 幽霊+を 見ました。」+とb ケン+さん+は 言う。 = “Mr Ross. Last night I saw a ghost,” says Ken.
+「幽霊？」+とb 私+は 聞く。 = “A ghost?” I ask.
+「はい。 私+は 外+に いました。 窓+を 見たら、 白い 人+が いました。」 = Ken: Yes. I was outside. When I looked at the window, there was a person in white.
+「誰+でした+か。」 = Ross: Who was it?
+「……母+です。」+とb ケン+さん+は 言う。 = “…My mother,” says Ken.
+--
+前+は、 ここ+は お母さん+の 食堂+だった。 = Before, this was his mother's diner.
+お母さん+は もう いない。 = His mother is no longer here.
+--
+「母+の 白い エプロン+でした。」+とb ケン+さん+は 言う。 = “It was my mother's white apron,” says Ken.
+「話しました+か。」+とb 私+は 聞く。 = “Did you speak?” I ask.
+「『お母さん？』+とb 言ったら、 もう いませんでした。」 = Ken: When I said “Mum?”, she was already gone.
+ユイ+さん+は 話さない。 = Yui doesn't speak.
+@ もう [GONE] | not any more, already gone
+お母さん+は もう いない。 = His mother is no longer here.
+スープ+は もう ない。 = There is no more soup.
+! もう says that something has changed and won't change back. There are two words for mother here. 母 is your own, when you tell somebody else about her. お母さん is anybody else's, and it is also what you call out to your own.
+# 幽霊と イカ | The ghost and the squid
+「昨日+の イカ+も ありません。」+とb ケン+さん+は 言う。 = “Yesterday's squid is gone, too,” says Ken.
+「イカ？」+とb 私+は 聞く。 = “The squid?” I ask.
+「昨日+は キッチン+に ありました。 今日+は ありません。」 = Ken: Yesterday it was in the kitchen. Today it isn't.
+ケン+さん+は 私+を 見る。 = Ken looks at me.
+「ロス+さん。 幽霊+は イカ+を 食べます+か。」+とb ケン+さん+は 聞く。 = “Mr Ross. Do ghosts eat squid?” asks Ken.
+「……函館+の{of} 幽霊+です+から。」+とb 私+は 言う。 = “…Well, it is a Hakodate ghost,” I say.
+--
+「母+の スープ+は おいしかった+です。」+とb ケン+さん+は 言う。 = “My mother's soup was good,” says Ken.
+「この スープ+も おいしい+です+よ。」+とb 私+は 言う。 = “This soup is good too,” I say.
+「毎日 作って、 熱い スープ+を 飲みます+がb、 母+の スープ+と 同じ+じゃない+です。」 = Ken: Every day I make it, and I drink it hot, but it isn't the same as my mother's.
+「お母さん+の ノート+は ありません+か。」 = Ross: Isn't there a notebook of your mother's?
+「あります+がb、 見ません。」 = Ken: There is, but I don't look at it.
+ケン+さん+は 窓+を 見る。 = Ken looks at the window.
+「見たら、 さようなら+です+から。」+とb ケン+さん+は 言う。 = “Because if I look, it's goodbye,” says Ken.
+--
+ケン+さん+は キッチン+に{to} 行く。 = Ken goes to the kitchen.
+私+は ユイ+さん+の 手+を 見る。 小さい やけど+が ある。 新しい やけど+だ。 = I look at Yui's hand. There is a small burn. It is a new burn.
+ユイ+さん+は 私+を 見る。 手+は もう エプロン+の{of} 下+だ。 = Yui looks at me. Her hand is already under her apron.
+「スープ+は 熱い+です+ね。」+とb 私+は 言う。 = “Soup is hot, isn't it,” I say.
+「……はい。」+とb ユイ+さん+は 言う。 = “…Yes,” says Yui.
+ユイ+さん+は キッチン+を 見て、 小さい 声+で{in} 話す。 = Yui looks at the kitchen, and speaks in a small voice.
+「明日+は ケン+の 誕生日+です。」+とb ユイ+さん+は 言う。 = “Tomorrow is Ken's birthday,” says Yui.
+「そう+です+か。 私+は 幽霊+を 見ませんでした。」+とb 私+は 言う。 = “I see. I didn't see any ghost,” I say.
+ユイ+さん+は 笑う。 = Yui smiles.
+@ [A] は [B] と 同じだ | A is the same as B
+この スープ+は 母+の スープ+と 同じ+だ。 = This soup is the same as my mother's.
+ユイ+さん+の エプロン+は ケン+さん+の エプロン+と 同じ+だ。 = Yui's apron is the same as Ken's.
+! This と is the one that means “with”. Things that are the same go together. Ken says 見たら、 さようならです, “if I look, it's goodbye”. The たら you know from the telephone can carry something much heavier.
+# 誕生日 | The birthday
+今日+は ケン+さん+の 誕生日+だ。 私+は また 食堂+に{to} 行く。 = Today is Ken's birthday. I go to the diner again.
+今日、 ケン+さん+は スープ+を 作らない。 ユイ+さん+が 作る。 = Today Ken doesn't make the soup. Yui makes it.
+ユイ+さん+の エプロン+は 白い。 古い エプロン+だ。 = Yui's apron is white. It is an old apron.
+ケン+さん+は エプロン+を 見る。 話さない。 = Ken looks at the apron. He doesn't speak.
+--
+テーブル+の{of} 上+に スープ+が ある。 = On the table there is soup.
+「まだ。」+とb ユイ+さん+は 言う。 = “Not yet,” says Yui.
+ケン+さん+は 飲まない。 スープ+を 見る。 ユイ+さん+を 見る。 = Ken doesn't drink. He looks at the soup. He looks at Yui.
+「まだ？」+とb ケン+さん+は 聞く。 = “Not yet?” asks Ken.
+「まだ。」 = Yui: Not yet.
+私+の{my} スープ+は もう ない。 = My soup is already gone.
+「はい。 飲んで。」+とb ユイ+さん+は 言う。 = “There. Drink,” says Yui.
+--
+ケン+さん+は スープ+を 飲む。 もう_一度 飲む。 = Ken drinks the soup. He drinks once more.
+「……同じ+だ。」+とb ケン+さん+は 言う。 = “…It's the same,” says Ken.
+「お母さん+の ノート+を 見て、 夜 作った。」+とb ユイ+さん+は 言う。 = “I looked at your mother's notebook, and made it at night,” says Yui.
+「幽霊+は……。」 = Ken: The ghost…
+「私。」 = Yui: Me.
+「イカ+も？」 = Ken: The squid too?
+「イカ+も。」 = Yui: The squid too.
+ケン+さん+は 笑う。 笑って、 泣く。 = Ken laughs. He laughs, and he cries.
+--
+テーブル+の{of} 上+に お母さん+の ノート+が ある。 = On the table there is his mother's notebook.
+ケン+さん+は ノート+を 見る。 = Ken looks at the notebook.
+『ケン+は 熱い スープ+を 飲まない。』 = “Ken doesn't drink hot soup.”
+--
+窓+の{of} 外+は もう 夜+だ。 = Outside the window it is already night.
+「ロス+さん+も 幽霊+を 見ました+か。」+とb ケン+さん+は 聞く。 = “Have you seen a ghost too, Mr Ross?” asks Ken.
+私+は 窓+の{of} 外+を 見る。 = I look out of the window.
+「まだ+です。」+とb 私+は 言う。 = “Not yet,” I say.
+@ まだ [NOT CHANGED] | still, not yet
+スープ+は まだ 熱い。 = The soup is still hot.
+ケン+さん+は まだ 飲まない。 = Ken doesn't drink it yet.
+! まだ is the other side of もう. もう says the change has come, まだ says you are waiting for it. If somebody asks whether you have done a thing, まだです is a different answer from いいえ. It leaves the door open.

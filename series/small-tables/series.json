@@ -1,0 +1,10 @@
+{
+ "title": "Small Tables",
+ "kind": "steady",
+ "genre": "everyday life",
+ "city": "Hakodate",
+ "level": "N5",
+ "assumes": [{"series": "only-the-words", "through_book": 1}],
+ "events_uncovered": [],
+ "planned_books": [{"n": 1, "title": "The Ghost's Soup", "kind": "main", "pages": 6, "words_known": 130}]
+}

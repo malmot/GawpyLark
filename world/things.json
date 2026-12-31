@@ -6,9 +6,10 @@
  "october-calendar": {"kind": "object", "name": "The café calendar", "note": "Stays at October in memory of Sano. In Book 1 it is changed to April once the town is on guard"},
  "ross-map": {"kind": "object", "name": "Ross's map of Hakodate", "note": "The mark in the sea is the 1997 pick-up point"},
  "ross-textbook": {"kind": "object", "name": "An old Japanese textbook", "note": "Ross tells Mrs Mori it is his and tells Ben it is a friend's. The contradiction is deliberate"},
- "class-notebook": {"kind": "object", "name": "Ross's homework notebook", "note": "Book 1 is this notebook. Ms Sano answers in red"},
+ "class-notebook": {"kind": "object", "name": "Ross's homework notebook", "note": "Ms Sano hands it out in class. Ross writes one line at the end of each chapter of Book 1, and she answers in red. What he leaves out matters as much as what he writes"},
  "supper-tray": {"kind": "object", "name": "The supper tray", "note": "Mrs Mori carries it every evening. It comes back empty until 7 April 2026"},
  "sanos-house": {"kind": "place", "name": "Ms Sano's house", "note": "Up the hill from Mrs Mori's. The old man lives in the upstairs room"},
  "ross-room-key": {"kind": "object", "name": "Mrs Mori's key to Ross's room", "note": "The second key of Book 1"},
- "upstairs-key": {"kind": "object", "name": "The second key to the upstairs room", "note": "Ms Sano has the first. She gives the second to Mrs Mori on 13 April 2026"}
+ "upstairs-key": {"kind": "object", "name": "The second key to the upstairs room", "note": "Ms Sano has the first. She gives the second to Mrs Mori on 13 April 2026"},
+ "ken-diner": {"kind": "place", "name": "Ken's diner", "note": "Tiny. It was his mother's. Ross eats there on 10 and 11 April 2026. On the second evening he says he has not seen a ghost yet. That night Mrs Mori borrows the watch"}
 }

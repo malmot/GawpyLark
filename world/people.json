@@ -8,5 +8,7 @@
  "ben": {"name": "Ben", "known_as": "The worst student in the class", "secret": "Tom's man, watching Ross. The second fake beginner", "will_not": "Get an answer right by accident"},
  "lin": {"name": "Lin", "known_as": "A classmate who was an office worker", "secret": "None. Lin is what Lin says", "will_not": "Let a wrong bill pass"},
  "ana": {"name": "Ana", "known_as": "A classmate who was a teacher", "secret": "She failed as a teacher", "will_not": "Talk about her last school"},
- "cafe-owner": {"name": "The café owner", "known_as": "Master (マスター)", "secret": "He helps hide Yuri and denies the old man exists"}
+ "cafe-owner": {"name": "The café owner", "known_as": "Master (マスター)", "secret": "He helps hide Yuri and denies the old man exists"},
+ "ken": {"name": "Ken", "known_as": "The cook at a tiny diner in Hakodate", "want": "To make his late mother's squid soup taste the same", "secret": "He has never opened her notebook, because that would be goodbye"},
+ "yui": {"name": "Yui", "known_as": "Ken's girlfriend", "secret": "She made the soup at night in his mother's apron, from the notebook. She is the ghost"}
 }

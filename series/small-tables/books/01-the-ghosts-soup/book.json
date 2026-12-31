@@ -1,0 +1,11 @@
+{
+ "title": "The Ghost’s Soup",
+ "title_ja": "幽霊の スープ",
+ "narrator": "hale",
+ "date": "2026-04-10",
+ "status": "drafting",
+ "help": {"furigana": "all", "sounds": "all", "meanings": "all"},
+ "polite_taught": false,
+ "uses": {"people": ["hale", "ken", "yui"], "things": ["hakodate", "ken-diner"]},
+ "intro": ["A short story for anyone who has read The Notebook. It stands on its own."]
+}
