@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 tools/*)", "Bash(python tools/*)", "Bash(py tools/*)",
+      "PowerShell(python tools/*)", "PowerShell(py tools/*)"
+    ]
+  }
+}

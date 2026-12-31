@@ -1,0 +1,12 @@
+{
+ "hale": {"name": "Colin Hale", "known_as": "Neil Ross, 54, a beginner in Japanese", "born": "1972", "want": "Proof that the 1997 deaths were not his fault, even if the proof exposes a man who is safe", "secret": "He is a former British officer and has spoken fluent Japanese for thirty years", "will_not": "Admit he wants the proof for himself"},
+ "ms-sano": {"name": "Ms Sano", "known_as": "A strict, dry teacher", "born": "1974", "secret": "The boatman's daughter. She took both 1997 calls and knows Ross by his voice", "will_not": "Accuse him before she is sure"},
+ "tom": {"name": "Tom", "known_as": "The friend who calls on Sundays", "secret": "He was selling secrets, and changed the date of the 1997 pick-up", "will_not": "Pronounce a Japanese date in front of Ms Sano, if he knew what it meant"},
+ "yuri": {"name": "Yuri", "known_as": "The old man, a silent customer at the café", "secret": "A Russian underwater-sound engineer, hidden by the town since 1997", "will_not": "Speak, because his accent would betray him"},
+ "sano": {"name": "Sano", "known_as": "A boatman who drowned", "died": "1997-10-04", "secret": "He worked for Tokyo, and Tokyo let the boat go"},
+ "mrs-mori": {"name": "Mrs Mori", "known_as": "A nosy landlady", "secret": "One of those protecting Yuri. She searches Ross's room", "will_not": "Lie outright. She asks questions instead"},
+ "ben": {"name": "Ben", "known_as": "The worst student in the class", "secret": "Tom's man, watching Ross. The second fake beginner", "will_not": "Get an answer right by accident"},
+ "lin": {"name": "Lin", "known_as": "A classmate who was an office worker", "secret": "None. Lin is what Lin says", "will_not": "Let a wrong bill pass"},
+ "ana": {"name": "Ana", "known_as": "A classmate who was a teacher", "secret": "She failed as a teacher", "will_not": "Talk about her last school"},
+ "cafe-owner": {"name": "The café owner", "known_as": "Master (マスター)", "secret": "He helps hide Yuri and denies the old man exists"}
+}

@@ -1,0 +1,47 @@
+<!DOCTYPE html><html lang=en><head><meta charset=utf-8><title>%%SERIES%%: %%TITLE%%</title>
+<meta name=viewport content="width=device-width,initial-scale=1">
+<link rel=stylesheet href="https://fonts.googleapis.com/css2?family=Klee+One:wght@400;600&family=Yomogi&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0e1a1e);--ink:light-dark(#14252b,#e9efec);--soft:light-dark(#52666d,#9fb3b8);--line:light-dark(#cfe0e4,#24383f);--red:light-dark(#c9202b,#ff7a78);--new:light-dark(#ffe28a,#6b5514);--pat:light-dark(#e3f0f1,#15292f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:120px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Zen Kaku Gothic New",system-ui,sans-serif;overflow-x:clip}
+.cover{position:relative;background:#0b2630;color:#f4f1e3;overflow:hidden}
+.cover:not(:has(svg)){min-height:260px}.cover svg{display:block;width:100%;height:clamp(420px,62vh,600px)}
+.ttl{position:absolute;inset:0 0 auto;padding:clamp(28px,6vw,64px) max(6vw,16px)}
+.ttl h1{margin:0;font:600 clamp(32px,6vw,52px)/1.1 "Klee One",serif}.ttl p{margin:10px 0 0;max-width:46ch}
+.ttl .ja{font:400 clamp(18px,3vw,24px)/1.4 "Klee One",serif}
+.bar{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:1px solid var(--line);padding:8px max(4vw,16px)}
+.bar div{display:flex;gap:6px;overflow-x:auto;max-width:860px;margin:auto}.bar div+div{margin-top:4px}
+button,.bar a{flex:none;min-height:44px;padding:0 13px;border:1px solid var(--line);border-radius:22px;background:none;color:var(--ink);font:500 15px "Zen Kaku Gothic New",sans-serif;display:inline-flex;align-items:center;text-decoration:none;cursor:pointer}
+.bar a{min-width:44px;justify-content:center;padding:0;border-color:transparent}
+button[aria-pressed=true]{background:#0b2630;color:#fff;border-color:#0b2630}:root[data-theme=dark] button[aria-pressed=true]{background:#e9efec;color:#0b2630}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) button[aria-pressed=true]{background:#e9efec;color:#0b2630}}
+:focus-visible{outline:3px solid #e0a100;outline-offset:2px}
+main{max-width:860px;margin:auto;padding:0 max(4vw,16px) 60px}
+.intro{padding:32px 0 0;max-width:62ch}
+article{padding-top:56px}header h2{margin:0;font:600 clamp(28px,5vw,40px)/1.2 "Klee One",serif}header p{margin:4px 0 20px;color:var(--soft)}header span{white-space:nowrap}
+.r{border-bottom:1px solid var(--line);padding:12px 0 8px}
+hr{border:0;height:34px;margin:0}
+p.j{margin:0;display:flex;flex-wrap:wrap;gap:6px 18px}.g{display:inline-flex;align-items:stretch}
+.t{display:inline-flex;flex-direction:column;align-items:center;justify-content:flex-end;padding:0 3px;text-align:center}
+.t b{font:400 25px/1.45 "Klee One",serif;white-space:nowrap}.t em{font-style:normal}rt{font:400 .5em/1.1 "Zen Kaku Gothic New",sans-serif;color:var(--soft)}.red rt{color:inherit}.noF .r:not(.o) rt{visibility:hidden}.note{line-height:2}.t.n em{background:linear-gradient(transparent 62%,var(--new) 62%)}
+.t i,.t u{font:400 13px/1.35 "Zen Kaku Gothic New",sans-serif;text-decoration:none;white-space:nowrap}.t i{color:var(--soft)}.t u{font-weight:500}
+p.e{margin:6px 0 0 3px;color:var(--soft)}.e small{font-size:13px;font-weight:700;margin-right:4px}
+.red{margin:26px 0 0 clamp(0px,8vw,80px);color:var(--red)}.red>p{margin:0;font-size:13px}.red .r{border:0;padding-top:2px}.red .t b{font-family:Yomogi,"Klee One",serif;font-size:27px}.red .t i,.red p.e{color:inherit}.red rt{font:400 .5em/1.1 "Zen Kaku Gothic New",sans-serif;color:var(--soft)}.red rt{color:inherit}.noF .r:not(.o) rt{visibility:hidden}.note{line-height:2}.t.n em{background:none}
+.pat{background:var(--pat);margin-top:28px;padding:20px clamp(16px,3vw,28px)}.pat h3{margin:0;font-size:15px}.pat .f{font:600 24px/1.4 "Klee One",serif;margin:4px 0 0}.pat p{margin:4px 0}.pat p.j{margin:0}.note{max-width:66ch;padding-top:10px}
+.noR .r:not(.o) i,.noG .r:not(.o) u,.noE .r:not(.o) p.e{display:none}.some .r{cursor:pointer}
+</style></head><body>
+<div class=cover>%%COVER%%
+<div class=ttl><h1>%%TITLE%%</h1><p class=ja lang=ja>%%JA%%</p><p>%%SUB%%</p></div></div>
+<div class=bar><div><button id=F aria-pressed=true>Furigana</button><button id=R aria-pressed=true>Sounds</button><button id=G aria-pressed=true>Meanings</button><button id=E aria-pressed=true>English</button><button id=A>No help</button></div><div role=navigation aria-label=Chapters>%%NAV%%</div></div>
+<main><div class=intro>%%INTRO%%</div>%%BODY%%</main>
+<script>{const d=document,K='owyk',B=d.body,on={F:1,R:1,G:1,E:1};try{Object.assign(on,JSON.parse(localStorage[K]||'{}'))}catch(e){}
+const f=[[120,404,1],[270,401,.6],[395,406,1.15],[560,402,.7],[720,408,.95]];
+if(d.getElementById('b'))d.getElementById('b').innerHTML=f.map(([x,y,k])=>`<ellipse cx=${x} cy=${y+70*k} rx=${16*k} ry=${80*k} fill="#ffe9a0" opacity=.16 /><circle cx=${x} cy=${y-10*k} r=${62*k} fill="url(#l)"/><path d="M${x-26*k} ${y-3*k}h${52*k}l${-7*k} ${11*k}h${-38*k}Z" fill="#06161c"/><path d="M${x-20*k} ${y-13*k}h${40*k}" stroke="#fffbe0" stroke-width=${4*k} stroke-dasharray="${4*k} ${3*k}"/>`).join('');
+function show(){for(const k in on){B.classList.toggle('no'+k,!on[k]);d.getElementById(k).setAttribute('aria-pressed',!!on[k])}const s=!(on.F&&on.R&&on.G&&on.E);B.classList.toggle('some',s);d.querySelectorAll('.r').forEach(r=>{r.classList.remove('o');s?r.tabIndex=0:r.removeAttribute('tabindex')});d.getElementById('A').textContent=on.F||on.R||on.G||on.E?"No help":"All help";try{localStorage[K]=JSON.stringify(on)}catch(e){}}
+function keep(fn){const a=[...d.querySelectorAll('.r')].find(r=>r.getBoundingClientRect().bottom>130),t=a&&a.getBoundingClientRect().top;fn();if(a&&scrollY>300)scrollBy(0,a.getBoundingClientRect().top-t)}
+for(const k in on)d.getElementById(k).onclick=()=>keep(()=>{on[k]=on[k]?0:1;show()});
+d.getElementById('A').onclick=()=>keep(()=>{const v=on.F||on.R||on.G||on.E?0:1;on.F=on.R=on.G=on.E=v;show()});
+const t=e=>{const r=e.target.closest('.r');if(r&&B.classList.contains('some'))r.classList.toggle('o')};
+d.addEventListener('click',t);d.addEventListener('keydown',e=>{if(e.key=='Enter'&&e.target.classList.contains('r'))t(e)});show()}</script></body></html>

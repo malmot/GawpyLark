@@ -1,0 +1,12 @@
+{
+ "i-am-ross": {"plant": "only-the-words/01/1", "first_reading": "The older man is mistaken for the teacher", "second_reading": "His first sentence is a lie. The teacher hears the voice and writes \"Yes. Mr Ross is a student\"", "payoff": "only-the-words/05", "status": "planted"},
+ "the-second-key": {"plant": "only-the-words/01/2", "first_reading": "A landlady keeps a spare", "second_reading": "She is telling him she can come in. Ms Sano is a landlady too: Yuri is her lodger", "payoff": "only-the-words/02", "status": "planted"},
+ "a-friends-watch": {"plant": "only-the-words/01/3", "first_reading": "Mrs Mori is curious about a map", "second_reading": "The mark in the sea is the pick-up point. The watch is Yuri's", "payoff": "only-the-words/05", "status": "planted"},
+ "ben-at-the-window": {"plant": "only-the-words/01/4", "first_reading": "Ben is late and playing the fool", "second_reading": "He has come from Ross's room. Ms Sano corrects the ship as a boatman's daughter would", "payoff": "only-the-words/04", "status": "planted"},
+ "the-squid": {"plant": "only-the-words/01/5", "first_reading": "A present and a muddle", "second_reading": "The book was on the map in the morning and the map is on the book at night. Someone has looked", "payoff": "only-the-words/02", "status": "planted"},
+ "old-man-and-the-watch": {"plant": "only-the-words/01/6", "first_reading": "He checks the time on Ross's wrist", "second_reading": "He recognises his own watch", "payoff": null, "status": "planted"},
+ "the-eighth": {"plant": "only-the-words/01/7", "first_reading": "A classic beginner's slip", "second_reading": "Ross fakes the error he was blamed for. She makes him repeat the word to compare the voice", "payoff": "only-the-words/05", "status": "planted"},
+ "student-from-long-ago": {"plant": "only-the-words/01/8", "first_reading": "A small language mistake", "second_reading": "\"A student from long ago\" is the truth. Mrs Mori checks the paper for the marks of writing", "payoff": "only-the-words/05", "status": "planted"},
+ "which-cafe": {"plant": "only-the-words/01/9", "first_reading": "A dull, friendly call", "second_reading": "Ross lets the old man slip, then hears the question and closes up", "payoff": "only-the-words/05", "status": "planted"},
+ "there-is-no-old-man": {"plant": "only-the-words/01/10", "first_reading": "The town denies an old man exists", "second_reading": "Ms Sano warned them. She was in the back room", "payoff": null, "status": "planted"}
+}

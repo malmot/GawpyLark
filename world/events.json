@@ -1,0 +1,13 @@
+{
+ "belenko-lands": {"date": "1976-09-06", "real": true, "what": "Viktor Belenko lands his MiG-25 at Hakodate", "source": "https://en.wikipedia.org/wiki/Defection_of_Viktor_Belenko"},
+ "yuri-and-hale-meet": {"date": "1995", "root": true, "what": "Yuri, who arrives on the ships that buy used cars, and Hale become friends", "people": ["yuri", "hale"]},
+ "yuri-offers-the-name": {"date": "1997", "what": "Yuri says someone in London is selling secrets and he will give the name only in person. He gives Hale his watch as a token", "people": ["yuri", "hale"], "because": ["yuri-and-hale-meet"]},
+ "first-call": {"date": "1997-10", "what": "Hale telephones Sano's house to fix the pick-up for the 8th, yōka. The daughter takes the call", "people": ["hale", "ms-sano"], "because": ["yuri-offers-the-name"]},
+ "second-call": {"date": "1997-10", "what": "An hour later Tom rings the same house, poses as Hale and changes the day to the 4th, yokka. The daughter believes the first call was the mistake", "people": ["tom", "ms-sano"], "because": ["first-call"]},
+ "night-of-the-4th": {"date": "1997-10-04", "hidden": true, "what": "The boat goes out in a storm and Sano drowns", "truth": "Tom changed the date to stop Yuri naming him. The wrong people were waiting. A squid boat pulled Yuri from the water. Sano worked for Tokyo, and Tokyo let the boat go", "public_version": "Hale mispronounced a date", "people": ["sano", "yuri"], "because": ["second-call"]},
+ "the-verdict": {"date": "1997", "what": "Tom runs the inquiry. It finds that Hale mispronounced a date. Hale resigns and spends his life correcting sea charts", "people": ["tom", "hale"], "because": ["night-of-the-4th"]},
+ "the-town-hides-yuri": {"date": "1997-10", "what": "The fishermen hide Yuri, who never speaks. The café calendar stays at October in memory of Sano", "people": ["yuri", "mrs-mori", "cafe-owner", "ms-sano"], "because": ["night-of-the-4th"]},
+ "the-errand": {"date": "2026", "what": "Tom learns that Yuri's body was never found. He sends Hale to Hakodate as Neil Ross, saying Yuri may be alive and is owed an apology", "people": ["tom", "hale", "ben"], "because": ["the-town-hides-yuri", "the-verdict"], "note": "The year is worked out from the ages and the 2026 reform in the plan, which does not state it"},
+ "intelligence-law-passes": {"date": "2026-05", "real": true, "what": "Japan passes the law that sets up a new intelligence bureau", "source": "https://www.nippon.com/en/in-depth/d01267/"},
+ "bureau-launch": {"date": "2026-07-31", "real": true, "what": "Date set for the launch of the new bureau", "source": "https://www.business-standard.com/world-news/japan-set-to-launch-intelligence-bureau-in-takaichi-s-security-push-126073100141_1.html"}
+}

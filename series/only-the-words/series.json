@@ -1,0 +1,31 @@
+{
+ "title": "Only the Words You Know",
+ "kind": "climb",
+ "genre": "spy",
+ "city": "Hakodate",
+ "level": "N5 to N2",
+ "assumes": [],
+ "events_uncovered": ["night-of-the-4th"],
+ "planned_books": [
+  {"n": 1, "title": "The Notebook", "kind": "main", "pages": 20, "words_known": 100},
+  {"n": 2, "title": "The Second Key", "kind": "parallel", "pages": 24, "words_known": 180},
+  {"n": 3, "title": "Squid Summer", "kind": "main", "pages": 28, "words_known": 300},
+  {"n": 4, "title": "Ben’s Sundays", "kind": "parallel", "pages": 32, "words_known": 420},
+  {"n": 5, "title": "The Fourth", "kind": "main", "pages": 40, "words_known": 600},
+  {"n": 6, "title": "Two Calls", "kind": "backstory", "pages": 50, "words_known": 800},
+  {"n": 7, "title": "Yuri’s Watch", "kind": "backstory", "pages": 60, "words_known": 1000},
+  {"n": 8, "title": "Lin’s Counter", "kind": "interwoven", "pages": 70, "words_known": 1250},
+  {"n": 9, "title": "The Chart Room", "kind": "backstory", "pages": 80, "words_known": 1500},
+  {"n": 10, "title": "The Eighth", "kind": "main", "pages": 120, "words_known": 1800},
+  {"n": 11, "title": "Tom", "kind": "backstory", "pages": 110, "words_known": 2150},
+  {"n": 12, "title": "Ana’s Pupil", "kind": "interwoven", "pages": 130, "words_known": 2500},
+  {"n": 13, "title": "The New Bureau", "kind": "parallel", "pages": 140, "words_known": 2850},
+  {"n": 14, "title": "Winter Ship", "kind": "main", "pages": 160, "words_known": 3200},
+  {"n": 15, "title": "The Gull", "kind": "main", "pages": 180, "words_known": 3600},
+  {"n": 16, "title": "Sano’s Boat", "kind": "backstory", "pages": 210, "words_known": 4000},
+  {"n": 17, "title": "The Room Upstairs", "kind": "interwoven", "pages": 230, "words_known": 4400},
+  {"n": 18, "title": "Once More", "kind": "main", "pages": 260, "words_known": 4900},
+  {"n": 19, "title": "Mistakes", "kind": "interwoven", "pages": 280, "words_known": 5400},
+  {"n": 20, "title": "Only the Words You Know", "kind": "main", "pages": 320, "words_known": 5900}
+ ]
+}

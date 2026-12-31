@@ -1,0 +1,9 @@
+{
+ "ross-is-hale": {"text": "Neil Ross is Colin Hale, a former British officer", "known_by": {"hale": "1972", "tom": "2026", "ben": "2026"}, "reader_learns": "only-the-words/05"},
+ "ross-speaks-fluent-japanese": {"text": "Ross has spoken fluent Japanese for thirty years and is faking his mistakes", "known_by": {"hale": "1997", "tom": "1997"}, "reader_learns": "only-the-words/05"},
+ "old-man-is-yuri": {"text": "The silent old man at the café is Yuri", "known_by": {"yuri": "1997", "mrs-mori": "1997-10", "cafe-owner": "1997-10", "ms-sano": "1997-10"}, "reader_learns": null},
+ "ben-watches-ross": {"text": "Ben is a fake beginner who reports on Ross to Tom", "known_by": {"ben": "2026", "tom": "2026"}, "reader_learns": "only-the-words/04"},
+ "mori-searches-the-room": {"text": "Mrs Mori searches Ross's room", "known_by": {"mrs-mori": "2026-04"}, "reader_learns": "only-the-words/02"},
+ "tom-changed-the-date": {"text": "Tom made the second 1997 call and moved the pick-up to the 4th", "known_by": {"tom": "1997-10"}, "reader_learns": "only-the-words/10"},
+ "sano-worked-for-tokyo": {"text": "Sano worked for Tokyo, and Tokyo let the boat go", "known_by": {"sano": "1997"}, "reader_learns": "only-the-words/15"}
+}

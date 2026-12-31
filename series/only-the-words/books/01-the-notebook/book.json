@@ -1,0 +1,21 @@
+{
+ "title": "The Notebook",
+ "title_ja": "ノート",
+ "subtitle": "A novel in Japanese for people who don’t read Japanese yet.",
+ "narrator": "hale",
+ "date": "2026-04",
+ "status": "written",
+ "help": {"furigana": "all", "sounds": "all", "meanings": "all"},
+ "polite_taught": false,
+ "note_readings": {"月": "月[がつ]", "なに": "何[なに]"},
+ "uses": {
+  "people": ["hale", "ms-sano", "yuri", "mrs-mori", "ben", "lin", "ana", "tom", "cafe-owner"],
+  "things": ["hakodate", "school", "cafe", "yuris-watch", "october-calendar", "ross-map", "ross-textbook", "class-notebook"],
+  "events": ["the-errand"]
+ },
+ "intro": [
+  "The notebook is written in plain Japanese, the kind people use in diaries and with friends. You will meet the polite forms only when somebody speaks.",
+  "Every word is explained under itself, and a word is highlighted the first time you meet it. When a chapter feels easy, hide the help and read it again. Tap any line to bring its help back.",
+  "Neil Ross, 54, has moved to Hakodate, in the north of Japan, to study at a small language school. This is his homework notebook. The teacher asked the class to write a little about each day, using only the words they know. She answers in red."
+ ]
+}
