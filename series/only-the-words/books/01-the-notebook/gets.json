@@ -7,7 +7,7 @@
   {"id": "level", "chapter": 3, "ask": "How good is Ross's Japanese? What makes you think so?", "get": "He is a beginner", "not_yet": "That he is pretending"},
   {"id": "friend", "chapter": 4, "ask": "What does Ana learn about the friend, and what doesn't she learn?", "get": "The friend is not in Hakodate. Where he is, Ross does not say"},
   {"id": "ben", "chapter": 4, "ask": "What sort of student is Ben?", "get": "A clown, late or careless", "not_yet": "That he is acting, or watching Ross"},
-  {"id": "visit", "chapter": 5, "ask": "What happened in Ross's room while he was at school, and why?", "get": "Mrs Mori went in, left him a squid and moved his things", "not_yet": "That she went in to search. A suspicion is fine"},
+  {"id": "visit", "chapter": 5, "ask": "What happened in Ross's room while he was at school, and why?", "get": "Mrs Mori went in, left him a squid and moved his things", "not_yet": "That she went in to search. A suspicion is fine", "accepted": "Arndt accepted it. Only the smaller reader missed it, and Book 2, chapter 4 shows the visit from Mrs Mori's side"},
   {"id": "order", "chapter": 5, "ask": "Where are the book and the map at the start of the chapter, and where are they at the end?", "get": "First the book is on the map. At the end they are under the desk with the map on the book"},
   {"id": "old-man", "chapter": 6, "ask": "What does the old man do in the café, and what do you make of it?", "get": "He does not speak, looks at Ross's watch and at Ross, and leaves his coffee. The watch means something to him", "not_yet": "That the watch was his own"},
   {"id": "date-lesson", "chapter": 7, "ask": "Why does Ms Sano make Ross say the word again and again?", "get": "He mixed up the 4th and the 8th. She goes on after he has it right, and something upsets her", "not_yet": "That she is comparing his voice with one she remembers"},
@@ -76,6 +76,14 @@
   {"date": "2027-01-01", "reader": "careful AI", "text": {"2": "1d33d489ed"}, "marks": {
    "second-key": ["yes", "the second key is hers and opens his room, so the room isn't completely his (90%). He is uneasy about it (75%)"]}},
   {"date": "2027-01-01", "reader": "smaller AI", "text": {"2": "1d33d489ed"}, "marks": {
-   "second-key": ["partly", "guesses that the landlady holds another key to his room, but only 35% sure. Missed that she says whose room it is"]}}
+   "second-key": ["partly", "guesses that the landlady holds another key to his room, but only 35% sure. Missed that she says whose room it is"]}},
+  {"date": "2027-01-01", "reader": "careful AI", "text": {"5": "bc580feaec", "6": "89813125f0"}, "marks": {
+   "visit": ["yes", "Mrs Mori let herself in with her key, left a squid as a present and moved his book and map (90%). Mild suspicion that she looked at the map"],
+   "order": ["yes", "first the book is on the map, at the end both are under the desk with the map on the book. Somebody picked them up (97%)"],
+   "old-man": ["yes", "silent, looks at the watch and at Ross, leaves his coffee. The watch affected him (75%)"]}},
+  {"date": "2027-01-01", "reader": "smaller AI", "text": {"5": "bc580feaec", "6": "89813125f0"}, "marks": {
+   "visit": ["no", "the map and book went and a squid was left, but the text never says who did it or why (25%)"],
+   "order": ["partly", "both end under the desk with the map on the book, but got the starting order the wrong way round (55%)"],
+   "old-man": ["partly", "silent, looks at the watch, leaves his coffee. A link to the watch is only a suspicion (20%)"]}}
  ]
 }

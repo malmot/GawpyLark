@@ -160,7 +160,7 @@
 「地図+も ある？」 = Mori: Is the map there too?
 「はい。 地図+は 本+の{of} 上+です。」 = Ross: Yes. The map is on top of the book.
 < 机+の{of} 上+に イカ+が ある。 = On the desk there is a squid.
-> イカ+が 『ある』。 はい。 『ある』 です。 = A squid “aru”. Yes. “Aru” it is.
+> 机+の{of} 上+の{of} イカ+は 『ある』+です。 海+の{of} イカ+は 『いる』+です。 = A squid on a desk “aru”. A squid in the sea “iru”.
 @ [THING] の 上 ・ 下 ・ 外 | on, under, outside a thing
 机+の{of} 上+に 本+が ある。 = There is a book on the desk.
 本+の{of} 下+に 地図+が ある。 = There is a map under the book.
@@ -193,6 +193,7 @@
 おじいさん+は 私+の{my} 時計+を 見る。 = The old man looks at my watch.
 私+を 見る。 = He looks at me.
 私+は コーヒー+を 飲む+がb、 おじいさん+は 飲まない。 = I drink my coffee, but the old man doesn't drink his.
+私+は 海+を 見る。 = I look at the sea.
 --
 テーブル+の{of} 上+に コーヒー+が ある。 = On the table there is a coffee.
 おじいさん+は いない。 = The old man is gone.
