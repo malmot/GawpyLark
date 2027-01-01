@@ -57,11 +57,13 @@ def parse(p):
                 a, b = l[1:].rsplit('|', 1); mode = 'd'
                 c['pats'].append(dict(f=a.strip(), e=b.strip(), drill=[], note='')); continue
             if l[0] == '!': c['pats'][-1]['note'] = l[1:].strip(); continue
+            if l[0] == '?': last.append(l[1:].strip()); continue
             red, own = l[0] == '>', l[0] == '<'
             jp, en = l.lstrip('<> ').rsplit(' = ', 1)
         except (ValueError, IndexError):
             raise Bad(f'{where}: not in the book format. See method/book-format.md')
-        row = (toks(jp, where), en.strip())
+        last = []   # the line's own ? notes
+        row = (toks(jp, where), en.strip(), last)
         if red: c['red'] = row
         elif own: c['own'] = row
         elif mode == 'd': c['pats'][-1]['drill'].append(row)
@@ -121,6 +123,55 @@ def state(book):
         L[w] = d
     return L, known, cnt, pats, dup, own
 
+# ---------- the ? on every line ----------
+def grammar():
+    edge, edge2 = r'(?:(?<!\w)|(?!\w))', r'(?:(?!\w)|(?<!\w))'   # a marked part is made of whole words
+    out, N = [], r'(?:[^\s「」『』。、？！…]+\+の(?:\{\w+\})? )*[^\s「」『』。、？！…{}]+?(?:\{[^}]*\})?'
+    rows = [l.rstrip('\n') for l in (ROOT / 'tools' / 'grammar.txt').read_text(encoding='utf-8').splitlines() if l.strip() and not l.startswith('# ')]
+    if len(rows) % 3: raise Bad('tools/grammar.txt: every entry needs three lines')
+    for p, head, body in zip(*[iter(rows)] * 3):
+        if p != '*':
+            k, x = [0], [0]
+            def name(m):
+                c, t = (x, 'x') if m[0] == '«' else (k, 'g'); c[0] += 1; return f'(?P<{t}{c[0]}>' + (edge if t == 'x' else '')
+            p = re.sub(r'«|(?<!\\)\((?!\?)', name, p).replace('»', edge2 + ')')
+            p = re.sub(r'(?<![A-Za-z<\\])([WNC])(?![A-Za-z>])', lambda m: {'W': r'[^\s+「」『』。、？！…{}]*', 'N': N, 'C': '[^。「」『』？]+?'}[m[1]], p)
+            try: p = re.compile(p)
+            except re.error as x: raise Bad(f'tools/grammar.txt, {head}: {x}')
+        out.append((p, head, body))
+    return out
+
+def explain(r, L, G):
+    """([(heading, explanation)], words whose grammar nothing explains) for one line."""
+    s, need = '', []
+    for g in r[0]:
+        s += ' ' if s else ''
+        for k, (a, w, gl, z) in enumerate(g):
+            s += ('+' if k else '') + a
+            if w and (k or (w in L and L[w]['base'] != w)): need.append((len(s), len(s) + len(w), w))
+            s += w + (f'{{{gl}}}' if gl else '') + z
+    clean = lambda t: re.sub(r'\{.*?\}', '', re.sub(r'(?<=[ぁ-んァ-ヶー一-龥])[a-z]+', '', t)).replace('+', '').replace('_', ' ').strip(' …')
+    def fill(t, m):
+        def one(q):
+            v = m[f'g{q[2]}']
+            if q[1] == '$': return clean(v)
+            b = L[L[v]['base']] if v in L else None
+            return f"{plain(b['ruby'])} ({b['gl']})" if b else clean(v)
+        return re.sub(r'([$@])(\d)', one, t)
+    done, out = set(), []
+    for p, head, body in G:
+        if p == '*':
+            if not out and not r[2]: out.append((head, body))
+            continue
+        first = True
+        for m in p.finditer(s):
+            spans = [m.span(k) for k in m.groupdict() if k[0] == 'x' and m[k] is not None]
+            hit = {i for a, b in spans for i in range(a, b)}
+            if hit & done: continue
+            done |= hit
+            if first: out.append((head, fill(body, m))); first = False
+    return [('', t) for t in r[2]] + out, [w for a, b, w in need if not set(range(a, b)) <= done]
+
 # ---------- furigana ----------
 def RB(x): return re.sub('([' + KANJI + r'0-9]+)\[([ぁ-んァ-ヶー]+)\]', r'<ruby>\1<rt>\2</rt></ruby>', x.replace('_', ' '))
 def plain(x): return re.sub(r'\[.*?\]', '', x.replace('_', ' '))
@@ -150,7 +201,7 @@ def check(book):
         if re.search('[' + KANJI + ']', re.sub('[' + KANJI + r'0-9]+\[[ぁ-んァ-ヶー]+\]', '', d['ruby'])): problem('kanji without furigana:', w, d['ruby'])
         if d['base'] not in L: problem('dictionary form is not in the lexicon:', w, '->', d['base'])
     def polite(w): return w.endswith(POLITE) and w not in fine
-    A, N = auto(L, meta.get('note_readings', {})), names(book, L)
+    A, N, G = auto(L, meta.get('note_readings', {})), names(book, L), grammar()
     for i, c in enumerate(B, 1):
         for x in [c['t']] + [y for p in c['pats'] for y in (p['f'], p['note'])]:
             for k in bare(A(x)): problem(f'chapter {i}: kanji without furigana in a title, pattern or note:', k)
@@ -176,6 +227,11 @@ def check(book):
                 if not any(t[1] for t in flat[end + 1:]): problem(f'chapter {i}: nobody is named for a spoken line. Start its English with the name and a colon:', r[1])
             elif who not in N: problem(f'chapter {i}: no Japanese name for the label "{who}". Add it to "speakers" in series.json')
             elif L[N[who]]['base'] not in shown: problem(f'chapter {i}: a label names somebody the story has not named yet:', who)
+        for r in lines(c) + drills(c):
+            xs, left = explain(r, L, G)
+            for w in left: problem(f'chapter {i}: the ? does not explain {w} in this line. Add it to tools/grammar.txt:', r[1])
+            for x in xs:
+                for k in bare(A(x[0] + x[1])): problem(f'chapter {i}: kanji without furigana in the ? of "{r[1]}":', k)
         new, chars = [], 0
         for part, rs in (('story', lines(c)), ('drill', drills(c))):
             for r in rs:
@@ -206,7 +262,7 @@ def build(book):
     seen, A, hlp = set(known), auto(L, meta.get('note_readings', {})), meta.get('help', {})
     sound, mean, furi = hlp.get('sounds', 'all'), hlp.get('meanings', 'all'), hlp.get('furigana', 'all')
     show = lambda how, b: how == 'all' or (how == 'new' and b not in known)
-    N = names(book, L)
+    N, G = names(book, L), grammar()
     def row(r):
         g, who = '', speaker(r)
         if who:
@@ -227,7 +283,8 @@ def build(book):
         en = r[1]
         if who: a, b = en.split(': ', 1); en = f'<small>{e(a)}</small> {e(b)}'
         else: en = e(en)
-        return f'<div class="r "><p class=j lang=ja>{g}</p><p class=e>{en}</p></div>'
+        x = ''.join(f'<p>{"<b>" + A(h) + "</b> " if h else ""}{A(t)}</p>' for h, t in explain(r, L, G)[0])
+        return f'<div class="r "><button class=q aria-expanded=false aria-label="Explain the grammar">?</button><p class=j lang=ja>{g}</p><p class=e>{en}</p><div class=x hidden>{x}</div></div>'
     out = ''
     for i, c in enumerate(B, 1):
         k = len(seen); body = ''.join('<hr>' if r is None else row(r) for r in c['story'])

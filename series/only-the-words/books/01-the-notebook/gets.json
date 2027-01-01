@@ -14,6 +14,7 @@
   {"id": "calendar", "chapter": 7, "ask": "What do you make of the calendar?", "get": "It stays at October. The owner calls it a mistake but leaves it, so it is on purpose", "not_yet": "That it is kept for somebody who drowned", "accepted": "Only the smaller reader missed it, and Book 2 comes back to the calendar"},
   {"id": "paper", "chapter": 8, "ask": "What happens with the paper?", "get": "Ross throws it away. Mrs Mori looks at it closely and makes him take it back. She is curious about it"},
   {"id": "whose-book", "chapter": 8, "ask": "Whose is the old book?", "get": "He writes that it is his and tells Ben it is a friend's, so one of the two is not true"},
+  {"id": "rubbish-then-school", "chapter": 8, "ask": "Where does each part of this chapter happen, and in what order?", "get": "First outside the house with Mrs Mori. Later the same day at school, where Ben is"},
   {"id": "tom", "chapter": 9, "ask": "What does Tom want from the call?", "get": "To hear about the old man and which café it is. It is more than a chat", "not_yet": "That Tom betrayed anybody"},
   {"id": "ross-tells", "chapter": 9, "ask": "What does Ross tell Tom, and is it all true?", "get": "He holds back which café it is. He says there are ships, and there is no ship outside the window"},
   {"id": "vanished", "chapter": 10, "ask": "Where is the old man in this chapter?", "get": "He was there moments ago, because his coffee is still hot. The owner is lying to hide him", "accepted": "Arndt got it. Only the smaller reader missed it"},
@@ -84,6 +85,14 @@
   {"date": "2027-01-01", "reader": "smaller AI", "text": {"5": "bc580feaec", "6": "89813125f0"}, "marks": {
    "visit": ["no", "the map and book went and a squid was left, but the text never says who did it or why (25%)"],
    "order": ["partly", "both end under the desk with the map on the book, but got the starting order the wrong way round (55%)"],
-   "old-man": ["partly", "silent, looks at the watch, leaves his coffee. A link to the watch is only a suspicion (20%)"]}}
+   "old-man": ["partly", "silent, looks at the watch, leaves his coffee. A link to the watch is only a suspicion (20%)"]}},
+  {"date": "2027-01-01", "reader": "careful AI", "text": {"8": "f03bba40c9"}, "marks": {
+   "paper": ["partly", "Mrs Mori decides it is too good to be rubbish and gives it back (90%). Did not say that she looks closely or is curious"],
+   "whose-book": ["yes", "a friend's, he says, but earlier he wrote that it was his, so he contradicts himself (75%)"],
+   "rubbish-then-school": ["yes", "first outside with Mrs Mori, then later the same day at school with Ben (95%)"]}},
+  {"date": "2027-01-01", "reader": "smaller AI", "text": {"8": "f03bba40c9"}, "marks": {
+   "paper": ["partly", "she says it isn't rubbish and hands it back, and he takes it to school (80%). Did not say that she is curious"],
+   "whose-book": ["yes", "the text gives two answers. Reads it as his own book that he is disowning (45%)"],
+   "rubbish-then-school": ["yes", "outside first, then later that day at school with Ben. The order is clear (85%)"]}}
  ]
 }

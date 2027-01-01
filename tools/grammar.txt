@@ -1,0 +1,345 @@
+# The explanations behind the ? on every line. Read by tools/jp.py.
+# One entry is three lines: pattern, heading, explanation. The harder structures come first, and that is the order shown.
+# A pattern is a Python regex over the line as written in book.txt. «» goes round the part it explains. Each part is explained once.
+#   W = one word   N = a noun with everything hooked to it by の   C = a clause
+# In the other two lines $1 is what the first ( ) caught, and @1 is its dictionary form with the meaning.
+
+(C)\+«がb»、 (C)(?=[。」]|$)
+…が、… : but
+Two complete sentences joined into one: “$1” + が + “$2”. This が means “but”. It is not the が that marks a subject. To tell them apart, look at what comes just before: after a noun, が marks the subject. After a finished sentence it means “but”, usually with a comma.
+
+(C)\+«けど»、 (C)(?=[。」]|$)
+…けど、… : but
+Two complete sentences joined into one: “$1” + けど + “$2”. けど means “but”, like が after a sentence, and is softer and more spoken. If the first half ends in a noun, it keeps its だ: だけど.
+
+(N)«\+は» [^。]*(?:がb|けど)、 (?:[^。]*? )??(N)«\+は»
+…は … , …は … : one against the other
+Each half has its own は. That sets $1 on one side against $2 on the other, as English does by stressing the two words.
+
+(C)\+«から»、 (C)(?=[。」]|$)
+…から、… : so
+The reason comes first, から closes it, and the result follows: “$1” is why “$2”. English can say “because” first. Japanese から always comes after the reason.
+
+(C)\+«から»(?=。)
+…から。 : because, after all
+から comes after a reason: “$1”. Here the sentence stops there, because what it explains has just been said or can be guessed.
+
+«とb» «(Wたら)»、 C(?:でした|ました|た)(?=。)
+「…」と 言ったら : when I said “…”
+と closes the words that were spoken. $1 is the past form of @1 plus ら. Because the second half is in the past, it means “when I said it, this is what I found”.
+
+«(Wたら)»、 C(?:だった|でした|ました|た)(?=。)
+…たら + a past ending : when … , I found …
+$1 is the past form of @1 plus ら. Because the second half is in the past, it means “when that happened, this is what I found”.
+
+«(Wたら)»、
+…たら : if, when
+$1 is the past form of @1 plus ら. The first half has to happen before the second half can. It covers both “if” and “when”. The speaker leaves you to judge how likely it is.
+
+«電話\+して»
+電話して : phone me
+電話 is “phone”, and して comes from する, “do”. Ending on this hanging て form is a request between friends: “do it, would you?”
+
+«(飲んで)»(?=。)
+…て。 : a friendly request
+$1 comes from @1. Ending on this hanging form is a request between people who are close: “go on, drink”.
+
+«持って»、? (?=(?:[^。]* )?行)
+持って 行く : take
+持って is “carrying”, from 持つ, and 行く is “go”. Carry and go: “take”. The て form leaves the sentence open for the next action.
+
+«(W[てで])»、
+…て、 : and then
+$1 comes from @1. This ending leaves the sentence hanging so that another action can follow. Only the last verb shows whether it is past or present.
+
+«誰\+も(?:\{[^}]*\})?» (?=[^。]*(?:ない|なかった))
+誰も …ない : nobody
+誰 is “who”. With も and a “not” at the end, it becomes “not anyone”. Japanese puts the “not” in the verb, never in the word for “nobody”.
+
+«なに\+も(?:\{[^}]*\})?» (?=[^。]*(?:ない|なかった))
+なにも …ない : nothing
+なに is “what”. With も and a “not” at the end, it becomes “not anything”. Japanese puts the “not” in the verb, never in the word for “nothing”.
+
+(N)«\+も» (N)«\+も»
+…も …も : both, neither
+Two も in a row take in both: $1 and $2. With a “not” at the end it means “neither”.
+
+(N)\+に(?:\{\w+\})?«\+も»
+…にも : with に, too
+も, “too”, is added after に here, so what was said before holds for $1 as well. も pushes out は, が and を, but it stays beside に.
+
+(N)«\+に\+は»
+…には : in, as for
+に marks the place, and は makes that place what the sentence is about: “as for $1, …”.
+
+(N)«\+と» 同じ
+…と 同じ : the same as
+と means “with”. In Japanese a thing is the same “with” another: “the same as $1”.
+
+(W)«\+と»
+…と : with
+と after a person is “with”: with $1. It is not the と that closes a quotation.
+
+(W)«\+で(?:\{\w+\})?»
+…で : by means of
+で marks what you use to do it: a tool, a language, a voice. Here it is $1.
+
+(N)«\+は»？
+…は？ : what about …?
+The rest of the question is left out, because both people know it. “And $1?”
+
+(N)«\+は»……
+…は…… : a sentence left hanging
+は says what the sentence is about, $1. Then the speaker stops, and you have to fill in the rest.
+
+(N)«\+が»……
+…が…… : a sentence left hanging
+が brings in something new, $1. The verb that should follow is left unsaid, and the listener can guess it.
+
+«もう» (?=いない|ない|いませんでした)
+もう …ない : not any more
+もう says that something has changed. With a “not” after it: no longer, already gone.
+
+«後で»
+後で : later
+This is one word to learn whole: “later”, “afterwards”. It opens the sentence and moves the story forward. The で in it is not the “by means of” one.
+
+«もう_一度»
+もう 一度 : once more
+もう is “more” here, and the rest is “one time”. On its own, it is enough to ask for a repeat.
+
+«もう_一つ»
+もう 一つ : one more, the other
+もう is “more” here, and the rest is “one thing”. When there are only two things, it means “the other one”.
+
+«もう»
+もう : already
+もう says that the change has come.
+
+«まだ»(?= |\+|。|？)
+まだ : still, not yet
+Nothing has changed so far. With a “not”, or on its own as an answer, it means “not yet”. Otherwise it means “still”.
+
+(W)«\+じゃない»
+…じゃない : is not
+This is the “not” of だ, and it follows a noun: not $1. Verbs make their “not” differently, by changing their ending.
+
+«そう\+です\+か»
+そうですか : I see
+Word for word it is “is that so?”, but said with a falling voice it means “I see”.
+
+«とb» (N)«\+が» (言う|聞く|言った|聞いた)
+「…」と …が : “…,” says somebody new
+The spoken words come first, then と, which closes them like a quotation mark you can hear. Then who, then the verb. $1 takes が, not は, because this is a new voice, or somebody breaking in.
+
+«とb» (N)«\+は» [^。]*?(言う|聞く|言った|聞いた)
+「…」と …は : “…,” says somebody
+The spoken words come first, then と, which closes them like a quotation mark you can hear. Then who, then the verb. $1 takes は, because we already know who is there.
+
+(N)\+の(?:\{of\})? (上|下|外)«(?:\+に(?:\{\w+\})?)?»(?= |\+|、|。|？)
+…の 上・下・外 : on, under, outside
+Japanese uses a noun where English has “on” or “under”: 上 is the top, 下 the space underneath, 外 the outside. So this is “$1’s $2”. If に follows, it marks that as the place where something is.
+
+(日曜日)«\+に(?:\{\w+\})?»
+…に : on (a day)
+に pins an action to a point in time: on Sunday.
+
+(N)«\+に(?:\{\w+\})?»(?=[^。、]* (?:行|来))
+…に : to
+With go and come, に marks where somebody is heading: to $1.
+
+(N)«\+に(?:\{\w+\})?»(?= 書)
+…に 書く : write in
+に marks where the writing ends up: in $1.
+
+(N)«\+に(?:\{\w+\})?»
+…に : in, at
+に marks the place where somebody or something is: $1. The verb that goes with it is ある or いる.
+
+«なに»(?=？)
+なに : what
+The word for “what” is なに on its own, and なん before です, でした and の.
+
+何«\+の(?:\{\w+\})?» (W)
+何の … : what kind of …, … of what
+の hooks 何, “what”, to the next noun: “what $1?” Before の it is read なん.
+
+誰«\+の(?:\{\w+\})?» (W)
+誰の … : whose …
+誰 is “who”, and の is the ’s: “who’s $1”, so “whose $1”.
+
+どこ«\+の(?:\{\w+\})?» (W)
+どこの … : the … where?
+どこ is “where”. の hooks it to the noun: “the $1 of where?” It asks which one, by its place.
+
+«私\+の(?:\{\w+\})?»
+私の : my, mine
+Japanese has no separate word for “my”. It is 私, “I”, plus の, the ’s.
+
+(W)«\+の(?:\{\w+\})?» (W)
+…の … : ’s, of
+の hooks one noun to the next. The owner, or the word that narrows it down, comes first and the main noun last: “$1’s $2”, or “$2 of $1”.
+
+«(Wませんでした)»
+…ませんでした : didn’t (polite)
+The polite past “not” of @1. ません is the polite “not”, and でした puts it in the past.
+
+«(ありません)»
+ありません : there isn’t (polite)
+The polite form of ない, from @1.
+
+«(Wません)»
+…ません : don’t, doesn’t (polite)
+The polite “not” of @1.
+
+«(Wました)»
+…ました : did (polite)
+The polite past of @1.
+
+«(Wます)»
+…ます : does (polite)
+The polite form of @1. It says the same thing, with more distance.
+
+«(Wかった)\+です»
+…かった です : was (after a quality word)
+$1 is the past of @1. Quality words ending in い make their own past: い becomes かった. です adds nothing but politeness.
+
+(?<!\w)(?!間違い)(Wい)«\+です»
+…い です : is (polite)
+$1 already means “is $1” by itself. です after it adds nothing but politeness, and だ could not go there.
+
+«\+でした»(?:\{\w+\})?
+でした : was (polite)
+The past of です. The plain form is だった.
+
+«\+だった»
+だった : was
+The past of だ.
+
+«(いなかった)»
+いなかった : wasn’t there
+The “not” of いる is いない. In the past, ない always becomes なかった.
+
+«(Wなかった)»
+…なかった : didn’t
+The plain “not” of @1 ends in ない. In the past, ない always becomes なかった.
+
+«(いない)»
+いない : isn’t there
+The “not” of いる, for people and animals.
+
+«(ない)»
+ない : there isn’t
+The opposite of ある, for things. It is a word of its own, not a change of ending.
+
+«(Wない)»
+…ない : don’t, doesn’t
+The plain “not” of @1. The “not” is built into the end of the verb.
+
+(?<!\w)(?!また)«(Wた)»
+…た : did
+$1 is the plain past of @1. Japanese verbs don’t change for I, you or they.
+
+船\+が 『?«いる»
+船が いる : there is a ship
+Things usually take ある. But people who live by the sea often say いる for a ship, because there is a crew aboard and it moves as they decide.
+
+«いる»
+いる : is there (somebody)
+いる is for what moves by its own will: people and animals. Things take ある.
+
+«ある»
+ある : is there (something)
+ある is for things. People and animals take いる.
+
+(N)«\+が»(?=[^。]*?(?:ある|いる|ない|あった|いた|いました|なかった))
+…が + ある, いる : there is …
+が marks what is there, or what isn’t: $1. It brings something into the picture for the first time. Once it is there, は takes over.
+
+(私|ロス\+さん|ユイ\+さん)«\+が»
+…が : this person, and nobody else
+が picks out who does it: $1 is the one. は would only say what $1 does.
+
+(N)«\+が»
+…が : the one who does it
+が marks who or what does the action, when that is the news: $1.
+
+(N)«\+を»
+…を : what the action lands on
+を marks what is drunk, seen, made or carried: $1. The verb comes after it, at the end.
+
+(N)«\+も»
+…も : too
+も takes the place of は, が or を and means “the same goes for $1”. With a “not”, it means “$1 doesn’t either”.
+
+(今日|今|前|昨日|明日|夜)«\+は»
+…は (after a time) : as for that time
+は can make a time the topic: “$1, at least, …”. It often hints that another time was different.
+
+』«\+は»
+…は : what the sentence is about
+は names the topic. Here it is the word in quotation marks, as a word.
+
+(N)«\+は»
+…は : what the sentence is about
+は names the topic, $1. The rest of the sentence says something about it. “As for $1, …”
+
+«\+ね»
+…ね : isn’t it?
+ね at the end asks the listener to agree.
+
+«\+よ»
+…よ : I tell you
+よ at the end hands over something the listener may not know, or seems to have missed.
+
+«\+か»
+…か : a question
+か at the end turns the sentence into a question. The word order stays the same, and there is no need for a question mark.
+
+«\+だ»
+…だ : is, am, are
+だ follows a noun and says what something is. It is the same for I, you and they. It is the plain form, for friends and for your own thoughts.
+
+(?<!\S)«です»|『[^』]*』«\+?です»|«\+です»
+…です : is, am, are (polite)
+です says the same as だ, politely. People use it in class, in shops and with anybody they aren’t close to.
+
+(大家)«\+さん»
+大家さん : the landlady
+さん can go after some jobs as well as names. It is how you politely speak of the person.
+
+(W)«\+さん»
+…さん : Mr, Ms
+さん goes after other people’s names, first or last. You never use it for yourself.
+
+«日本語\+学校»
+日本語学校 : Japanese-language school
+Two nouns pushed together make a new one. The last part says what it is.
+
+(?<![^ 「『])«(この)» (W)
+この … : this …
+この must have a noun after it. これ, also “this”, stands alone.
+
+(?<![^ 「『])«(新しい|古い|小さい|白い|いい|熱い)» (W)
+…い + noun : a quality word
+$1 sits straight in front of $2, with nothing in between.
+
+(?<![^ 「『])«(新しい|古い|小さい|白い|いい|熱い|寒い|おいしい)»(?=。|、|\+(?:がb|けど|ね|よ)|？)
+…い at the end : is …
+Quality words in い are complete by themselves. In plain speech they need no だ.
+
+«(八日|四日|ようか|よっか)»
+ようか and よっか : the 8th and the 4th
+The first ten days of the month have names of their own. ようか is the 8th, with a long first sound. よっか is the 4th, with a tiny stop in the middle.
+
+«？»
+？ without か : a plain question
+With people you know, no か is needed. The voice goes up at the end, and that makes it a question.
+
+(?:^|。 )(?![^。「]*\+(?:は|が|も)(?:[ 。、{]))(?=[^。「？]*(?:る|む|く|う|ない|た|だ)。)
+Who? : left out
+A sentence here doesn’t say who or what it is about. Japanese leaves out “I”, “he” or “it” when it is clear who or what is meant.
+
+*
+One word is enough
+There is no hidden grammar here. Japanese drops everything that is already clear, so a word or two can be a complete sentence.
