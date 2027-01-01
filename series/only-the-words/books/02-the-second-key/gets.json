@@ -14,7 +14,22 @@
   {"id": "landlady", "chapter": 4, "ask": "Who opens the door of the house on the hill, and what happens between the two women?", "get": "Ms Sano, Ross's teacher, who is the landlady there. She knows about the search and asks what was in the room. Mrs Mori keeps the map from her"},
   {"id": "same-squid", "chapter": 4, "ask": "What did you take from the last line of chapter 4?", "get": "Ross and the man upstairs shared one squid without knowing about each other, or so she believes", "not_yet": "That the two men are old friends. A suspicion is fine"},
   {"id": "full-tray", "chapter": 5, "ask": "What is different about this evening, and why do you think it is?", "get": "The man upstairs does not eat, for the first time. He keeps looking at his bare wrist, so it has to do with a watch", "not_yet": "That Ross's watch used to be his. A suspicion is fine"},
-  {"id": "mori-feels", "chapter": 5, "ask": "How does Mrs Mori take it?", "get": "She is worried and does not understand it. She tries again with hot soup and sits with him"}
+  {"id": "mori-feels", "chapter": 5, "ask": "How does Mrs Mori take it?", "get": "She is worried and does not understand it. She tries again with hot soup and sits with him"},
+  {"id": "rubbish", "chapter": 6, "ask": "What are Mrs Mori and Ross each doing in the talk about the rubbish?", "get": "She keeps the talk on his good paper so that he will not look at her own bag, which holds the uneaten suppers of a man nobody may know about"},
+  {"id": "no-doctor", "chapter": 6, "ask": "Why is no doctor called?", "get": "Officially nobody is upstairs, so they cannot call one, though both women are worried"},
+  {"id": "wrist", "chapter": 6, "ask": "How does the chapter end, and what did you take from it?", "get": "He carries her bag out. She sees the old watch on his wrist and connects it with the bare wrist of the man upstairs", "not_yet": "That the watch was the man's own. A suspicion is fine"},
+  {"id": "theft", "chapter": 7, "ask": "What happens in Ross's room, and what is it like for her?", "get": "She takes his watch while he sleeps, telling herself that she will give it back. A noise frightens her: his breathing stops and then starts again", "not_yet": "That Ross was certainly awake. A suspicion is fine"},
+  {"id": "weeps", "chapter": 7, "ask": "What does the watch do to the man upstairs?", "get": "He weeps without a sound, listens to it all night, sets it right, gives it back himself and eats at last"},
+  {"id": "knows-him", "chapter": 7, "ask": "What does Mrs Mori learn by the end of the chapter?", "get": "The man upstairs knows Ross, or has a bond with the watch's owner. He does not say so", "not_yet": "That he is in hiding from Ross, or what happened between them. A suspicion is fine"},
+  {"id": "no-word", "chapter": 8, "ask": "What does Mrs Mori wait for on Sunday, and what does she get?", "get": "For Ross to say something about the watch. He looks at it and says only that it is a good day, so she cannot tell whether he knows"},
+  {"id": "coat", "chapter": 8, "ask": "What is the man upstairs doing when she comes in, and why?", "get": "He sits at the door in coat and shoes, smiling. He is waiting for somebody, or ready to go out: he hopes that Ross will come"},
+  {"id": "her-doing", "chapter": 8, "ask": "What did you take from the last line of the chapter?", "get": "She sees that she caused this by bringing him the watch"},
+  {"id": "confess", "chapter": 9, "ask": "What happens between the two women in the café in the morning?", "get": "Ms Sano asks why he wants to go out. Mrs Mori knows, and means to tell her, but asks a question instead. Ms Sano may not believe her"},
+  {"id": "table", "chapter": 9, "ask": "What happens at the window table?", "get": "She makes him stand up and leads him out to the back before Ross comes in. He wanted to stay and see the door open", "not_yet": "That he could have resisted and let her. A suspicion is fine"},
+  {"id": "behind", "chapter": 9, "ask": "Where is everybody at the end of the chapter, and what is it like?", "get": "Ross is in the café asking for the old man. The old man stands hidden at the back, in hearing, held by the hand, while his coffee is still hot"},
+  {"id": "lock", "chapter": 10, "ask": "What changes at the house on the hill, and how does Mrs Mori feel about it?", "get": "The door is now locked from outside, and she has to do it. She does not want to. She asks what the key is for although she knows"},
+  {"id": "whose", "chapter": 10, "ask": "What happens when Ross asks about the key?", "get": "She answers his question with the same question. He sees that she is hiding something, and does not ask again"},
+  {"id": "ending", "chapter": 10, "ask": "How does the book end, and what did you take from it?", "get": "Supper and tray as at the start, but now with a key: the man she looks after is a prisoner, and she is the one who locks him in"}
  ],
  "runs": [
   {"date": "2026-12-31", "reader": "careful AI", "text": {"1": "ed17a171ff"}, "marks": {
@@ -104,6 +119,46 @@
    "squid": ["partly", "she put it there herself and calls it his (85%). Missed that she forgot it"],
    "order": ["yes", "Ross notices that the arrangement was changed, which unsettles her (50%)"],
    "landlady": ["yes", "Ms Sano. Mrs Mori says that she went in and there was a squid, and keeps the map to herself (60%)"],
-   "same-squid": ["yes", "both Ross and the man upstairs ate it without knowing (80%)"]}}
+   "same-squid": ["yes", "both Ross and the man upstairs ate it without knowing (80%)"]}},
+  {"date": "2027-01-02", "reader": "careful AI", "text": {"6": "2ecb04abcf", "7": "b16c080115", "8": "2d1f5564f8", "9": "146354be85", "10": "26c46f44fd"}, "marks": {
+   "rubbish": ["yes", "each hides something behind polite talk; she keeps the talk on his paper so that hers isn't noticed (78%, steering on purpose 60%)"],
+   "no-doctor": ["yes", "the man is a secret, so a doctor would give him away, though both are worried (92%)"],
+   "wrist": ["yes", "she connects the watch with the bare wrist upstairs (82%). Suspects it was his (70%)"],
+   "theft": ["yes", "takes the watch while he sleeps, meaning to return it. His breathing stops and starts; frightening (93%). Ross awake is a suspicion (45%)"],
+   "weeps": ["yes", "weeps without a sound, listens all night, sets it right, gives it back and eats (88%)"],
+   "knows-him": ["yes", "he is almost certainly connected to Ross, and his look works as a yes (75%)"],
+   "no-word": ["yes", "waits to see if Ross says anything about the watch; gets small talk. Suspects that he noticed (88%)"],
+   "coat": ["yes", "he is waiting for someone, probably Ross, and may be ready to leave (87%)"],
+   "her-doing": ["yes", "her own doing: the watch gave him hope or a reason to leave. Guilt, not pride (85%)"],
+   "confess": ["yes", "knows, meant to tell, asks “Why?” back. Sano can probably tell (90%)"],
+   "table": ["yes", "he watches the door for Ross and refuses until she takes his hand. Sad, a small betrayal (92%)"],
+   "behind": ["yes", "hidden at the back, he hears the voice he waited for, she holds his hand, the coffee is still hot (90%)"],
+   "lock": ["yes", "from hidden to prisoner. She is reluctant, asks Sano to do it, and does it herself (88%)"],
+   "whose": ["yes", "gives his question back. He knows she is hiding something and doesn't ask again (88%)"],
+   "ending": ["yes", "where it began, but with a key: her nightly kindness has become jailing him (85%)"]}},
+  {"date": "2027-01-02", "reader": "smaller AI", "text": {"6": "2ecb04abcf", "7": "b16c080115", "8": "2d1f5564f8", "9": "146354be85", "10": "26c46f44fd"}, "marks": {
+   "rubbish": ["partly", "a small contest over the paper. Missed that she hides her own bag (50%)"],
+   "no-doctor": ["yes", "nobody is upstairs, so no doctor, and the worry is left unspoken (60%)"],
+   "wrist": ["partly", "contrasts the two wrists but cannot say why (35%)"],
+   "theft": ["partly", "a furtive, frightening theft (80%). Didn't mention that his breathing stops"],
+   "weeps": ["partly", "weeps silently, the watch reaches something in him (55%). Didn't mention that he eats"],
+   "knows-him": ["partly", "nothing she can state, though he seems to recognise the watch (45%)"],
+   "no-word": ["partly", "small talk only. Can't tell what she waits for, and thought she was at the bottom of the hill (40%)"],
+   "coat": ["partly", "about to leave (50%). No reason found"],
+   "her-doing": ["yes", "she moved the watch and set it all in motion (55%)"],
+   "confess": ["partly", "she knows and meant to tell. Didn't mention the question she asks instead (55%)"],
+   "table": ["partly", "led to the back by the hand. Didn't mention that he refuses (50%)"],
+   "behind": ["yes", "the two at the back, silent, Ross and the owner in front, the coffee on the table. Tense (50%)"],
+   "lock": ["partly", "she locks the door herself. Read her as resigned (30%)"],
+   "whose": ["yes", "answers with a question; he looks at her and doesn't ask again (60%)"],
+   "ending": ["partly", "the routine goes on and the door stays locked (45%)"]}},
+  {"date": "2027-01-02", "reader": "careful AI", "text": {"8": "b567c1d9b5"}, "marks": {
+   "no-word": ["yes", "waits for him to say something about the watch; gets “a good day” (85%). Noticed: a suspicion (65%)"],
+   "coat": ["yes", "ready to go or be fetched, because of the watch (85%)"],
+   "her-doing": ["yes", "this is my doing (88%). Alarm and guilt (65%)"]}},
+  {"date": "2027-01-02", "reader": "smaller AI", "text": {"8": "b567c1d9b5"}, "marks": {
+   "no-word": ["partly", "waits below his room and sees the watch on his wrist; not sure she waits for a word (45%)"],
+   "coat": ["partly", "dressed to go out and waiting for someone (35%)"],
+   "her-doing": ["yes", "she is the one who moved the watch (60%). That she caused it all is a suspicion"]}}
  ]
 }

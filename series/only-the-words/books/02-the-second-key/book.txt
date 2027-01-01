@@ -219,3 +219,192 @@
 まだ 食べていない。 = He hasn't eaten yet.
 ロス+さん+は まだ 帰っていない。 = Mr Ross hasn't come home yet.
 ! まだ says that nothing has changed so far. ていない is ている with its いる turned to いない: the eating is not there. Together they leave the door open. 食べなかった shuts it: he didn't eat, and supper is over. Mrs Mori says まだ to Ms Sano downstairs, because she still hopes.
+
+# いい 紙 | Good Paper
+二階+の{of} 人+は 三日 食べていない。 = The man upstairs hasn't eaten for three days.
+毎日 作った+のに、 食べない。 = I made supper every day, but he doesn't eat.
+「病気？ 医者+を 呼ぶ？」+とb 私+は 聞いた。 = “Is he ill? Do we call a doctor?” I asked.
+「二階+に 人+は いない。」+とb 佐野+さん+が 言った。 = “There is nobody upstairs,” said Ms Sano.
+人+が いない+から、 医者+は 呼ばない。 = There is nobody, so we don't call a doctor.
+佐野+さん+は もう_一度 上+を 見た。 佐野+さん+も 心配+な+のに、 言わない。 = Ms Sano looked up once more. She is worried, and still she doesn't say so.
+--
+今日+は ごみ+の{of} 日+だ+から、 私+は 外+に いる。 = Today is rubbish day, so I am outside.
+私+の{my} ごみ+は、 全部 夜ご飯+だ。 = My rubbish is suppers, all of it.
+誰+も{(not)_anyone} 食べていない+のに、 捨てる。 = Nobody has eaten them, and still I throw them away.
+ロス+さん+が 来た。 私+の{my} ごみ+を 見た。 = Mr Ross came. He looked at my rubbish.
+「ロス+さん。 これ+は ロス+さん+の ごみ？」+とb 私+は 聞いた。 = “Mr Ross. Is this your rubbish?” I asked.
+「はい。 私+の{my} ごみ+です。」+とb ロス+さん+は 言った。 = “Yes. It's my rubbish,” said Mr Ross.
+--
+「これ+は 紙+だ+ね。」+とb 私+は 言った。 = “This is paper, isn't it?” I said.
+「はい。 紙+です。」 = Ross: Yes. Paper.
+「新しい 紙+だ+ね。 いい 紙+だ+ね。」 = Mori: It's new paper, isn't it? Good paper.
+「……はい。」 = Ross: …Yes.
+ロス+さん+は 紙+を 見ている。 私+の{my} ごみ+は 見ていない。 = Mr Ross is looking at the paper. He is not looking at my rubbish.
+「ごみ？」+とb 私+は 聞いた。 = “Rubbish?” I asked.
+「いいえ。 間違い+です。」 = Ross: No. It's a mistake.
+「そう。 いい 紙+だ+から、 ごみ+じゃない+ね。」 = Mori: Is it. It's good paper, so it isn't rubbish.
+もう_一度、 紙+を 見た。 新しい+のに、 ロス+さん+は 捨てる。 どうして？ = I looked at the paper once more. It is new, and still he throws it away. Why?
+「はい、 ロス+さん。 いい 紙+だ+よ。」+とb 私+は 言った。 = “Here you are, Mr Ross. It's good paper, you know,” I said.
+--
+「ごみ+は 私+が 捨てます。」+とb ロス+さん+が 言った。 = “I'll throw the rubbish out,” said Mr Ross.
+ロス+さん+の 手+に、 私+の{my} ごみ+が ある。 = In Mr Ross's hand there is my rubbish.
+「……イカ+です+か。」+とb ロス+さん+は 聞いた。 = “…Is it squid?” asked Mr Ross.
+「函館+だ+から+ね。」+とb 私+は 言った。 = “Well, this is Hakodate,” I said.
+ロス+さん+の 手首+が 私+の{my} 顔+の{of} 前{front}+に ある。 古い 時計+だ。 = Mr Ross's wrist is in front of my face. It is the old watch.
+二階+の{of} 人+の 手首+に+は、 なに+も{(not)_anything} ない。 = On the wrist of the man upstairs there is nothing.
+@ [SENTENCE] のに、 [SENTENCE] | …, and still …
+毎日 作った+のに、 食べない。 = I made supper every day, and still he doesn't eat.
+新しい+のに、 捨てる。 = It is new, and still he throws it away.
+夜+な+のに、 外+に いる。 = It is night, and still he is outside.
+! けど only says “but”. のに says “but that isn't right”: one thing ought to lead to another, and it hasn't. You can hear surprise in it, or hurt. After a noun, or a word like 心配, it needs な: 夜なのに. Mrs Mori uses it for the man who won't eat, and for the paper. She never says it to anybody.
+
+# 時計 | The Watch
+夜、 ロス+さん+の 部屋+は 暗い。 = At night Mr Ross's room is dark.
+鍵+を 持って、 部屋+に{into} 入った。 = I took the key and went in.
+ロス+さん+は 寝ている。 息+の{of} 音+が する。 = Mr Ross is asleep. I can hear him breathing.
+時計+は 机+の{of} 上+に ある。 = The watch is on the desk.
+見たい。 朝、 返す。 = I want to look at it. In the morning I'll give it back.
+時計+を 取った。 = I took the watch.
+--
+音+が した。 私+だ。 = There was a sound. It was me.
+息+の{of} 音+が しない。 = I can't hear him breathing.
+私+も 息+を 止めた。 = I held my breath, too.
+また、 息+の{of} 音+が した。 = Again I heard him breathing.
+部屋+の{of} 鍵+を 閉めた{locked}。 私+の{my} 手+は 冷たい。 = I locked the room. My hands are cold.
+--
+坂+は 暗い。 お盆+の{of} 上+に、 ご飯+と{and} 時計+が ある。 = The hill is dark. On the tray there are a supper and a watch.
+「ご飯+だ+よ。」+とb 私+は 言った。 = “Supper,” I said.
+二階+の{of} 人+は 時計+を 見た。 手+に 取った。 = The man upstairs saw the watch. He picked it up.
+二階+の{of} 人+は 泣いた。 声+は しない。 = The man upstairs wept. He makes no sound.
+私+は 窓+の{of} 外+を 見た。 = I looked out of the window.
+--
+「時計+を ロンドン+の{of} 人+に{to} 返したい。」+とb 私+は 言った。 = “I want to give the watch back to the man from London,” I said.
+二階+の{of} 人+は 返さない。 時計+の{of} 音+を 聞いている{is_listening_to}。 = The man upstairs doesn't give it back. He is listening to the sound of the watch.
+? 聞く is one verb for two things. With a person and a question it is “ask”. With a sound or a voice it is “listen to”.
+窓+の{of} 外+は 暗い。 = Outside the window it is dark.
+私+は 座っている。 二階+の{of} 人+は まだ 聞いている{is_listening}。 = I am sitting. The man upstairs is still listening.
+窓+の{of} 外+は 朝+だ。 = Outside the window it is morning.
+--
+二階+の{of} 部屋+に+も 時計{clock}+が ある。 ロス+さん+の 時計+は 五分 遅れている。 = There is a clock in the upstairs room, too. Mr Ross's watch is five minutes slow.
+二階+の{of} 人+は ロス+さん+の 時計+を 合わせた。 = The man upstairs set Mr Ross's watch right.
+時計+を お盆+の{of} 上+に{on} 置いて、 冷たい ご飯+を 全部 食べた。 = He put the watch on the tray, and ate all of the cold supper.
+「この 時計+の{of} 人+を 知っている？」+とb 私+は 聞いた。 = “Do you know the man with this watch?” I asked.
+二階+の{of} 人+は 話さない。 私+の{my} 顔+を 見た。 = The man upstairs doesn't speak. He looked at my face.
+お盆+の{of} 上+に ご飯+は ない。 時計+が ある。 = There is no supper on the tray. There is the watch.
+@ [DO]たい | want to …
+時計+を 見たい。 = I want to look at the watch.
+家+に{to} 帰りたい。 = I want to go home.
+イカ+は 食べたくない。 = I don't want to eat squid.
+! Take the ending off and add たい: 見る, 見たい. Verbs like 返す and 帰る change their last sound to an “i” first: 返したい, 帰りたい. The result behaves like 寒い, so “don't want to” is たくない. Use it for what you want yourself. What somebody else wants, you can only see or ask. Mrs Mori says 返したい. Nobody here says what the man upstairs wants.
+
+# 靴 | Shoes
+日曜日+の{of} 朝、 ロス+さん+は まだ 寝ている。 = On Sunday morning Mr Ross is still asleep.
+時計+を ロス+さん+の 机+の{of} 上+に{on} 置いた。 返した。 誰+も{(not)_anyone} 知らない。 = I put the watch on Mr Ross's desk. I gave it back. Nobody knows.
+--
+私+は ロス+さん+の 部屋+の{of} 下{below}+で{in} 待った。 = I waited downstairs, below Mr Ross's room.
+ロス+さん+が 来た とき、 手首+に 時計+が あった。 = When Mr Ross came, the watch was on his wrist.
+「寒い+ね。」+とb 私+は 言った。 = “Cold, isn't it,” I said.
+「はい。 寒い+です+ね。」+とb ロス+さん+は 言った。 = “Yes. It is cold,” said Mr Ross.
+ロス+さん+は 時計+を 見た。 時計+は 遅れていない。 = Mr Ross looked at the watch. It is not slow.
+私+は 待っている。 = I am waiting.
+「……いい 日+です+ね。」+とb ロス+さん+は 言った。 = “…It's a good day, isn't it,” said Mr Ross.
+--
+夜、 ロス+さん+の 部屋+で{in} 声+が した。 電話+だ。 = In the evening there was a voice in Mr Ross's room. He was on the phone.
+声+が しない。 まだ しない。 = There is no voice. Still there is none.
+また 声+が した。 小さい 声+だった。 = The voice came again. It was a small voice.
+--
+お盆+を 持って、 坂+を 歩いた。 = I took the tray and walked up the hill.
+二階+の{of} 人+は、 今日+は 食べる。 時計+を 見た+から、 食べる。 = Today the man upstairs will eat. He has seen the watch, so he will eat.
+坂+を 歩いている とき、 一人で 笑った。 = As I was walking up the hill, I smiled to myself.
+部屋+に{into} 入った とき、 二階+の{of} 人+は 窓+の{of} 前{front}+に いなかった。 = When I went into the room, the man upstairs was not at the window.
+ドア+の{of} 前{front}+に 座っている。 コート+を 着ている。 = He is sitting in front of the door. He has his coat on.
+「寒い+の{(asking)}？」+とb 私+は 聞いた。 窓+を 閉めた。 = “Are you cold?” I asked. I shut the window.
+二階+の{of} 人+は まだ コート+を 着ている。 = The man upstairs still has his coat on.
+二階+の{of} 人+の 靴+は、 いつも 下{downstairs}+に ある。 今日+は 二階+に ある。 = The man's shoes are always downstairs. Today they are upstairs.
+二階+の{of} 人+は 笑った。 私+は この 顔+を 知らない。 = The man upstairs smiled. I don't know this face.
+「……誰+を 待っている+の{(asking)}？」+とb 私+は 聞いた。 = “…Who are you waiting for?” I asked.
+二階+の{of} 人+は ドア+を 見た。 = The man upstairs looked at the door.
+私+が 時計+を 持って 来た。 = It was I who brought the watch.
+@ [DO] とき、 [SENTENCE] | when …
+家+に{to} 帰った とき、 誰+も{(not)_anyone} いなかった。 = When I got home, nobody was there.
+坂+を 歩いている とき、 海+を 見た。 = As I was walking up the hill, I looked at the sea.
+寒い とき、 味噌汁+を 作る。 = When it is cold, I make miso soup.
+! とき is a noun, “the time”, and the sentence in front of it says which time. 帰った とき is the time when you had got home. 歩いている とき is the time while you were still walking. You know たら for “when”, too, but たら leans towards what comes next. とき only says at what time. Mrs Mori remembers her moments very exactly this Sunday.
+
+# 四月 | April
+朝、 喫茶店+に{to} 行った。 佐野+さん+と{and} マスター+が いた。 = In the morning I went to the café. Ms Sano and the owner were there.
+「二階+の{of} 人+は、 毎日 ここ+に{to} 来る+ね。」+とb 佐野+さん+が 言った。 = “The man upstairs comes here every day, doesn't he,” said Ms Sano.
+「はい。 窓+の{of} テーブル+です。」+とb マスター+が 言った。 = “Yes. The window table,” said the owner.
+「今日+は 来ない。 明日+も 来ない。 ロス+さん+が 来る+から。」+とb 佐野+さん+は 言った。 = “Today he won't come. Tomorrow he won't, either. Because Mr Ross is coming,” said Ms Sano.
+佐野+さん+は カレンダー+を 見た。 カレンダー+は いつも 十月+だ。 = Ms Sano looked at the calendar. The calendar always says October.
+マスター+は 話さない。 カレンダー+を 取って、 新しい カレンダー+を 置いた。 = The owner doesn't speak. He took the calendar away and put a new one there.
+四月+だ。 十月+は 捨てなかった。 = It is April. He didn't throw October away.
+--
+「二階+の{of} 人+は コート+を 着ている。」+とb 佐野+さん+が 言った。 = “The man upstairs has his coat on,” said Ms Sano.
+「二階+の{of} 人+は、 どうして 今、 外+に{to} 行きたい+の{(asking)}？」 = Sano: Why does he want to go out now?
+私+は 知っている。 話す つもり+だった。 = I know. I meant to tell her.
+「……どうして？」+とb 私+は 聞いた。 = “…Why?” I asked.
+佐野+さん+は 私+の{my} 顔+を 見て、 裏+に{to} 行った。 = Ms Sano looked at my face, and went to the back.
+--
+後で、 坂+の{of} 上+の{of} 家+に{to} 行った。 二階+の{of} ドア+が 開いている。 = Later I went to the house at the top of the hill. The door upstairs is open.
+二階+の{of} 人+が いない。 コート+も 靴+も ない。 = The man upstairs is not there. His coat and shoes are gone, too.
+走った。 = I ran.
+--
+喫茶店+の{of} 窓+の{of} テーブル+に、 二階+の{of} 人+が いた。 コーヒー+を 飲んでいる。 = At the window table in the café was the man upstairs. He is drinking coffee.
+佐野+さん+は まだ 裏+に いた。 = Ms Sano was still at the back.
+「ロス+さん+が 来る。」+とb 佐野+さん+が 言った。 = “Mr Ross is coming,” said Ms Sano.
+「立って。」+とb 私+は 二階+の{of} 人+に{to} 言った。 = “Stand up,” I said to the man upstairs.
+二階+の{of} 人+は 手+を テーブル+の{of} 上+に{on} 置いた。 立たない。 = The man upstairs put his hands on the table. He doesn't stand.
+ドア+を 見ている。 = He is looking at the door.
+私+は 手+を 取った。 二階+の{of} 人+は 私+を 見なかった。 = I took his hand. The man upstairs didn't look at me.
+立った。 = He stood up.
+裏+に{to} 連れて 行った。 = I took him to the back.
+--
+ドア+の{of} 音+が した。 = There was the sound of the door.
+「マスター。 カレンダー+は 四月+です+ね。」+とb ロス+さん+が 言った。 = “The calendar says April,” said Mr Ross.
+二階+の{of} 人+は この 声+を 聞いている{is_listening_to}。 = The man upstairs is listening to this voice.
+「おじいさん+は どこ+です+か。」+とb ロス+さん+は 聞いた。 = “Where is the old man?” asked Mr Ross.
+「おじいさん……？」+とb マスター+は 言った。 = “Old man…?” said the owner.
+私+は 二階+の{of} 人+の 手+を 握っている。 誰+も{(not)_anyone} 話さない。 = I am holding the hand of the man upstairs. Nobody speaks.
+コーヒー+は テーブル+の{of} 上+だ。 まだ 熱い。 = The coffee is on the table. It is still hot.
+@ [DO] つもり | mean to, intend to
+後で 返す つもり+だ。 = I mean to give it back later.
+話す つもり+だった。 = I meant to tell her.
+今日+は 行かない つもり+だ。 = I don't mean to go today.
+! つもり is what you have in your head before you do a thing. It follows a plain verb, and takes だ like any noun. In the past it often means that the thing was not done: 話す つもりだった, and she didn't. The Japanese doesn't say so. You hear it in だった.
+
+# 誰の 鍵？ | Whose Key?
+夜、 二階+の{of} ドア+の{of} 前{front}+に 佐野+さん+が 立っている。 = In the evening Ms Sano is standing in front of the door upstairs.
+「これ、 鍵。」+とb 佐野+さん+が 言った。 = “Here. A key,” said Ms Sano.
+「何+の{of} 鍵？」+とb 私+は 聞いた。 知っている+のに、 聞いた。 = “What is it the key to?” I asked. I knew, and still I asked.
+「この ドア+の。 一つ+は 私+の{mine}、 もう_一つ{the_other_one}+は 森+さん+の。」 = Sano: This door. One is mine, and the other is yours.
+「佐野+さん+が 鍵+を かけて。」+とb 私+は 言った。 = “You lock it,” I said.
+「……二階+の{of} 人+は、 森+さん+の ご飯+は 食べる。」+とb 佐野+さん+は 言った。 = “…The man upstairs does eat your suppers,” said Ms Sano.
+--
+「ご飯+だ+よ。」+とb 私+は 言った。 = “Supper,” I said.
+二階+の{of} 人+は 窓+の{of} 外+を 見ている。 コート+は 着ていない。 = The man upstairs is looking out of the window. He doesn't have his coat on.
+お盆+を 置いた。 = I put down the tray.
+「明日+も 来る+よ。」+とb 私+は 言った。 = “I'll come tomorrow, too,” I said.
+ドア+を 閉めて、 鍵+を かけた。 = I shut the door and turned the key.
+音+が した。 = There was a sound.
+部屋+は 静か+だ。 = The room is quiet.
+--
+朝、 私+の{my} 手+の{of} 上+に 鍵+が ある。 = In the morning there are keys on my palm.
+一つ+は ロス+さん+の 部屋+の{of} 鍵、 もう_一つ{the_other_one}+は 新しい 鍵+だ。 = One is the key to Mr Ross's room, and the other is a new key.
+「それ+は 誰+の 鍵+です+か。」+とb ロス+さん+が 聞いた。 = “Whose key is that?” asked Mr Ross.
+私+の{my} 鍵+だ。 間違い+じゃない+けど、 言わなかった。 = It is my key. That is not wrong, but I didn't say it.
+「……誰+の 鍵？」+とb 私+は 聞いた。 = “…Whose key?” I asked.
+ロス+さん+は 鍵+を 見て、 私+の{my} 顔+を 見た。 = Mr Ross looked at the key, and then at my face.
+もう_一度+は 聞かなかった。 = He didn't ask again.
+--
+夜+に なる+とc、 ご飯+を 作る。 毎日 イカ+だ。 = When evening comes, I make supper. Every day it's squid.
+テーブル+の{of} 上+に{on} 私+の{my} ご飯+が ある。 = On the table is my supper.
+お盆+の{of} 上+に{on}+も ご飯+が ある。 = There is a supper on the tray, too.
+鍵+も ある。 = There is a key, too.
+毎晩、 お盆+を 持って、 坂+の{of} 上+の{of} 家+に{to} 行く。 = Every night I take the tray and go to the house at the top of the hill.
+二階+は 静か+だ。 = Upstairs it is quiet.
+@ [HAPPENS] と、 [ALWAYS] | when …, every time
+夜+に なる+とc、 坂+は 暗い。 = When night comes, the hill is dark.
+朝+に なる+とc、 窓+の{of} 外+を 見る。 = When morning comes, I look out of the window.
+夜+に なる+とc、 鍵+を かける。 = When night comes, I turn the key.
+! This と joins two things that always go together: the first happens, and the second follows, every time. It suits clocks, weather and habits. たら often looks at one occasion. とき only says at what time, once or often. Look back at the first page of this book. She made supper in the evening then, too, and said only 夜、 ご飯を 作る.
