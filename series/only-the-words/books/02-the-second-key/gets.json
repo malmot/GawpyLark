@@ -6,7 +6,15 @@
   {"id": "two-keys", "chapter": 2, "ask": "What happens with the keys, and what is it like for Mrs Mori?", "get": "She lets Ross see that she has a second key to his room. She is nervous, and chooses answers that are true but do not say everything", "not_yet": "That she shows him the key so that using it will not be a lie"},
   {"id": "no-name", "chapter": 2, "ask": "What do you learn about the man upstairs in this chapter?", "get": "He has a name, and Mrs Mori does not say it", "not_yet": "Who he is, or that the name would put him in danger"},
   {"id": "cross", "chapter": 2, "ask": "What happens when they look at the map?", "get": "She finds a small X in the sea and asks about it. Ross only says it is the sea. The place means something to her, and she avoids looking at it", "not_yet": "What happened at that place"},
-  {"id": "tomorrow", "chapter": 2, "ask": "How does the chapter end, and what do you think happens next?", "get": "She looks at her key and thinks that the room will be empty while Ross is at school. She is going to go in"}
+  {"id": "tomorrow", "chapter": 2, "ask": "How does the chapter end, and what do you think happens next?", "get": "She looks at her key and thinks that the room will be empty while Ross is at school. She is going to go in"},
+  {"id": "window", "chapter": 3, "ask": "What does Mrs Mori find in the room, and what does she learn in the evening?", "get": "An open window that she did not open. Ross says he shut it that morning, so somebody else may have been in the room", "not_yet": "Who opened it. A guess is fine"},
+  {"id": "cannot-say", "chapter": 3, "ask": "How does the talk in the evening go for Mrs Mori?", "get": "She is caught out: she cannot tell him what she knows without admitting that she was in his room"},
+  {"id": "squid", "chapter": 4, "ask": "How does the squid come to be on the desk, and what does Mrs Mori say about it?", "get": "She put it down to look at the map, had to leave in a hurry and forgot it. She tells Ross it is his"},
+  {"id": "order", "chapter": 4, "ask": "What does Ross's answer about the map and the book mean for Mrs Mori?", "get": "She put them back the wrong way round, so he can tell that somebody has moved them"},
+  {"id": "landlady", "chapter": 4, "ask": "Who opens the door of the house on the hill, and what happens between the two women?", "get": "Ms Sano, Ross's teacher, who is the landlady there. She knows about the search and asks what was in the room. Mrs Mori keeps the map from her"},
+  {"id": "same-squid", "chapter": 4, "ask": "What did you take from the last line of chapter 4?", "get": "Ross and the man upstairs shared one squid without knowing about each other, or so she believes", "not_yet": "That the two men are old friends. A suspicion is fine"},
+  {"id": "full-tray", "chapter": 5, "ask": "What is different about this evening, and why do you think it is?", "get": "The man upstairs does not eat, for the first time. He keeps looking at his bare wrist, so it has to do with a watch", "not_yet": "That Ross's watch used to be his. A suspicion is fine"},
+  {"id": "mori-feels", "chapter": 5, "ask": "How does Mrs Mori take it?", "get": "She is worried and does not understand it. She tries again with hot soup and sits with him"}
  ],
  "runs": [
   {"date": "2026-12-31", "reader": "careful AI", "text": {"1": "ed17a171ff"}, "marks": {
@@ -46,6 +54,56 @@
    "two-keys": ["partly", "one key each. Reads her as lonely and a little possessive, not nervous about the second key (60%)"],
    "no-name": ["yes", "she refuses to say his name (70%). The café old man is a guess (15%)"],
    "cross": ["partly", "the X seems to mark a place with some past meaning that nobody explains (35%)"],
-   "tomorrow": ["partly", "expects her to go into his room, without much basis (45%)"]}}
+   "tomorrow": ["partly", "expects her to go into his room, without much basis (45%)"]}},
+  {"date": "2027-01-01", "reader": "careful AI", "text": {"2": "9cce8fbe2f", "3": "e08cf44460", "4": "f372f6e36c", "5": "c7566b021b"}, "marks": {
+   "two-keys": ["yes", "uneasy, can't look at him, and each answer is true but not the whole truth (92%)"],
+   "no-name": ["yes", "he has a name and she chooses not to say it (93%). Suspects he is the friend with the watch (65%)"],
+   "cross": ["yes", "Ross dodges, and the spot means something to her too (90%). Something bad happened there is a suspicion (45%)"],
+   "tomorrow": ["yes", "she will let herself in and look around (93%)"],
+   "window": ["yes", "somebody else seems to have opened it after he left (88%). Does not know who"],
+   "cannot-say": ["yes", "she can't tell him without showing that she was in his room (88%)"],
+   "squid": ["yes", "put it down to free her hands, forgot it when he came home early, and passes it off as a present (93%)"],
+   "order": ["yes", "she put them back the wrong way round, and he could work it out (88%)"],
+   "landlady": ["yes", "Ms Sano knew about the plan. Mrs Mori says only a squid and keeps the map to herself (93%)"],
+   "same-squid": ["yes", "it fed both Ross and the man upstairs, and neither knows (90%)"],
+   "full-tray": ["leak", "82% sure that the watch Ross wears used to be his"],
+   "mori-feels": ["yes", "worried and a bit helpless (85%)"]}},
+  {"date": "2027-01-01", "reader": "smaller AI", "text": {"2": "9cce8fbe2f", "3": "e08cf44460", "4": "f372f6e36c", "5": "c7566b021b"}, "marks": {
+   "two-keys": ["partly", "she is unsettled and keeps her own key close (55%)"],
+   "no-name": ["yes", "she says he has a name but will not say it (70%)"],
+   "cross": ["partly", "she knows this place, and nothing is resolved (50%). Answered from chapter 4"],
+   "tomorrow": ["yes", "expects her to go into his room (75%)"],
+   "window": ["partly", "Ross's answer contradicts the open window she found (65%). Does not say that somebody else was there"],
+   "cannot-say": ["partly", "she leaves the question unspoken (55%). Does not say why"],
+   "squid": ["partly", "she put it there and calls it his (65%). Missed that she forgot it"],
+   "order": ["partly", "the order has changed, but not what it means for her (40%)"],
+   "landlady": ["partly", "Ms Sano, and the map is withheld (35%)"],
+   "same-squid": ["no", "thought that the two were Mrs Mori and Ross (60%)"],
+   "full-tray": ["partly", "he does not eat, for the first time. The wrist suggests something, but not what (45%)"],
+   "mori-feels": ["partly", "unsettled. Not sure what she feels (35%)"]}},
+  {"date": "2027-01-01", "reader": "careful AI", "text": {"4": "b5a2cad689", "5": "7a352072ef"}, "marks": {
+   "squid": ["yes", "put it down to look at the map, rushed out without it, and says it is his (95%)"],
+   "order": ["yes", "she put things back wrongly, so there is proof that somebody was in the room (90%)"],
+   "landlady": ["yes", "Ms Sano knew about the search, and Mrs Mori keeps the map to herself (93%)"],
+   "same-squid": ["yes", "Ross and the man upstairs ate the same squid, and neither knows (90%)"],
+   "full-tray": ["yes", "he eats nothing, and it has to do with the London man and a watch (80%). That the watch was once his is a suspicion (75%)"],
+   "mori-feels": ["yes", "worried, a bit hurt or helpless (80%)"]}},
+  {"date": "2027-01-01", "reader": "smaller AI", "text": {"4": "b5a2cad689", "5": "7a352072ef"}, "marks": {
+   "squid": ["partly", "she put it there herself and claims it is his (70%). Missed that she forgot it"],
+   "order": ["no", "thought that his answer confirms she put things back as they were (50%)"],
+   "landlady": ["partly", "Ms Sano questions her about the room (60%). Missed that the map is kept back"],
+   "same-squid": ["yes", "the supper came from the squid on the desk, and the two men do not know it (55%)"],
+   "full-tray": ["partly", "he has eaten nothing, where before he ate it all (75%). Does not know why (10%)"],
+   "mori-feels": ["partly", "keeps trying, possibly with some hurt (35%)"]}},
+  {"date": "2027-01-01", "reader": "careful AI", "text": {"4": "dc9db0254a"}, "marks": {
+   "squid": ["yes", "put it on the desk to look at the map, forgot it when Ross came home early, and bluffs that it is his (93%)"],
+   "order": ["yes", "it gives her away: he knows that someone moved his things (90%)"],
+   "landlady": ["yes", "Ms Sano already knows about the plan. Mrs Mori says only a squid and keeps the map back (92%)"],
+   "same-squid": ["yes", "supper for both men, and only Mrs Mori knows (90%). Who the man upstairs is stays a suspicion (50%)"]}},
+  {"date": "2027-01-01", "reader": "smaller AI", "text": {"4": "dc9db0254a"}, "marks": {
+   "squid": ["partly", "she put it there herself and calls it his (85%). Missed that she forgot it"],
+   "order": ["yes", "Ross notices that the arrangement was changed, which unsettles her (50%)"],
+   "landlady": ["yes", "Ms Sano. Mrs Mori says that she went in and there was a squid, and keeps the map to herself (60%)"],
+   "same-squid": ["yes", "both Ross and the man upstairs ate it without knowing (80%)"]}}
  ]
 }

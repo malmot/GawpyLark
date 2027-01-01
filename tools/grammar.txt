@@ -76,13 +76,13 @@ Two も in a row take in both: $1 and $2. With a “not” at the end it means �
 …と 同じ : the same as
 と means “with”. In Japanese a thing is the same “with” another: “the same as $1”.
 
-(W)«\+と»
+(W(?:\+さん)?)«\+と»
 …と : with
 と after a person is “with”: with $1. It is not the と that closes a quotation.
 
 (W)«\+で(?:\{\w+\})?»
 …で : by means of
-で marks what you use to do it: a tool, a language, a voice. Here it is $1.
+で marks what you use to do it: a tool, a language, a voice, or what something is made from. Here it is $1.
 
 (N)«\+は»？
 …は？ : what about …?
@@ -96,6 +96,46 @@ The rest of the question is left out, because both people know it. “And $1?”
 …が…… : a sentence left hanging
 が brings in something new, $1. The verb that should follow is left unsaid, and the listener can guess it.
 
+«まだ» «(Wていない)»
+まだ …ていない : hasn’t … yet
+まだ is “so far”, and $1 comes from @1. The て form plus いない says that the thing done is not there. Together: it hasn’t happened yet, but it still may.
+
+音«\+が した»
+音が した : there was a sound
+In Japanese a sound “does”. した is the plain past of する, “do”. Here nobody says who or what made it.
+
+«帰って(?:\{\w+\})?» 来
+帰って 来る : come home
+帰る is “go home”. With 来る, “come”, after its て form, the person comes home to where the speaker is, or belongs.
+
+«同じ» (W)
+同じ … : the same …
+同じ goes straight in front of a noun, $1, with no の and no な. At the end of a sentence it takes だ.
+
+«(開いている|知っている|座っている|帰っている|来ている|持っている)»
+…ている : how things stand now
+$1 comes from @1. That verb is the moment of change: opening, finding out, sitting down. With ている it is what comes after: still open, knowing, seated.
+
+«(Wている)»
+…ている : is doing, right now
+$1 comes from @1. The て form plus いる says here that the action is going on at this moment.
+
+«知らない»
+知らない : don’t know
+The “not” of 知っている. You might expect しっていない, but for “I don’t know” Japanese uses the plain 知らない.
+
+«(Wていた)»
+…ていた : used to, was doing
+$1 comes from @1. It is ている in the past. With 前は, “before”, it means that somebody used to do it.
+
+«(Wていない)»
+…ていない : is not in that state
+Here, the “not” of ている. $1 comes from @1. いる turns into いない, and the rest stays the same.
+
+«(W)くない»
+…くない : is not (quality words)
+Quality words ending in い make their own “not”: い becomes くない. No だ or じゃない is needed. Only いい is odd: its “not” is よくない.
+
 «もう» (?=いない|ない|いませんでした)
 もう …ない : not any more
 もう says that something has changed. With a “not” after it: no longer, already gone.
@@ -103,6 +143,14 @@ The rest of the question is left out, because both people know it. “And $1?”
 «後で»
 後で : later
 This is one word to learn whole: “later”, “afterwards”. It opens the sentence and moves the story forward. The で in it is not the “by means of” one.
+
+どうして [^。？]*«\+の(?:\{[^}]*\})?»？
+…の？ : asking for a reason
+の at the end of a question says that you want it explained. Without it, a why-question can sound like an interrogation. It is not the の that joins two nouns.
+
+«どうして»
+どうして : why
+It usually comes near the front of the question. Between people who know each other, the question often ends in の.
 
 «もう_一度»
 もう 一度 : once more
@@ -144,9 +192,9 @@ Japanese uses a noun where English has “on” or “under”: 上 is the top, 
 …に : on (a day)
 に pins an action to a point in time: on Sunday.
 
-(N)«\+に(?:\{\w+\})?»(?=[^。、]* (?:行|来))
+(N)«\+に(?:\{\w+\})?»(?=[^。、]* (?:行|来|入|帰)| (?:行|来|入|帰))
 …に : to
-With go and come, に marks where somebody is heading: to $1.
+With go, come and go in, に marks where somebody is heading: to $1.
 
 (N)«\+に(?:\{\w+\})?»(?= 書)
 …に 書く : write in
@@ -156,7 +204,7 @@ With go and come, に marks where somebody is heading: to $1.
 …に : in, at
 に marks the place where somebody or something is: $1. The verb that goes with it is ある or いる.
 
-«なに»(?=？)
+«なに»(?=？|\+)
 なに : what
 The word for “what” is なに on its own, and なん before です, でした and の.
 
@@ -176,7 +224,7 @@ The word for “what” is なに on its own, and なん before です, でし�
 私の : my, mine
 Japanese has no separate word for “my”. It is 私, “I”, plus の, the ’s.
 
-(W)«\+の(?:\{\w+\})?» (W)
+(W(?:\+さん)?)«\+の(?:\{\w+\})?» (W)
 …の … : ’s, of
 の hooks one noun to the next. The owner, or the word that narrows it down, comes first and the main noun last: “$1’s $2”, or “$2 of $1”.
 
@@ -252,12 +300,12 @@ Things usually take ある. But people who live by the sea often say いる for 
 ある : is there (something)
 ある is for things. People and animals take いる.
 
-(N)«\+が»(?=[^。]*?(?:ある|いる|ない|あった|いた|いました|なかった))
+(N)«\+が»(?=[^。]*?(?<!\w)(?:ある|いる|ない|いない|あった|いた|いたら|いました|なかった|いなかった)(?!\w))
 …が + ある, いる : there is …
 が marks what is there, or what isn’t: $1. It brings something into the picture for the first time. Once it is there, は takes over.
 
-(私|ロス\+さん|ユイ\+さん)«\+が»
-…が : this person, and nobody else
+(私|ロス\+さん|ユイ\+さん)«\+が»(?! 帰)
+…が : this one, not another
 が picks out who does it: $1 is the one. は would only say what $1 does.
 
 (N)«\+が»
@@ -324,7 +372,7 @@ Two nouns pushed together make a new one. The last part says what it is.
 …い + noun : a quality word
 $1 sits straight in front of $2, with nothing in between.
 
-(?<![^ 「『])«(新しい|古い|小さい|白い|いい|熱い|寒い|おいしい)»(?=。|、|\+(?:がb|けど|ね|よ)|？)
+(?<![^ 「『])«(新しい|古い|小さい|白い|いい|熱い|寒い|おいしい|早い|冷たい)»(?=。|、|\+(?:がb|けど|ね|よ|から)|？|！)
 …い at the end : is …
 Quality words in い are complete by themselves. In plain speech they need no だ.
 

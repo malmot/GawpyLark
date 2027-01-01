@@ -81,9 +81,9 @@
 「そう。 ここ。」 = Mori: That's right. Here.
 「ここ+は 海+です。」+とb ロス+さん+は 言った。 = “That is the sea,” said Mr Ross.
 それ+も 間違い+じゃない。 = That is not wrong either.
-前+は ここ+の{of} 海+も 見た+けど、 今+は 見ない。 = I used to look at this part of the sea too, but now I don't.
+前+は ここ+の{of} 海+も 見ていた+けど、 今+は 見ない。 = I used to look at this part of the sea too, but now I don't.
 --
-私+は 時計+を 見た。 古い 時計+だ。 = I looked at the watch. It is an old one.
+ロス+さん+の 手首+に{on} 古い 時計+が ある。 = On Mr Ross's wrist there is an old watch.
 「それ+は ロス+さん+の 時計？」+とb 私+は 聞いた。 = “Is that your watch?” I asked.
 「いいえ。」+とb ロス+さん+は 言った。 = “No,” said Mr Ross.
 「誰+の 時計？」 = Mori: Whose watch is it?
@@ -99,3 +99,123 @@
 鍵+は ある+けど、 部屋+は ない。 = I have a key, but no room.
 学生+だ+けど、 54歳+だ。 = He is a student, but he is 54.
 ! けど does the same job as が, “but”. After a plain sentence, が is a little stiffer and suits writing. けど is what people say across a kitchen table. Put either one straight after a plain sentence, and after a noun keep the だ: 学生だけど. The half after けど is usually the half that matters. Mrs Mori says that the man upstairs has a name, and then what she does about it.
+
+# 開いている 窓 | The Open Window
+朝、 ロス+さん+が 外+に いた。 = In the morning Mr Ross was outside.
+「寒い+ね。」+とb 私+は 言った。 = “Cold, isn't it,” I said.
+「はい。 寒い+です+ね。」+とb ロス+さん+は 言った。 = “Yes. It is cold,” said Mr Ross.
+ロス+さん+は 学校+に{to} 行った。 = Mr Ross went to school.
+私+は 坂+を 見た。 後で、 もう_一度 見た。 誰+も{(not)_anyone} いない。 = I looked at the hill. Later I looked once more. There is nobody there.
+今日+は 部屋+を 見る。 明日+は 見ない。 = Today I look at the room. Tomorrow I don't.
+--
+鍵+を 持って、 部屋+の{of} 前{front}+に{to} 行った。 = I took the key and went to the front of his room.
+「ロス+さん？」+とb 私+は 言った。 = “Mr Ross?” I said.
+誰+も{(not)_anyone} いない。 それ+は 知っている。 = There is nobody there. I know that.
+部屋+に{into} 入った。 = I went in.
+--
+寒い。 = It is cold.
+窓+が 開いている。 = The window is open.
+窓+の{of} 外+を 見た。 下{below}+に+は 誰+も{(not)_anyone} いない。 = I looked out of the window. There is nobody below.
+私+の{my} 鍵+は ここ+に ある。 ロス+さん+の 鍵+は 学校+に ある。 = My key is here. Mr Ross's key is at school.
+風+は 机+の{of} 上+の{of} 本+を 見ている+けど、 私+は 見ない。 = The wind is looking at the book on the desk, but I don't.
+窓+を 閉めた。 部屋+の{of} 鍵+も 閉めた{locked}。 = I shut the window. I locked the room, too.
+--
+夜、 ロス+さん+は 部屋+に いた。 = In the evening Mr Ross was in his room.
+「部屋+は 寒い？」+とb 私+は 聞いた。 = “Is the room cold?” I asked.
+「いいえ。 朝、 窓+を 閉めました。」+とb ロス+さん+は 言った。 = “No. I shut the window this morning,” said Mr Ross.
+「朝？」 = Mori: This morning?
+「はい。 朝+です。」 = Ross: Yes. This morning.
+「……そう。」+とb 私+は 言った。 = “…I see,” I said.
+@ [THING] が [DO]ている | is open, knows: how things stand now
+窓+が 開いている。 = The window is open.
+学校+は 開いている。 = The school is open.
+私+は 知っている。 = I know.
+! 開く is the moment when something opens. 開いている is what you find afterwards: it opened, and it is still open. 知る works the same way. It is the moment when you find out, so “I know” is 知っている. “I don't know” is 知らない. Use は in place of が once the thing is already what you are talking about. Mrs Mori finds a window that is open. The sentence doesn't say who opened it, and neither does she.
+
+# 印 | The Mark
+今日+も イカ+だ。 私+の{my} 手+に イカ+が ある。 鍵+も ある。 = Today, too, it's squid. There is a squid in my hand. There is a key, too.
+前+は 机+の{of} 上+を 見なかった+けど、 今日+は 見る。 = Before, I didn't look at the desk, but today I look.
+ロス+さん+の 部屋+に{into} 入った。 窓+は 開いていない。 = I went into Mr Ross's room. The window is not open.
+机+の{of} 上+に 地図+が ある。 地図+の{of} 上+に 本+が ある。 = On the desk there is a map. On the map there is a book.
+イカ+を 机+の{of} 上+に{on} 置いた。 本+は 机+の{of} 下+に 置いた。 = I put the squid on the desk. The book I put under the desk.
+--
+私+は 地図+を 見ている。 = I am looking at the map.
+海+に 小さい 印+が ある。 ×+の{of} 印+だ。 = In the sea there is a small mark. It is an X.
+私+は ここ+を 知っている。 = I know this place.
+もう_一度 見る。 印+は ここ+だ。 = I look once more. The mark is here.
+音+が した。 = There was a sound.
+下{downstairs}+だ。 ロス+さん+が 帰って{home} 来た。 早い！ = It is downstairs. Mr Ross has come home. He's early!
+地図+を 本+の{of} 上+に{on} 置いた。 部屋+の{of} 鍵+を 閉めた{locked}。 = I put the map on top of the book. I locked the room.
+手+に 鍵+が ある。 イカ+は ない。 = There is a key in my hand. There is no squid.
+--
+「森+さん、 机+の{of} 上+に イカ+が……。」+とb ロス+さん+が 言った。 = “Mrs Mori, on the desk, there's a squid…” said Mr Ross.
+「そう。 ロス+さん+の イカ。」+とb 私+は 言った。 = “That's right. Your squid,” I said.
+「私+の{my} イカ+です+か。」 = Ross: My squid?
+「そう。 ここ+は 函館+だ+よ。」 = Mori: That's right. This is Hakodate, you know.
+ロス+さん+は イカ+を 見ている。 = Mr Ross is looking at the squid.
+「森+さん、 私+の{my} 本+は どこ+です+か。」+とb ロス+さん+は 聞いた。 = “Mrs Mori, where is my book?” asked Mr Ross.
+「机+の{of} 上。」+とb 私+は 言った。 間違い+だ。 = “On the desk,” I said. That is wrong.
+「いいえ。 机+の{of} 上+は イカ+です。」 = Ross: No. What's on the desk is a squid.
+「イカ+の{of} 下？」 = Mori: Under the squid?
+「イカ+の{of} 下+は 机+です。」 = Ross: What's under the squid is the desk.
+「机+の{of} 下+は？」+とb 私+は 聞いた。 = “And under the desk?” I asked.
+「……はい。 机+の{of} 下+です。」 = Ross: …Yes. It's under the desk.
+「地図+も ある？」 = Mori: Is the map there too?
+「はい。 地図+は 本+の{of} 上+です。」+とb ロス+さん+は 言った。 = “Yes. The map is on top of the book,” said Mr Ross.
+前+は、 地図+の{of} 上+に 本+が あった。 = Before, the book was on top of the map.
+ロス+さん+も 知っている。 = Mr Ross knows that, too.
+--
+夜、 お盆+を 持って、 坂+の{of} 上+の{of} 家+に{to} 行った。 = In the evening I took the tray and went to the house at the top of the hill.
+「森+さん。 早い+ね。」+とb 大家+さん+が 言った。 = “Mrs Mori. You're early,” said the landlady.
+この 家+の{of} 大家+さん+は 佐野+さん+だ。 ロス+さん+の 先生+だ。 = The landlady of this house is Ms Sano. She is Mr Ross's teacher.
+「部屋+に{into} 入った？」+とb 佐野+さん+は 聞いた。 = “Did you go into the room?” asked Ms Sano.
+「入った。」 = Mori: I did.
+「なに+が あった？」 = Sano: What was there?
+「イカ+が あった。」+とb 私+は 言った。 = “There was a squid,” I said.
+佐野+さん+は 私+を 見ている。 = Ms Sano is looking at me.
+「イカ+を 食べる？」+とb 私+は 聞いた。 = “Will you have some squid?” I asked.
+「……食べる。」+とb 佐野+さん+は 言った。 = “…I will,” said Ms Sano.
+地図+も あった+けど、 それ+は 言わなかった。 = There was a map, too, but I didn't say that.
+--
+夜ご飯+は 机+の{of} 上+の{of} イカ+で{from} 作った。 = I had made the supper from the squid on the desk.
+ロス+さん+は 全部 食べた。 二階+の{of} 人+も 全部 食べた。 = Mr Ross ate it all. The man upstairs ate it all, too.
+同じ イカ+だ+けど、 ロス+さん+も 二階+の{of} 人+も 知らない。 = It is the same squid, but neither Mr Ross nor the man upstairs knows.
+@ [DO]ている | is doing, right now
+ロス+さん+は イカ+を 見ている。 = Mr Ross is looking at the squid.
+二階+の{of} 人+は ご飯+を 食べている。 = The man upstairs is eating his supper.
+! You met ている on a window that had opened and stayed open. With something that takes time, such as looking or eating, the same ending says that it is going on at this moment. Mrs Mori tells her story mostly in the past. When she stands over the map she says 見ている, and for a few lines we are in the room with her, until 音が した brings the past back.
+
+# 冷たい 味噌汁 | Cold Soup
+夜、 ご飯+を 作った。 味噌汁+も 作った。 = In the evening I made supper. I made miso soup, too.
+坂+は 寒い+けど、 味噌汁+は 熱い。 = The hill is cold, but the soup is hot.
+「ご飯+だ+よ。」+とb 私+は 言った。 = “Supper,” I said.
+二階+の{of} 人+は 窓+の{of} 外+を 見ている。 = The man upstairs is looking out of the window.
+「船+は いた？」+とb 私+は 聞いた。 = “Were there any ships?” I asked.
+話さない。 毎日 同じ+だ。 = He doesn't speak. It is the same every day.
+私+は 座った。 = I sat down.
+--
+「ロンドン+の{of} 人+は、 イカ+を 全部 食べた+よ。」+とb 私+は 言った。 = “The man from London ate all his squid,” I said.
+二階+の{of} 人+は 私+の{my} 顔+を 見た。 = The man upstairs looked at my face.
+イカ+は まだ ある。 味噌汁+も まだ ある。 = The squid is still there. The soup is still there, too.
+「まだ 食べていない+ね。」 = Mori: You haven't eaten yet, have you?
+二階+の{of} 人+は 手首+を 見た。 手首+に+は なに+も{(not)_anything} ない。 = The man upstairs looked at his wrist. There is nothing on his wrist.
+「どうして 食べない+の{(asking)}？」+とb 私+は 聞いた。 = “Why don't you eat?” I asked.
+--
+味噌汁+は 冷たい。 = The soup is cold.
+下{downstairs}+に{to} 行って、 もう_一度 味噌汁+を 作った。 = I went downstairs and made the soup once more.
+「食べた？」+とb 佐野+さん+が 聞いた。 = “Has he eaten?” asked Ms Sano.
+「まだ。」+とb 私+は 言った。 = “Not yet,” I said.
+佐野+さん+は 上+を 見た。 なに+も{(not)_anything} 言わなかった。 = Ms Sano looked up. She said nothing.
+--
+「熱い+よ。」+とb 私+は 言った。 = “It's hot,” I said.
+二階+の{of} 人+は もう_一度 窓+の{of} 外+を 見た。 = The man upstairs looked out of the window once more.
+私+は 座っている。 二階+の{of} 人+も 座っている。 = I am sitting. The man upstairs is sitting, too.
+味噌汁+は 冷たい。 = The soup is cold.
+--
+お盆+を 持って、 家+に{to} 帰った。 = I took the tray and went home.
+二階+の{of} 人+は 毎日 全部 食べる。 = The man upstairs eats it all every day.
+今日+は、 お盆+の{of} 上+に{on} 全部 ある。 = Today it is all there on the tray.
+@ まだ [DO]ていない | hasn't done it yet
+まだ 食べていない。 = He hasn't eaten yet.
+ロス+さん+は まだ 帰っていない。 = Mr Ross hasn't come home yet.
+! まだ says that nothing has changed so far. ていない is ている with its いる turned to いない: the eating is not there. Together they leave the door open. 食べなかった shuts it: he didn't eat, and supper is over. Mrs Mori says まだ to Ms Sano downstairs, because she still hopes.
