@@ -93,6 +93,14 @@
   {"date": "2027-01-01", "reader": "smaller AI", "text": {"8": "f03bba40c9"}, "marks": {
    "paper": ["partly", "she says it isn't rubbish and hands it back, and he takes it to school (80%). Did not say that she is curious"],
    "whose-book": ["yes", "the text gives two answers. Reads it as his own book that he is disowning (45%)"],
-   "rubbish-then-school": ["yes", "outside first, then later that day at school with Ben. The order is clear (85%)"]}}
+   "rubbish-then-school": ["yes", "outside first, then later that day at school with Ben. The order is clear (85%)"]}},
+  {"date": "2027-01-02", "reader": "careful AI", "text": {"10": "3da6d6a396"}, "marks": {
+   "vanished": ["yes", "real and just there, and the owner is covering for him (75%)"],
+   "sano-there": ["partly", "in the café that day, out of his sight, perhaps in a back room (80%, same moment 35%)"],
+   "who-is-ross": ["yes", "a retired map-company man with a hidden reason (60%), perhaps the friend"]}},
+  {"date": "2027-01-02", "reader": "smaller AI", "text": {"10": "3da6d6a396"}, "marks": {
+   "vanished": ["partly", "only that he is not there and the coffee is (30%)"],
+   "sano-there": ["partly", "in the café, by her note. Cannot place her (55%)"],
+   "who-is-ross": ["partly", "a student from a London company. Suspects a hint, cannot say what (25%)"]}}
  ]
 }

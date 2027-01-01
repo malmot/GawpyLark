@@ -18,7 +18,7 @@ Two sentences joined into one: “$1” + のに + “$2”. のに is a “but�
 
 (N)\+«な»\+のに
 …なのに : な after a noun
-Before のに, a noun such as $1, or a word like 心配, takes な where a sentence end would have だ.
+Before のに, a noun such as $1, or a word like “quiet”, takes な where a sentence end would have だ.
 
 (N)«\+に» «なる»\+«とc»
 …に なると : when it gets to be …
@@ -76,7 +76,7 @@ $1 comes from @1. Ending on this hanging form is a request between people who ar
 持って 行く : take
 持って is “carrying”, from 持つ, and 行く is “go”. Carry and go: “take”. The て form leaves the sentence open for the next action.
 
-«((?!後で)W[てで])»、
+«((?!後で)W[てで])»(?:\{\w+\})?、
 …て、 : and then
 $1 comes from @1. This ending leaves the sentence hanging so that another action can follow. Only the last verb shows whether it is past or present.
 
@@ -191,6 +191,10 @@ Quality words ending in い make their own “not”: い becomes くない. No 
 «もう» (?=いない|ない|いませんでした)
 もう …ない : not any more
 もう says that something has changed. With a “not” after it: no longer, already gone.
+
+(N)«\+の(?:\{\w+\})? 後で(?:\{\w+\})?»
+…の 後で : after …
+の hooks the noun, $1, to 後で: “after” it. On its own 後で is just “later”.
 
 «後で»
 後で : later

@@ -72,7 +72,7 @@ Even for one line: edit `book.txt`, then
 Say what changed, what is still weak and what nobody has checked. End with one question that only they can answer. Commit and push when they ask, and leave out `.DS_Store` files.
 
 ## Where the work stands
-- Book 1, *The Notebook*, is written. Book 2, *The Second Key*, has all 10 chapters drafted and tested on AI readers, and is waiting for Arndt's view. Next for it: `/check-book only-the-words book 2`. Books 3 to 20 have a line or two each in `series/only-the-words/plan.md`.
+- Book 1, *The Notebook*, is written. Book 2, *The Second Key*, has all 10 chapters drafted, tested on AI readers and checked as a whole (`/check-book`). Next for it: Arndt reads it, and decides whether it is finished. Books 3 to 20 have a line or two each in `series/only-the-words/plan.md`.
 - *Small Tables* (`series/small-tables/`) is a side series of standalone short stories that Ross happens to see. The first, *The Ghost's Soup*, is drafted and waiting for Arndt's view.
 - Next, in order: the master timeline, then a second series linked to the first, to prove the idea before planning dozens. Arndt may prefer to write Book 2 first. Ask.
 - Payoffs marked in `world/threads.json` and `reader_learns` in `world/facts.json` were read off the plan. Treat them as proposals until their book is planned.
