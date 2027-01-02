@@ -94,6 +94,14 @@ Pages total about 2,500. Page and word counts are estimates. The exam publishes 
 - The reader learns in Book 2, chapter 4, that the old man lives at Ms Sano's.
 - Ross was awake when Mrs Mori took the watch, and let her. It came back five minutes on, so from 12 April he knows Yuri is alive and near. That is why he will not tell Tom which café. Book 2 only hints at it. Book 5 tells it.
 
+**Decided while planning Book 3** (2 January 2027):
+- The title is meant sadly: the squid hardly come. That is how the real season of 2026 began.
+- The skipper, Kudō, pulled Yuri from the sea in 1997. The reader learns that in Book 5.
+- The reader learns in Book 3, chapter 7, that the drowned boatman was called 佐野, and works out the rest.
+- Ross signals eight from the boat and Yuri answers four. Book 5 explains it. By the end Yuri's window is boarded up, so Books 4 and 5 have a locked door and a dark window.
+- Tom knows about the boat before Ross tells him. Ben told him. Book 4 shows it from Ben's side.
+- Small patterns added to the order for Books 2 to 3: なる, てみる, だけ, てから, ても, ながら, ないで, なくてもいい.
+
 ## The order of the grammar
 
 Plain form comes first and carries all narration. Polite forms appear only in dialogue, with their meaning underneath, and are not taught until Book 8.

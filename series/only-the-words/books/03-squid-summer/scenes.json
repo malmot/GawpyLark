@@ -1,0 +1,845 @@
+{
+ "premise": "It is June and the squid don't come. Ross takes night work on a squid boat and hears, in pieces, how a boatman drowned one October. He puts the skipper right about the date, and the whole town laughs except one person.",
+ "turn": "Washing an old lamp, he uncovers the boatman's name: 佐野. The reader has read it since the first chapter of the first book. Then, on his last night, a window on the hill answers the boat's lamps.",
+ "turning_points": {
+  "opportunity": "Scene 2: Mrs Mori finds him night work at sea",
+  "change_of_plans": "Scene 8: he corrects the date",
+  "point_of_no_return": "Scene 13: the name on the lamp",
+  "major_setback": "Scene 15: one night left",
+  "climax": "Scene 16: eight times, and four back"
+ },
+ "dates": "New moon on 15 June 2026, so the night of the 14th is dark. The real season opened on 1 June 2026 and the first catch was landed in Hakodate on 11 June, about 100 kg from seven boats. Boats fish through the night and land at about 4 in the morning.",
+ "scenes": [
+  {
+   "chapter": 1,
+   "date": "2026-05-31",
+   "pace": "scene",
+   "part": "ki",
+   "job": "a small, regular loneliness: he still looks at an empty table",
+   "sees_it": "hale",
+   "cast": [
+    "hale",
+    "cafe-owner"
+   ],
+   "things": [
+    "cafe",
+    "yuris-watch"
+   ],
+   "wants": {
+    "hale": "the old man to be at the window table",
+    "cafe-owner": "Ross to stop looking"
+   },
+   "tries": "He sits where he can see the window table. The owner serves him and talks about the weather. Nobody has sat there since April",
+   "change": "He asks for the window table. The owner says it is taken, and nobody is there",
+   "facts": [
+    "old-man-is-yuri"
+   ],
+   "plants": [],
+   "payoffs": [],
+   "never_say": "Why he looks for the old man",
+   "target": [
+    -1,
+    1,
+    4
+   ],
+   "target_because": "The table is empty for the seventh week; “taken” is a strange word for it",
+   "teaches": {
+    "words": [
+     "夏",
+     "六月",
+     "ひま",
+     "仕事",
+     "夜中",
+     "船長",
+     "港",
+     "二つ"
+    ],
+    "patterns": [
+     "[TIME/THING] に なる: 六月に なった"
+    ]
+   }
+  },
+  {
+   "chapter": 1,
+   "date": "2026-06-01",
+   "pace": "scene",
+   "part": "ki",
+   "job": "a kindness with something behind it",
+   "sees_it": "hale",
+   "cast": [
+    "hale",
+    "mrs-mori"
+   ],
+   "things": [],
+   "wants": {
+    "mrs-mori": "Ross out of the town at night",
+    "hale": "to be near the sea at night"
+   },
+   "tries": "She asks what he does in the evenings. She knows a skipper who needs a pair of hands, now that the squid season has begun",
+   "change": "He says yes before she has finished. He will be at sea every night, and she is pleased too quickly",
+   "facts": [],
+   "plants": [
+    "a-kind-landlady"
+   ],
+   "payoffs": [],
+   "never_say": "That she wants him away from the hill at night",
+   "target": [
+    1,
+    2,
+    4
+   ],
+   "target_because": "He has somewhere to go; she has already told the skipper"
+  },
+  {
+   "chapter": 2,
+   "date": "2026-06-01",
+   "pace": "scene",
+   "part": "ki",
+   "job": "comedy of a useless man on a boat",
+   "sees_it": "hale",
+   "cast": [
+    "hale",
+    "skipper"
+   ],
+   "things": [
+    "kudo-boat"
+   ],
+   "wants": {
+    "skipper": "squid, and hands that work",
+    "hale": "not to be sent home"
+   },
+   "tries": "The skipper shows him once. He stands on the line, drops the bucket and is sick over the side",
+   "change": "The harbour goes out of sight. There is no way home before morning",
+   "facts": [],
+   "plants": [],
+   "payoffs": [],
+   "never_say": "That he has been on these waters before",
+   "target": [
+    -2,
+    4,
+    4
+   ],
+   "target_because": "He is sick; the town has gone dark behind them",
+   "teaches": {
+    "words": [
+     "乗る",
+     "明かり",
+     "つける",
+     "消す",
+     "波",
+     "出る",
+     "気分",
+     "わるい",
+     "バケツ",
+     "イカ釣り"
+    ],
+    "patterns": [
+     "[DO]て みる: 持って みる"
+    ]
+   }
+  },
+  {
+   "chapter": 2,
+   "date": "2026-06-02",
+   "pace": "scene",
+   "part": "ki",
+   "job": "the first laugh between two tired men",
+   "sees_it": "hale",
+   "cast": [
+    "hale",
+    "skipper"
+   ],
+   "things": [
+    "kudo-boat"
+   ],
+   "wants": {
+    "skipper": "to go home with something",
+    "hale": "to be asked back"
+   },
+   "tries": "They wait until it gets light. The bucket is empty",
+   "change": "The skipper asks if he is coming tomorrow, and he says yes. He belongs to the boat now",
+   "facts": [],
+   "plants": [],
+   "payoffs": [],
+   "never_say": "Anything about why he wants to",
+   "target": [
+    1,
+    2,
+    3
+   ],
+   "target_because": "No squid, but he is asked back"
+  },
+  {
+   "chapter": 3,
+   "date": "2026-06-04",
+   "pace": "scene",
+   "part": "ki",
+   "job": "a squid town with no squid",
+   "sees_it": "hale",
+   "cast": [
+    "hale",
+    "lin",
+    "ana",
+    "ben",
+    "ms-sano"
+   ],
+   "things": [
+    "school"
+   ],
+   "wants": {
+    "lin": "the sum to be right",
+    "hale": "to stay awake",
+    "ben": "to hear about the boat"
+   },
+   "tries": "He falls asleep in class. Lin works out his pay: a share of the squid, three nights, and no squid. Lin checks it twice, and it is still nothing",
+   "change": "The whole class knows that he goes to sea at night. Ms Sano does too",
+   "facts": [
+    "ben-watches-ross"
+   ],
+   "plants": [],
+   "payoffs": [],
+   "never_say": "That Ben has a reason to ask",
+   "target": [
+    1,
+    2,
+    4
+   ],
+   "target_because": "Everybody laughs; Ms Sano stops writing when she hears the boat’s name",
+   "teaches": {
+    "words": [
+     "魚屋",
+     "卵",
+     "お金",
+     "円",
+     "数える",
+     "三つ",
+     "だけ",
+     "眠い",
+     "店",
+     "今夜"
+    ],
+    "patterns": [
+     "[THING] だけ: 卵だけ"
+    ]
+   }
+  },
+  {
+   "chapter": 3,
+   "date": "2026-06-04",
+   "pace": "scene",
+   "part": "ki",
+   "job": "two people caught on the same hill",
+   "sees_it": "hale",
+   "cast": [
+    "hale",
+    "mrs-mori"
+   ],
+   "things": [
+    "supper-tray",
+    "upstairs-key"
+   ],
+   "wants": {
+    "mrs-mori": "not to be asked",
+    "hale": "to see which way she goes"
+   },
+   "tries": "He leaves for the harbour as she comes out with a tray. For the first time there is egg on it and no squid. There is a key beside the bowl. Each asks where the other is going",
+   "change": "She says “up the hill”, which is true. He has seen the tray, the key and the direction",
+   "facts": [
+    "old-man-is-locked-in"
+   ],
+   "plants": [
+    "egg-on-the-tray"
+   ],
+   "payoffs": [],
+   "never_say": "That he understands what the tray is for",
+   "target": [
+    0,
+    5,
+    7
+   ],
+   "target_because": "She covers the key with her hand"
+  },
+  {
+   "chapter": 4,
+   "date": "2026-06-05",
+   "pace": "scene",
+   "part": "shō",
+   "job": "a story told to fill an empty night",
+   "sees_it": "hale",
+   "cast": [
+    "hale",
+    "skipper"
+   ],
+   "things": [
+    "kudo-boat",
+    "october-calendar"
+   ],
+   "wants": {
+    "skipper": "to keep awake, and to say it to a stranger",
+    "hale": "to hear all of it without asking too much"
+   },
+   "tries": "No squid, so the skipper talks. One October a boat went out into a storm. He tells it in pieces, and looks at the hill when he stops",
+   "change": "Ross now knows, and we know, what the calendar in the café is for: a boatman drowned",
+   "facts": [
+    "skipper-pulled-a-man-out"
+   ],
+   "plants": [
+    "one-man-did-not-come-home"
+   ],
+   "payoffs": [],
+   "never_say": "The boatman’s name, which the skipper leaves out. How many men were in the sea",
+   "target": [
+    -2,
+    6,
+    8
+   ],
+   "target_because": "“One man didn’t come home”, said too quickly; he looks at the hill",
+   "teaches": {
+    "words": [
+     "昔",
+     "話",
+     "嵐",
+     "漁師",
+     "死ぬ",
+     "強い",
+     "雨",
+     "思い出す",
+     "探す",
+     "見つける"
+    ],
+    "patterns": [
+     "[DO]て から、 [DO]: 魚を 売って から、 帰る"
+    ]
+   }
+  },
+  {
+   "chapter": 5,
+   "date": "2026-06-06",
+   "pace": "scene",
+   "part": "shō",
+   "job": "one wrong word, or one right one",
+   "sees_it": "hale",
+   "cast": [
+    "hale",
+    "skipper"
+   ],
+   "things": [
+    "kudo-boat"
+   ],
+   "wants": {
+    "skipper": "to finish his story",
+    "hale": "the one fact in it that matters to him"
+   },
+   "tries": "Morning, on the quay, over hot miso soup, with people about and the boat tied up. The skipper is in a good mood and finishes his story: it was the 4th. Ross says no, the 8th. The skipper was there, and says it again. Ross says it again",
+   "change": "He has corrected a man who was there. It can’t be taken back",
+   "facts": [
+    "ross-said-the-eighth"
+   ],
+   "plants": [
+    "no-the-eighth"
+   ],
+   "payoffs": [],
+   "never_say": "That for Ross the 8th was the right day. He only says it, and does not explain it to us",
+   "target": [
+    -3,
+    7,
+    8
+   ],
+   "target_because": "He hears himself say it twice",
+   "teaches": {
+    "words": [
+     "違う",
+     "六日",
+     "もし",
+     "覚える",
+     "忘れる",
+     "教える",
+     "耳",
+     "聞こえる"
+    ],
+    "patterns": [
+     "[DO]ば、 [RESULT]: 早く 行けば、 見える"
+    ]
+   }
+  },
+  {
+   "chapter": 5,
+   "date": "2026-06-07",
+   "pace": "scene",
+   "part": "shō",
+   "job": "a friend who knows slightly too much",
+   "sees_it": "hale",
+   "cast": [
+    "hale",
+    "tom"
+   ],
+   "things": [],
+   "wants": {
+    "tom": "to know where Ross goes at night",
+    "hale": "to tell him nothing and sound the same as ever"
+   },
+   "tries": "Ross says he has work at night. He does not say what. Tom asks whether the sea is cold",
+   "change": "Ross has not told him about the sea. He answers, and looks at the phone afterwards",
+   "facts": [
+    "ben-watches-ross"
+   ],
+   "plants": [
+    "is-the-sea-cold"
+   ],
+   "payoffs": [],
+   "never_say": "That Tom should not know. Ross does not point it out",
+   "target": [
+    -2,
+    5,
+    7
+   ],
+   "target_because": "“Is the sea cold?”"
+  },
+  {
+   "chapter": 6,
+   "date": "2026-06-08",
+   "pace": "scene",
+   "part": "shō",
+   "job": "a joke that everybody enjoys",
+   "sees_it": "hale",
+   "cast": [
+    "hale",
+    "skipper",
+    "cafe-owner",
+    "ben",
+    "lin"
+   ],
+   "things": [
+    "cafe"
+   ],
+   "wants": {
+    "skipper": "to make the café laugh",
+    "hale": "to laugh with them"
+   },
+   "tries": "The skipper tells how the student told him what day it was. Everybody laughs, and so does Ross. Ben says “Eight!” Ms Sano has come in and is standing at the door",
+   "change": "She has heard it",
+   "facts": [
+    "ross-said-the-eighth"
+   ],
+   "plants": [],
+   "payoffs": [],
+   "never_say": "Why it isn’t funny",
+   "target": [
+    -1,
+    6,
+    5
+   ],
+   "target_because": "The laughing stops one person at a time",
+   "teaches": {
+    "words": [
+     "みんな",
+     "笑い話",
+     "面白い",
+     "町",
+     "黙る",
+     "本当",
+     "怒る",
+     "出口",
+     "直す"
+    ],
+    "patterns": [
+     "[DO]ても、 […]: 聞いても、 話さない"
+    ]
+   }
+  },
+  {
+   "chapter": 6,
+   "date": "2026-06-08",
+   "pace": "scene",
+   "part": "shō",
+   "job": "a teacher corrects a mistake",
+   "sees_it": "hale",
+   "cast": [
+    "hale",
+    "ms-sano"
+   ],
+   "things": [
+    "school"
+   ],
+   "wants": {
+    "ms-sano": "to hear him say it again",
+    "hale": "to have it be a mistake"
+   },
+   "tries": "After class she asks him what day the boat went out. He may say the 4th or the 8th. He says “It was a mistake.” She says mistakes are important, and does not smile",
+   "change": "She has asked, and he has not said which day was the mistake. Both of them noticed",
+   "facts": [
+    "ross-said-the-eighth"
+   ],
+   "plants": [
+    "which-one-was-the-mistake"
+   ],
+   "payoffs": [],
+   "never_say": "That she recognises his voice, or that she took a telephone call",
+   "target": [
+    -3,
+    7,
+    8
+   ],
+   "target_because": "He chooses a sentence that is true either way"
+  },
+  {
+   "chapter": 7,
+   "date": "2026-06-11",
+   "pace": "scene",
+   "part": "ten",
+   "job": "joy, at last",
+   "sees_it": "hale",
+   "cast": [
+    "hale",
+    "skipper"
+   ],
+   "things": [
+    "kudo-boat"
+   ],
+   "wants": {
+    "skipper": "one good night",
+    "hale": "to be of use"
+   },
+   "tries": "The line jumps. Ross does everything wrong and the bucket fills all the same. They shout at each other in the dark like boys",
+   "change": "The first squid of the summer. They are friends, and Ross will have to use that",
+   "facts": [],
+   "plants": [],
+   "payoffs": [],
+   "never_say": "Anything about what he wants from the boat",
+   "target": [
+    4,
+    3,
+    2
+   ],
+   "target_because": "The bucket is full",
+   "teaches": {
+    "words": [
+     "釣る",
+     "初めて",
+     "うれしい",
+     "洗う",
+     "ランプ",
+     "箱",
+     "字",
+     "読む",
+     "書いてある",
+     "七つ"
+    ],
+    "patterns": [
+     "[DO]ながら、 [DO]: 笑いながら、 洗う"
+    ]
+   }
+  },
+  {
+   "chapter": 7,
+   "date": "2026-06-11",
+   "pace": "scene",
+   "part": "ten",
+   "job": "THE TURN. An old lamp, and a name",
+   "sees_it": "hale",
+   "cast": [
+    "hale",
+    "skipper"
+   ],
+   "things": [
+    "sanos-lamp"
+   ],
+   "wants": {
+    "skipper": "his lamp clean",
+    "hale": "to know what is written on it"
+   },
+   "tries": "At the quay they wash the boat. In a box is an old lamp, out of the sea. The skipper tells him to wash that too. Two characters come up from under the dirt: 佐野",
+   "change": "Everything Ms Sano has said and not said looks different. He reads the name aloud, and the skipper says: “You can read.”",
+   "facts": [
+    "ms-sano-is-his-daughter"
+   ],
+   "plants": [
+    "two-characters"
+   ],
+   "payoffs": [
+    "which-one-was-the-mistake"
+   ],
+   "never_say": "That Ms Sano is the boatman’s daughter. The reader has known those two characters since Book 1, and must see it alone",
+   "target": [
+    -1,
+    7,
+    10
+   ],
+   "target_because": "The name"
+  },
+  {
+   "chapter": 8,
+   "date": "2026-06-12",
+   "pace": "scene",
+   "part": "ten",
+   "job": "a question from Book 1, turned round",
+   "sees_it": "hale",
+   "cast": [
+    "hale",
+    "ms-sano"
+   ],
+   "things": [
+    "sanos-house"
+   ],
+   "wants": {
+    "hale": "to say he is sorry without saying why",
+    "ms-sano": "to find out why he asks"
+   },
+   "tries": "Evening, on the hill. He has waited for her on the road with the sea below them. In April she asked each of them “What were you before?” Now he asks what her father was. She says he was a man of the sea. She asks who told him. He says a lamp did",
+   "change": "She knows that he knows whose daughter she is. She tells him not to go out on the boat again",
+   "facts": [
+    "ms-sano-is-his-daughter"
+   ],
+   "plants": [],
+   "payoffs": [
+    "two-characters"
+   ],
+   "never_say": "That either of them blames him, or that he blames himself",
+   "target": [
+    -3,
+    8,
+    7
+   ],
+   "target_because": "“He was a man of the sea.” The past tense",
+   "teaches": {
+    "words": [
+     "お父さん",
+     "娘",
+     "父",
+     "答える",
+     "海の人",
+     "遠い",
+     "二人",
+     "終わり",
+     "頼む"
+    ],
+    "patterns": [
+     "[DO]ないで: 話さないで、 帰った"
+    ]
+   }
+  },
+  {
+   "chapter": 8,
+   "date": "2026-06-13",
+   "pace": "scene",
+   "part": "ten",
+   "job": "a conversation with no sound",
+   "sees_it": "hale",
+   "cast": [
+    "hale",
+    "ms-sano",
+    "skipper"
+   ],
+   "things": [
+    "kudo-boat"
+   ],
+   "wants": {
+    "ms-sano": "the skipper to leave Ross on land",
+    "skipper": "not to be told who goes on his boat"
+   },
+   "tries": "From the quay Ross sees them at the far end. She does not step onto the boat. He can’t hear. She goes, and the skipper washes the deck twice",
+   "change": "The skipper says tomorrow is the last night. Ross has one night left",
+   "facts": [
+    "skipper-pulled-a-man-out"
+   ],
+   "plants": [
+    "she-stays-on-the-quay"
+   ],
+   "payoffs": [],
+   "never_say": "What she said, or why she won’t step onto a boat",
+   "target": [
+    -4,
+    6,
+    6
+   ],
+   "target_because": "“Tomorrow is the last night”"
+  },
+  {
+   "chapter": 9,
+   "date": "2026-06-14",
+   "pace": "scene",
+   "part": "ten",
+   "job": "CLIMAX. Two people talk with lamps",
+   "sees_it": "hale",
+   "cast": [
+    "hale",
+    "skipper",
+    "yuri"
+   ],
+   "things": [
+    "kudo-boat",
+    "sanos-house"
+   ],
+   "wants": {
+    "hale": "an answer",
+    "skipper": "to save fuel and go home",
+    "yuri": "to be seen"
+   },
+   "tries": "No squid and no moon. The skipper puts the lamps out to save fuel, and the town is black except for one window at the top of the hill. While the skipper is in the cabin, Ross puts the lamps on and off eight times. The window goes dark. It comes on again, four times",
+   "change": "The man upstairs has answered, and has corrected him. Ross knows where he is, and he knows that Ross is there",
+   "facts": [
+    "ross-found-the-window",
+    "old-man-is-locked-in"
+   ],
+   "plants": [
+    "eight-and-four"
+   ],
+   "payoffs": [
+    "egg-on-the-tray"
+   ],
+   "never_say": "What 8 and 4 mean. Who is in the window. Ross counts, and that is all",
+   "target": [
+    3,
+    9,
+    10
+   ],
+   "target_because": "Eight out, four back",
+   "teaches": {
+    "words": [
+     "月",
+     "回",
+     "光る",
+     "数",
+     "一",
+     "二",
+     "三",
+     "見える",
+     "真っ暗",
+     "油"
+    ],
+    "patterns": [
+     "[HAPPENS] と、 [ALWAYS] again: 消すと、 見える",
+     "[NUMBER]回: 八回"
+    ]
+   }
+  },
+  {
+   "chapter": 9,
+   "date": "2026-06-15",
+   "pace": "scene",
+   "part": "ten",
+   "job": "a man decides what he has seen",
+   "sees_it": "hale",
+   "cast": [
+    "hale",
+    "skipper"
+   ],
+   "things": [
+    "kudo-boat"
+   ],
+   "wants": {
+    "skipper": "to keep faith with both of them",
+    "hale": "to know if he is in trouble"
+   },
+   "tries": "The skipper has been standing behind him. Ross waits. The skipper starts the engine and says: “I didn’t see anything. You didn’t, either”",
+   "change": "The skipper has lied for him, or to him. Ross has an ally who has not said why",
+   "facts": [
+    "skipper-pulled-a-man-out"
+   ],
+   "plants": [
+    "i-did-not-see"
+   ],
+   "payoffs": [],
+   "never_say": "That the skipper once took the man in the window out of the sea",
+   "target": [
+    1,
+    6,
+    8
+   ],
+   "target_because": "“I didn’t see anything,” from a man who was looking straight at it"
+  },
+  {
+   "chapter": 10,
+   "date": "2026-06-16",
+   "pace": "scene",
+   "part": "ketsu",
+   "job": "the price, paid by somebody else",
+   "sees_it": "hale",
+   "cast": [
+    "hale",
+    "ms-sano"
+   ],
+   "things": [
+    "school",
+    "class-notebook",
+    "sanos-house"
+   ],
+   "wants": {
+    "ms-sano": "to know what he saw",
+    "hale": "the window"
+   },
+   "tries": "She lives under that window, and she saw the light go off and on. He goes up the hill. There is a board over the window. In class his notebook comes back. Under his line, “There were no squid”, she has written in red: “What can you see from the sea at night?”",
+   "change": "The man upstairs has lost his window because Ross wanted an answer",
+   "facts": [
+    "ross-found-the-window"
+   ],
+   "plants": [
+    "the-board"
+   ],
+   "payoffs": [],
+   "never_say": "That it is Ross’s doing. He describes the board and stops",
+   "target": [
+    -5,
+    7,
+    7
+   ],
+   "target_because": "The board; the red line",
+   "teaches": {
+    "words": [
+     "板",
+     "もう",
+     "くれる",
+     "夜空",
+     "釘",
+     "静かに",
+     "魚",
+     "わかる",
+     "包む"
+    ],
+    "patterns": [
+     "[DO]なくても いい: 話さなくても いい"
+    ]
+   }
+  },
+  {
+   "chapter": 10,
+   "date": "2026-06-20",
+   "pace": "scene",
+   "part": "ketsu",
+   "job": "two squid",
+   "sees_it": "hale",
+   "cast": [
+    "hale",
+    "skipper",
+    "mrs-mori"
+   ],
+   "things": [
+    "supper-tray"
+   ],
+   "wants": {
+    "skipper": "to say something without saying it",
+    "hale": "to let Mrs Mori know, and frighten nobody",
+    "mrs-mori": "not to be asked"
+   },
+   "tries": "The skipper leaves two squid at the door: “two”. Ross gives one to Mrs Mori. “This one is yours.” He holds out the other. “And this one is…” She asks whose it is. It is her own trick, and he uses it: he doesn’t answer",
+   "change": "She takes both. They each know that the other knows, and supper goes up the hill with squid on it",
+   "facts": [
+    "old-man-is-locked-in"
+   ],
+   "plants": [
+    "two-squid"
+   ],
+   "payoffs": [
+    "a-kind-landlady",
+    "egg-on-the-tray"
+   ],
+   "never_say": "Who the second squid is for",
+   "target": [
+    1,
+    5,
+    8
+   ],
+   "target_because": "“Whose is it?” “…”"
+  }
+ ]
+}

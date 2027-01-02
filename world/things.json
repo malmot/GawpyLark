@@ -11,5 +11,7 @@
  "sanos-house": {"kind": "place", "name": "Ms Sano's house", "note": "Up the hill from Mrs Mori's. The old man lives in the upstairs room"},
  "ross-room-key": {"kind": "object", "name": "Mrs Mori's key to Ross's room", "note": "The second key of Book 1"},
  "upstairs-key": {"kind": "object", "name": "The second key to the upstairs room", "note": "Ms Sano has the first. She gives the second to Mrs Mori on 13 April 2026"},
- "ken-diner": {"kind": "place", "name": "Ken's diner", "note": "Tiny. It was his mother's. Ross eats there on 10 and 11 April 2026. On the second evening he says he has not seen a ghost yet. That night Mrs Mori borrows the watch"}
+ "ken-diner": {"kind": "place", "name": "Ken's diner", "note": "Tiny. It was his mother's. Ross eats there on 10 and 11 April 2026. On the second evening he says he has not seen a ghost yet. That night Mrs Mori borrows the watch"},
+ "kudo-boat": {"kind": "object", "name": "Kudō's squid boat", "note": "Small, two men, with a row of lamps. It fishes near the mark on Ross’s map"},
+ "sanos-lamp": {"kind": "object", "name": "Sano's lamp", "note": "From the lost boat, with 佐野 written on it. Kudō found it in the sea in 1997 and keeps it in a box", "history": [{"date": "1997-10", "holder": "skipper"}]}
 }

@@ -10,5 +10,6 @@
  "ana": {"name": "Ana", "known_as": "A classmate who was a teacher", "secret": "She failed as a teacher", "will_not": "Talk about her last school"},
  "cafe-owner": {"name": "The café owner", "known_as": "Master (マスター)", "secret": "He helps hide Yuri and denies the old man exists"},
  "ken": {"name": "Ken", "known_as": "The cook at a tiny diner in Hakodate", "want": "To make his late mother's squid soup taste the same", "secret": "He has never opened her notebook, because that would be goodbye"},
- "yui": {"name": "Yui", "known_as": "Ken's girlfriend", "secret": "She made the soup at night in his mother's apron, from the notebook. She is the ghost"}
+ "yui": {"name": "Yui", "known_as": "Ken's girlfriend", "secret": "She made the soup at night in his mother's apron, from the notebook. She is the ghost"},
+ "skipper": {"name": "Kudō", "known_as": "The skipper (船長) of a small squid boat", "born": "1954", "want": "To stop being the only one who remembers it all", "secret": "He pulled Yuri out of the sea in October 1997, and has kept Sano's lamp ever since", "will_not": "Say how many men were in the water. He only says that one did not come home"}
 }

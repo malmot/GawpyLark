@@ -1,0 +1,23 @@
+{
+ "items": [
+  {"id": "empty-table", "chapter": 1, "ask": "What is on Ross’s mind at the start, and what happens with the table?", "get": "He still looks for the old man. The window table stands empty, and the owner says it is taken", "not_yet": "Why he wants to find him"},
+  {"id": "job", "chapter": 1, "ask": "How does Ross come to work on a boat?", "get": "Mrs Mori arranges it. She seems keen for him to go", "not_yet": "That she wants him out of the town at night. A suspicion is fine"},
+  {"id": "first-night", "chapter": 2, "ask": "How does his first night go, and how does it end?", "get": "Badly: he is sick and no use, and there are no squid. But the skipper asks him back and he says yes"},
+  {"id": "pay", "chapter": 3, "ask": "What is the joke about his pay?", "get": "He is paid in squid, and there are none, so Lin’s careful sum comes to nothing"},
+  {"id": "the-tray", "chapter": 3, "ask": "What does each of them see when Ross and Mrs Mori meet in the evening?", "get": "He sees her with a tray and a key, going up the hill. She would rather he had not", "not_yet": "That Ross knows who the supper is for. A suspicion is fine"},
+  {"id": "october", "chapter": 4, "ask": "What does the skipper tell him, and what does it explain?", "get": "One October a boatman went out in a storm and drowned. That is why the café calendar stood at October", "not_yet": "Who the boatman was, or that a second man was in the sea"},
+  {"id": "the-date", "chapter": 5, "ask": "What happens over the date?", "get": "The skipper says the 4th. Ross insists on the 8th, though the skipper was there", "not_yet": "That the 8th was right for Ross because he arranged it. A suspicion is fine"},
+  {"id": "tom-sea", "chapter": 5, "ask": "What did you take from the telephone call?", "get": "Tom asks about the sea, which Ross has not mentioned. Something is off", "not_yet": "Who told him"},
+  {"id": "not-laughing", "chapter": 6, "ask": "How do people take the story about the date?", "get": "Everybody finds it funny except Ms Sano", "not_yet": "Why. A suspicion is fine"},
+  {"id": "mistake", "chapter": 6, "ask": "What does Ross tell Ms Sano, and how does she take it?", "get": "He says it was a mistake, without saying which day. She is not satisfied", "not_yet": "That she knows his voice"},
+  {"id": "first-squid", "chapter": 7, "ask": "What is different about this night?", "get": "They catch squid at last, and the two men are happy and become friends"},
+  {"id": "the-name", "chapter": 7, "ask": "What does Ross find on the lamp, and what does it mean to you?", "get": "The name 佐野: the drowned boatman had the teacher’s name, so he was very likely her father"},
+  {"id": "her-father", "chapter": 8, "ask": "What do Ross and Ms Sano learn about each other?", "get": "Her father was a man of the sea. She sees that he has found out, and does not want him on the boat", "not_yet": "Why she minds so much. A suspicion is fine"},
+  {"id": "quay", "chapter": 8, "ask": "What does Ross see at the harbour, and what follows from it?", "get": "She talks to the skipper out of hearing. Ross has one night left"},
+  {"id": "lamps", "chapter": 9, "ask": "What happens on the last night?", "get": "He flashes the lamps eight times. Somebody in a window on the hill answers four times. It is the man upstairs", "not_yet": "What the numbers mean. Linking them with the 4th and the 8th is fine"},
+  {"id": "saw-nothing", "chapter": 9, "ask": "What does the skipper do, and why?", "get": "He saw it and says that he didn’t. He is protecting Ross, or the man, or both", "not_yet": "That he pulled the man from the sea"},
+  {"id": "board", "chapter": 10, "ask": "What has happened at the house on the hill, and how did it come about?", "get": "The window is boarded up, because Ms Sano found out or guessed. Ross’s signal has cost the man his window"},
+  {"id": "two-squid", "chapter": 10, "ask": "How does the book end, and what did you take from it?", "get": "He gives Mrs Mori a second squid and won’t say whose it is. Now she knows that he knows about the man upstairs"}
+ ],
+ "runs": []
+}

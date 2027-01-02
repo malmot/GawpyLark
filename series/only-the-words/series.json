@@ -5,7 +5,7 @@
  "city": "Hakodate",
  "level": "N5 to N2",
  "assumes": [],
- "speakers": {"Owner": "マスター"},
+ "speakers": {"Owner": "マスター", "Skipper": "船長"},
  "events_uncovered": ["night-of-the-4th"],
  "planned_books": [
   {"n": 1, "title": "The Notebook", "kind": "main", "pages": 20, "words_known": 100},

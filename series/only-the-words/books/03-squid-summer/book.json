@@ -1,0 +1,78 @@
+{
+ "title": "Squid Summer",
+ "title_ja": "イカの 夏",
+ "narrator": "hale",
+ "date": "2026-06",
+ "status": "planned",
+ "help": {
+  "furigana": "all",
+  "sounds": "all",
+  "meanings": "all"
+ },
+ "polite_taught": false,
+ "uses": {
+  "people": [
+   "hale",
+   "skipper",
+   "mrs-mori",
+   "ms-sano",
+   "cafe-owner",
+   "tom",
+   "ben",
+   "lin",
+   "ana",
+   "yuri"
+  ],
+  "things": [
+   "hakodate",
+   "cafe",
+   "school",
+   "kudo-boat",
+   "sanos-lamp",
+   "sanos-house",
+   "supper-tray",
+   "upstairs-key",
+   "yuris-watch",
+   "october-calendar",
+   "class-notebook"
+  ],
+  "events": [
+   "ross-on-the-boat",
+   "ross-corrects-the-date",
+   "lamps-and-window",
+   "window-boarded",
+   "night-of-the-4th"
+  ],
+  "facts": [
+   "ben-watches-ross",
+   "ms-sano-is-his-daughter",
+   "old-man-is-locked-in",
+   "old-man-is-yuri",
+   "ross-found-the-window",
+   "ross-said-the-eighth",
+   "skipper-pulled-a-man-out",
+   "the-eighth-was-right"
+  ],
+  "threads": [
+   "a-kind-landlady",
+   "egg-on-the-tray",
+   "eight-and-four",
+   "i-did-not-see",
+   "is-the-sea-cold",
+   "no-the-eighth",
+   "one-man-did-not-come-home",
+   "she-stays-on-the-quay",
+   "the-board",
+   "two-characters",
+   "two-squid",
+   "which-one-was-the-mistake"
+  ]
+ },
+ "note_readings": {
+  "夏": "夏[なつ]"
+ },
+ "intro": [
+  "Ross has been in Hakodate for two months. It is June, and the squid season has begun.",
+  "Read The Notebook and The Second Key first. The words you met there come back here."
+ ]
+}
