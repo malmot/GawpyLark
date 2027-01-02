@@ -25,6 +25,7 @@
   {"id": "coat", "chapter": 8, "ask": "What is the man upstairs doing when she comes in, and why?", "get": "He sits at the door in coat and shoes, smiling. He is waiting for somebody, or ready to go out: he hopes that Ross will come"},
   {"id": "her-doing", "chapter": 8, "ask": "What did you take from the last line of the chapter?", "get": "She sees that she caused this by bringing him the watch"},
   {"id": "confess", "chapter": 9, "ask": "What happens between the two women in the café in the morning?", "get": "Ms Sano asks why he wants to go out. Mrs Mori knows, and means to tell her, but asks a question instead. Ms Sano may not believe her"},
+  {"id": "october", "chapter": 9, "ask": "What did you take from the part about the calendar?", "get": "It has stood at October because a boat once didn't come home, and that matters to Ms Sano and the others. Now it is changed because of Ross", "not_yet": "That Ms Sano's father was on the boat, or why the man upstairs is hidden. A suspicion is fine"},
   {"id": "table", "chapter": 9, "ask": "What happens at the window table?", "get": "She makes him stand up and leads him out to the back before Ross comes in. He wanted to stay and see the door open", "not_yet": "That he could have resisted and let her. A suspicion is fine"},
   {"id": "behind", "chapter": 9, "ask": "Where is everybody at the end of the chapter, and what is it like?", "get": "Ross is in the café asking for the old man. The old man stands hidden at the back, in hearing, held by the hand, while his coffee is still hot"},
   {"id": "lock", "chapter": 10, "ask": "What changes at the house on the hill, and how does Mrs Mori feel about it?", "get": "The door is now locked from outside, and she has to do it. She does not want to. She asks what the key is for although she knows"},
@@ -247,6 +248,20 @@
    "her-doing": ["partly", "owning her part, possibly with guilt (40%)"],
    "confess": ["yes", "meant to tell, and nothing is confessed (60%)"],
    "table": ["yes", "will not stand until she takes his hand; led to the back (70%)"],
-   "behind": ["yes", "at the back with Sano, Ross in front, silence, hot coffee (60%)"]}}
+   "behind": ["yes", "at the back with Sano, Ross in front, silence, hot coffee (60%)"]}},
+  {"date": "2027-01-02", "reader": "careful AI", "text": {"5": "9bc8259b87", "9": "069f744413"}, "marks": {
+   "full-tray": ["yes", "he normally finishes everything; eats nothing, looks at his bare wrist (97%). The watch being his: a suspicion (70%)"],
+   "mori-feels": ["yes", "worried and at a loss; remakes the soup and sits with him (75%)"],
+   "confess": ["yes", "meant to tell, pretends not to know, asks “Why?” back. Sano may suspect (92%)"],
+   "october": ["yes", "kept at October because a boat didn't come home; changed because of Ross, but not let go of (90%). The man upstairs on that boat: a suspicion (70%)"],
+   "table": ["yes", "refuses, watching the door, until she takes his hand (93%)"],
+   "behind": ["yes", "hidden at the back, hearing Ross ask for him; comforting and holding him back; hot coffee (92%)"]}},
+  {"date": "2027-01-02", "reader": "smaller AI", "text": {"5": "9bc8259b87", "9": "069f744413"}, "marks": {
+   "full-tray": ["partly", "eats nothing for the first time. Doesn't know why (30%)"],
+   "mori-feels": ["partly", "quiet care, perhaps hidden worry (25%)"],
+   "confess": ["yes", "knows and meant to tell, asks “Why?”; nothing is confessed (70%)"],
+   "october": ["partly", "October is tied to a boat that didn't come home, and is kept (40%)"],
+   "table": ["partly", "led to the back by the hand (60%). Didn't mention that he refuses"],
+   "behind": ["yes", "at the back with Sano, Ross and the owner in front; tense and silent (55%)"]}}
  ]
 }
